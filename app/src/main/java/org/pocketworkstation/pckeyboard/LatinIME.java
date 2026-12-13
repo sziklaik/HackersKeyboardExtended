@@ -2336,6 +2336,9 @@ public class LatinIME extends InputMethodService implements
         } else {
             sendModifiableKeyChar((char) primaryCode);
         }
+        // Extended v2: refresh Shift immediately after committing a character,
+        // before another overlapping finger can dispatch its key.
+        updateShiftKeyState(getCurrentInputEditorInfo());
         TextEntryState.typedCharacter((char) primaryCode,
                 isWordSeparator(primaryCode));
     }

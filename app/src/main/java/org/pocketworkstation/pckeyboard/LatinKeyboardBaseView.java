@@ -319,7 +319,7 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                 }
                 case MSG_LONGPRESS_KEY: {
                     final PointerTracker tracker = (PointerTracker)msg.obj;
-                    openPopupIfRequired(msg.arg1, tracker);
+                    openPopupWithPressShift(msg.arg1, tracker);
                     break;
                 }
             }
@@ -1327,7 +1327,22 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                 key.x + key.width + getPaddingLeft(), key.y + key.height + getPaddingTop());
     }
 
-    boolean openPopupIfRequired(int keyIndex, PointerTracker tracker) {
+    // The historical v2 modified the synthetic access$200 bridge shared by
+    // the long-press handler and the slide-popup path. Express that behavior
+    // explicitly in Java, without depending on compiler-generated names.
+    boolean openPopupWithPressShift(int keyIndex, PointerTracker tracker) {
+        boolean pressedShift = (tracker.getStartY() & 1) != 0;
+        if (pressedShift) {
+            setShiftState(Keyboard.SHIFT_ON);
+        }
+        boolean opened = openPopupIfRequired(keyIndex, tracker);
+        if (pressedShift) {
+            setShiftState(Keyboard.SHIFT_OFF);
+        }
+        return opened;
+    }
+
+    private boolean openPopupIfRequired(int keyIndex, PointerTracker tracker) {
         Key popupKey = tracker.getKey(keyIndex);
         if (popupKey == null)
             return false;
@@ -1565,8 +1580,8 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
     }
 
     private boolean shouldDrawIconFully(Key key) {
-        return isNumberAtEdgeOfPopupChars(key) || isLatinF1Key(key)
-                || LatinKeyboard.hasPuncOrSmileysPopup(key);
+        // Extended v2 uses the drawable's intrinsic size for every key icon.
+        return false;
     }
 
     private boolean shouldDrawLabelAndIcon(Key key) {

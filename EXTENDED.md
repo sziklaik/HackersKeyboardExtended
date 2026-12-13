@@ -28,3 +28,14 @@ Direct comparison of the original and the latest compiled Android binary XML ide
 ## Historical signing compatibility
 
 CI now signs the rebuilt release APK exclusively with APK Signature Scheme v1 (JAR signing), using the public AOSP testkey from the pinned android-9.0.0_r1 source tag. The original signer certificate SHA-256 fingerprint is `a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc`. CI checks the certificate fingerprint, v1 signature validity and absence of an APK Signing Block before uploading the signed APK. The interim Android Debug signature is no longer used. This restores certificate compatibility with the historical Extended APK; actual device update testing is still required. AOSP testkey is public and does not provide exclusive publisher authentication. No private project-specific signing key is committed.
+
+## Extended v2 reconstruction
+
+The published v1 tag remains on `a677a6c066a05f451adb5646379a9986fb20908b`. The uploaded original v2 APK (SHA-256 `7954d05dd38452af1a54779a490f6a7dfeff66030e206b2c1b43fd99f45e169a`) was directly compared with the historical v1 APK. Every non-signature ZIP entry except classes.dex is identical. Both DEX files have identical string, type, prototype, field and method identifiers; only five method bodies differ, including a compiler-generated access bridge. The DEX integrity fields are valid in both originals.
+
+- LatinIME.handleCharacter restores updateShiftKeyState(getCurrentInputEditorInfo()) immediately after committing the character.
+- PointerTracker.getPreviewText records the Shift state before repeatKey, using the existing mPreviewLabel length as in the original v2. The historical getStartY repurposing is retained.
+- Both long-press and slide popup paths use openPopupWithPressShift, the source-level equivalent of the patched access$200 bridge. The exact odd-state test (state & 1), temporary SHIFT_ON and subsequent SHIFT_OFF are retained.
+- LatinKeyboardBaseView.shouldDrawIconFully returns false, matching the original v2's intrinsic-size icon rendering.
+
+The version advances to v1.41.1-extended.2 (1041003). The package ID and AOSP testkey v1-only signing policy are unchanged. The v1 preference regression checks remain active. No reference DEX, resources or native binaries are copied into the rebuilt application. The new APK must be compared and device-tested before creating the v2 release.

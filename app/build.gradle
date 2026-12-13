@@ -6,8 +6,8 @@ android {
         applicationId 'org.pocketworkstation.pckeyboard'
         minSdkVersion 14
         targetSdkVersion 26
-        versionCode 1041002
-        versionName "v1.41.1-extended.1"
+        versionCode 1041003
+        versionName "v1.41.1-extended.2"
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
         if (!project.hasProperty('prebuiltNative')) {
             externalNativeBuild {

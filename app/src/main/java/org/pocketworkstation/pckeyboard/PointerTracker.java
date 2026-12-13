@@ -493,7 +493,9 @@ public class PointerTracker {
     }
 
     /* package */ int getStartY() {
-        return mKeyState.getStartY();
+        // Historical v2 repurposes this debug accessor to return the Shift
+        // state captured at touch-down (stored in mPreviewLabel's length).
+        return mPreviewLabel.length();
     }
 
     private boolean isMinorMoveBounce(int x, int y, int newKey) {
@@ -526,7 +528,7 @@ public class PointerTracker {
             open = (twiceCenter < width && next.x > first.x)
                     || (twiceCenter > width && next.x < first.x);
         }
-        if (open) ((LatinKeyboardBaseView) mProxy).openPopupIfRequired(from, this);
+        if (open) ((LatinKeyboardBaseView) mProxy).openPopupWithPressShift(from, this);
     }
 
     private static int getSquareDistanceToKeyEdge(int x, int y, Key key) {
@@ -617,6 +619,9 @@ public class PointerTracker {
      * the primary character on DOWN and retain the long-press timer.
      */
     public CharSequence getPreviewText(Key key) {
+        // Capture the state before repeatKey() commits the primary character
+        // and handleCharacter() refreshes Shift.
+        mPreviewLabel.setLength(mKeyboardSwitcher.getInputView().getShiftState());
         int index = mKeyState.getKeyIndex();
         repeatKey(index);
         if (mKeyboardLayoutHasBeenChanged) {
