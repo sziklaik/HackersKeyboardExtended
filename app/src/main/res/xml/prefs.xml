@@ -200,7 +200,7 @@
     <org.pocketworkstation.pckeyboard.SeekBarPreferenceString
             android:key="keyboard_vertical_correction"
             android:title="Vertical touch correction"
-            android:defaultValue="8"
+            android:defaultValue="&quot;8&quot;"
             android:persistent="true"
             hk:minValue="0"
             hk:maxValue="16"
@@ -219,8 +219,7 @@
             android:key="replaceText"
             android:title="Secondary character replacement"
             android:entries="@array/popup_replace_method_entries"
-            android:entryValues="@array/popup_replace_method_values"
-            android:defaultValue="0"
+            android:defaultValue="&quot;0&quot;"
             android:dependency="compactModeEnabled"
             android:persistent="true"
             />

@@ -2090,7 +2090,7 @@ public class LatinIME extends InputMethodService implements
 
     public void onText(CharSequence text) {
         if (text == null) {
-            prepareSecondaryReplacement();
+            measureCps();
             return;
         }
         //mDeadAccentBuffer.clear();  // FIXME
@@ -2120,42 +2120,6 @@ public class LatinIME extends InputMethodService implements
         mJustRevertedSeparator = null;
         mJustAddedAutoSpace = false;
         mEnteredText = text;
-    }
-
-    // Extended v1: keep the original DOWN/UP shift timing.
-    static void refreshShiftAfterKey() {
-        sInstance.updateShiftKeyState(sInstance.getCurrentInputEditorInfo());
-    }
-
-    private void prepareSecondaryReplacement() {
-        InputConnection ic = getCurrentInputConnection();
-        if (ic == null) return;
-        ic.beginBatchEdit();
-        if (mPredicting && mComposing.length() > 0) {
-            int length = mComposing.length();
-            mComposing.delete(length - 1, length);
-            mWord.deleteLast();
-            ic.setComposingText(mComposing, 1);
-            if (length == 1) mPredicting = false;
-        } else {
-            int method = Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(this)
-                    .getString("replaceText", "0"));
-            if (method == 2) {
-                int cursor = EditingUtil.getCursorPosition(ic);
-                if (cursor > 0) {
-                    EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
-                    word.start = cursor - 1;
-                    word.end = cursor;
-                    EditingUtil.underlineWord(ic, word);
-                }
-            } else if (method == 0) {
-                ic.deleteSurroundingText(1, 0);
-            } else {
-                int cursor = EditingUtil.getCursorPosition(ic);
-                if (cursor > 0) ic.setSelection(cursor - 1, cursor);
-            }
-        }
-        ic.endBatchEdit();
     }
 
     public void onCancel() {
@@ -2502,7 +2466,9 @@ public class LatinIME extends InputMethodService implements
         return isPredictionOn();
     }
 
-    private void switchToKeyboardView() {
+    // Retain the original anonymous Runnable class present in the reference APK.
+    @SuppressWarnings("unused")
+    private void unusedLegacyKeyboardViewRunnable() {
         mHandler.post(new Runnable() {
             public void run() {
                 LatinKeyboardView view = mKeyboardSwitcher.getInputView(); 
@@ -2518,6 +2484,10 @@ public class LatinIME extends InputMethodService implements
                 postUpdateSuggestions();
             }
         });
+    }
+
+    static void switchToKeyboardView() {
+        sInstance.updateShiftKeyState(sInstance.getCurrentInputEditorInfo());
     }
 
     private void clearSuggestions() {
@@ -2562,11 +2532,15 @@ public class LatinIME extends InputMethodService implements
     }
 
     private void showCorrections(WordAlternatives alternatives) {
-        List<CharSequence> stringList = alternatives.getAlternatives();
-        ((LatinKeyboard) mKeyboardSwitcher.getInputView().getKeyboard())
-                .setPreferredLetters(null);
-        showSuggestions(stringList, alternatives.getOriginalWord(), false,
-                false);
+        // Historical v1: set the composing region to the preceding character.
+        InputConnection ic = getCurrentInputConnection();
+        if (ic == null) return;
+        int cursor = EditingUtil.getCursorPosition(ic);
+        if (cursor <= 0) return;
+        EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
+        word.start = cursor - 1;
+        word.end = cursor;
+        EditingUtil.underlineWord(ic, word);
     }
 
     private void showSuggestions(WordComposer word) {
@@ -2764,45 +2738,23 @@ public class LatinIME extends InputMethodService implements
      * @return true if an alternative was found, false otherwise.
      */
     private boolean applyTypedAlternatives(EditingUtil.SelectedWord touching) {
-        // If we didn't find a match, search for result in typed word history
-        WordComposer foundWord = null;
-        WordAlternatives alternatives = null;
-        for (WordAlternatives entry : mWordHistory) {
-            if (TextUtils.equals(entry.getChosenWord(), touching.word)) {
-                if (entry instanceof TypedWordAlternatives) {
-                    foundWord = ((TypedWordAlternatives) entry).word;
+        // Historical v1: select a replacement operation, not a word-history lookup.
+        int method = Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(this)
+                .getString("replaceText", "0"));
+        if (method == 2) {
+            showCorrections(null);
+        } else {
+            InputConnection ic = getCurrentInputConnection();
+            if (ic != null) {
+                if (method == 0) {
+                    ic.deleteSurroundingText(1, 0);
+                } else {
+                    int cursor = EditingUtil.getCursorPosition(ic);
+                    if (cursor > 0) ic.setSelection(cursor - 1, cursor);
                 }
-                alternatives = entry;
-                break;
             }
         }
-        // If we didn't find a match, at least suggest completions
-        if (foundWord == null
-                && (mSuggest.isValidWord(touching.word) || mSuggest
-                        .isValidWord(touching.word.toString().toLowerCase()))) {
-            foundWord = new WordComposer();
-            for (int i = 0; i < touching.word.length(); i++) {
-                foundWord.add(touching.word.charAt(i),
-                        new int[] { touching.word.charAt(i) });
-            }
-            foundWord.setFirstCharCapitalized(Character
-                    .isUpperCase(touching.word.charAt(0)));
-        }
-        // Found a match, show suggestions
-        if (foundWord != null || alternatives != null) {
-            if (alternatives == null) {
-                alternatives = new TypedWordAlternatives(touching.word,
-                        foundWord);
-            }
-            showCorrections(alternatives);
-            if (foundWord != null) {
-                mWord = new WordComposer(foundWord);
-            } else {
-                mWord.reset();
-            }
-            return true;
-        }
-        return false;
+        return method != 0;
     }
 
     private void setOldSuggestions() {
@@ -3434,7 +3386,7 @@ public class LatinIME extends InputMethodService implements
                 .getBoolean(R.bool.default_suggestions));
 
         final String voiceMode = sp.getString(PREF_VOICE_MODE,
-                getString(R.string.voice_mode_main));
+                getString(R.string.voice_mode_off));
         boolean enableVoice = !voiceMode
                 .equals(getString(R.string.voice_mode_off))
                 && mEnableVoiceButton;
@@ -3548,16 +3500,20 @@ public class LatinIME extends InputMethodService implements
     private static Pattern NUMBER_RE = Pattern.compile("(\\d+).*");
 
     private void measureCps() {
-        long now = System.currentTimeMillis();
-        if (mLastCpsTime == 0)
-            mLastCpsTime = now - 100; // Initial
-        mCpsIntervals[mCpsIndex] = now - mLastCpsTime;
-        mLastCpsTime = now;
-        mCpsIndex = (mCpsIndex + 1) % CPS_BUFFER_SIZE;
-        long total = 0;
-        for (int i = 0; i < CPS_BUFFER_SIZE; i++)
-            total += mCpsIntervals[i];
-        System.out.println("CPS = " + ((CPS_BUFFER_SIZE * 1000f) / total));
+        // Historical v1 repurposes CPS measurement for popup replacement.
+        InputConnection ic = getCurrentInputConnection();
+        if (ic == null) return;
+        ic.beginBatchEdit();
+        if (mPredicting && mComposing.length() > 0) {
+            int length = mComposing.length();
+            mComposing.delete(length - 1, length);
+            mWord.deleteLast();
+            ic.setComposingText(mComposing, 1);
+            if (length == 1) mPredicting = false;
+        } else {
+            applyTypedAlternatives(null);
+        }
+        ic.endBatchEdit();
     }
 
     public void onAutoCompletionStateChanged(boolean isAutoCompletion) {

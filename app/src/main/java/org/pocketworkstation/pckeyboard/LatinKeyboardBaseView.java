@@ -1346,51 +1346,6 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
         return result;
     }
 
-    // Extended v1 popup replacement: preserve the historical URI override and fallbacks.
-    private void handlePopupKeyV1(int code, int[] nearby, int x, int y) {
-        if (code == mOldPreviewKeyIndex) return;
-        LatinIME ime = (LatinIME) mKeyboardActionListener;
-        if (!PreferenceManager.getDefaultSharedPreferences(ime)
-                .getBoolean("compactModeEnabled", true)) {
-            ime.onKey(code, nearby, x, y);
-            return;
-        }
-        EditorInfo info = ime.getCurrentInputEditorInfo();
-        int method = info != null && (info.inputType & 0xff0) == 0x10 ? 1
-                : Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(ime)
-                        .getString("replaceText", "0"));
-        if (method == 1) {
-            InputConnection ic = ime.getCurrentInputConnection();
-            if (ic != null) {
-                ExtractedText et = ic.getExtractedText(new ExtractedTextRequest(), 0);
-                if (et != null) {
-                    int a = et.startOffset + et.selectionStart;
-                    int b = et.startOffset + et.selectionEnd;
-                    int start = Math.min(a, b), end = Math.max(a, b);
-                    if (start > 0 && ic.setSelection(start - 1, end)) {
-                        ime.onKey(code, nearby, x, y);
-                        return;
-                    }
-                }
-            }
-        } else if (method == 2) {
-            InputConnection ic = ime.getCurrentInputConnection();
-            if (ic != null) {
-                int cursor = EditingUtil.getCursorPosition(ic);
-                if (cursor > 0) {
-                    EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
-                    word.start = cursor - 1;
-                    word.end = cursor;
-                    EditingUtil.underlineWord(ic, word);
-                    ic.commitText(Character.toString((char) code), 1);
-                }
-            }
-            return;
-        }
-        ime.onText(null);
-        ime.onKey(code, nearby, x, y);
-    }
-
     private void inflateMiniKeyboardContainer() {
         //Log.i(TAG, "inflateMiniKeyboardContainer(), mPopupLayout=" + mPopupLayout + " from " + this);
         LayoutInflater inflater = (LayoutInflater)getContext().getSystemService(
@@ -1401,7 +1356,52 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                 (LatinKeyboardBaseView)container.findViewById(R.id.LatinKeyboardBaseView);
         mMiniKeyboard.setOnKeyboardActionListener(new OnKeyboardActionListener() {
             public void onKey(int primaryCode, int[] keyCodes, int x, int y) {
-                handlePopupKeyV1(primaryCode, keyCodes, x, y);
+                // The reference popup listener performs the replacement directly.
+                final int code = primaryCode;
+                final int[] nearby = keyCodes;
+                popupDispatch: {
+                    if (code == mOldPreviewKeyIndex) break popupDispatch;
+                    LatinIME ime = (LatinIME) mKeyboardActionListener;
+                    if (!PreferenceManager.getDefaultSharedPreferences(ime)
+                            .getBoolean("compactModeEnabled", true)) {
+                        ime.onKey(code, nearby, x, y);
+                        break popupDispatch;
+                    }
+                    EditorInfo info = ime.getCurrentInputEditorInfo();
+                    int method = info != null && (info.inputType & 0xff0) == 0x10 ? 1
+                            : Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(ime)
+                                    .getString("replaceText", "0"));
+                    if (method == 1) {
+                        InputConnection ic = ime.getCurrentInputConnection();
+                        if (ic != null) {
+                            ExtractedText et = ic.getExtractedText(new ExtractedTextRequest(), 0);
+                            if (et != null) {
+                                int a = et.startOffset + et.selectionStart;
+                                int b = et.startOffset + et.selectionEnd;
+                                int start = Math.min(a, b), end = Math.max(a, b);
+                                if (start > 0 && ic.setSelection(start - 1, end)) {
+                                    ime.onKey(code, nearby, x, y);
+                                    break popupDispatch;
+                                }
+                            }
+                        }
+                    } else if (method == 2) {
+                        InputConnection ic = ime.getCurrentInputConnection();
+                        if (ic != null) {
+                            int cursor = EditingUtil.getCursorPosition(ic);
+                            if (cursor > 0) {
+                                EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
+                                word.start = cursor - 1;
+                                word.end = cursor;
+                                EditingUtil.underlineWord(ic, word);
+                                ic.commitText(Character.toString((char) code), 1);
+                            }
+                        }
+                        break popupDispatch;
+                    }
+                    ime.onText(null);
+                    ime.onKey(code, nearby, x, y);
+                }
                 dismissPopupKeyboard();
             }
 

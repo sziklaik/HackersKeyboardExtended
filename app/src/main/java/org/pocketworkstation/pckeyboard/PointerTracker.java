@@ -310,33 +310,19 @@ public class PointerTracker {
         if (isValidKeyIndex(keyIndex)) {
             if (mKeys[keyIndex].repeatable) {
                 repeatKey(keyIndex);
-                LatinIME.refreshShiftAfterKey();
+                LatinIME.switchToKeyboardView();
                 mHandler.startKeyRepeatTimer(mDelayBeforeKeyRepeatStart, keyIndex, this);
                 mIsRepeatableKey = true;
             } else if (!isModifierInternal(keyIndex)
                     && !(mKeyDetector instanceof MiniKeyboardKeyDetector)
                     && PreferenceManager.getDefaultSharedPreferences(LatinIME.sInstance)
                             .getBoolean("compactModeEnabled", true)) {
-                sendKeyOnTouchDown();
+                getPreviewText(key);
                 return;
             }
             startLongPressTimer(keyIndex);
         }
         showKeyPreviewAndUpdateKey(keyIndex);
-    }
-
-    // Extended v1: dispatch on DOWN, but retain long-press and popup handling.
-    private void sendKeyOnTouchDown() {
-        int index = mKeyState.getKeyIndex();
-        repeatKey(index);
-        if (mKeyboardLayoutHasBeenChanged) {
-            mKeyboardLayoutHasBeenChanged = false;
-            index = mKeyState.onDownKey(mKeyState.getStartX(),
-                    mKeyState.getStartY(), mKeyState.getDownTime());
-        }
-        mIsRepeatableKey = true;
-        startLongPressTimer(index);
-        showKeyPreviewAndUpdateKey(index);
     }
 
     private static void addSlideKey(Key key) {
@@ -464,7 +450,7 @@ public class PointerTracker {
 
         Key key = getKey(keyIndex);
         if (key != null && key.getPrimaryCode() > 0) {
-            LatinIME.refreshShiftAfterKey();
+            LatinIME.switchToKeyboardView();
         }
     }
 
@@ -627,21 +613,21 @@ public class PointerTracker {
     }
 
     /**
-     * Handle multi-tap keys by producing the key label for the current multi-tap state.
+     * Extended v1 repurposes this formerly unused preview-label method to dispatch
+     * the primary character on DOWN and retain the long-press timer.
      */
     public CharSequence getPreviewText(Key key) {
-        if (mInMultiTap) {
-            // Multi-tap
-            mPreviewLabel.setLength(0);
-            mPreviewLabel.append((char) key.codes[mTapCount < 0 ? 0 : mTapCount]);
-            return mPreviewLabel;
-        } else {
-        	if (key.isDeadKey()) {
-        		return DeadAccentSequence.normalize(" " + key.label);
-        	} else {
-        		return key.label;
-        	}
+        int index = mKeyState.getKeyIndex();
+        repeatKey(index);
+        if (mKeyboardLayoutHasBeenChanged) {
+            mKeyboardLayoutHasBeenChanged = false;
+            index = mKeyState.onDownKey(mKeyState.getStartX(),
+                    mKeyState.getStartY(), mKeyState.getDownTime());
         }
+        mIsRepeatableKey = true;
+        startLongPressTimer(index);
+        showKeyPreviewAndUpdateKey(index);
+        return null;
     }
 
     private void resetMultiTap() {
