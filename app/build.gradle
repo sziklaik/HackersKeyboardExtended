@@ -20,7 +20,8 @@ android {
     buildTypes {
         release {
             // CI signs the unsigned release APK with the historical AOSP testkey.
-            minifyEnabled false
+            // Shrink unused code without changing names or optimizing instructions.
+            minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }

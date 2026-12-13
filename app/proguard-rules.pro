@@ -1,21 +1,30 @@
-# Add project specific ProGuard rules here.
-# You can control the set of applied configuration files using the
-# proguardFiles setting in build.gradle.
-#
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
+# Extended v4: shrink unreachable code only.
+# Keep the already-tested execution logic and original identifiers.
+-dontoptimize
+-dontobfuscate
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# BinaryDictionary registers these native methods by name and descriptor
+# in JNI_OnLoad (RegisterNatives). The shrinker cannot see those references.
+-keep class org.pocketworkstation.pckeyboard.BinaryDictionary {
+    native <methods>;
+}
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+# The Android framework instantiates this class from the manifest.
+-keep class org.pocketworkstation.pckeyboard.LatinIMEBackupAgent {
+    public <init>();
+}
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+# Custom keyboard views and preferences are also created reflectively
+# from XML, including constructors not referenced directly from Java.
+-keep class org.pocketworkstation.pckeyboard.** extends android.view.View {
+    <init>(android.content.Context);
+    <init>(android.content.Context, android.util.AttributeSet);
+    <init>(android.content.Context, android.util.AttributeSet, int);
+    <init>(android.content.Context, android.util.AttributeSet, int, int);
+}
+-keep class org.pocketworkstation.pckeyboard.** extends android.preference.Preference {
+    <init>(android.content.Context);
+    <init>(android.content.Context, android.util.AttributeSet);
+    <init>(android.content.Context, android.util.AttributeSet, int);
+    <init>(android.content.Context, android.util.AttributeSet, int, int);
+}
