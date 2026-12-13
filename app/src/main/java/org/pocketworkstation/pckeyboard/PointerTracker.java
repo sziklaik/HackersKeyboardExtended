@@ -317,7 +317,7 @@ public class PointerTracker {
                     && !(mKeyDetector instanceof MiniKeyboardKeyDetector)
                     && PreferenceManager.getDefaultSharedPreferences(LatinIME.sInstance)
                             .getBoolean("compactModeEnabled", true)) {
-                getPreviewText(key);
+                getPreviewText(mKeys[keyIndex]);
                 return;
             }
             startLongPressTimer(keyIndex);
