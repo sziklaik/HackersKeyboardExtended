@@ -1,0 +1,64 @@
+name: Publish verified Extended v4
+on:
+  push:
+    branches: [publish-v4]
+    paths:
+      - '.github/workflows/publish-v4.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download and verify the exact device-tested v4 APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="9fdaa57e42ca6efc9621cb6d9022a3ec01e27837"
+          run_id=49145714639
+          artifact_id=16688324988
+          artifact_digest=8a5f126288e4c15844d0947ca6e6ecbee70d62a0613b005372ee57e66771eb48
+          apk_digest=94674c9de32570ce8af94781c43d6ef7e03181fb10fff039a67601689fdec821
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" | jq -e --arg sha "$source_sha" '.conclusion == "success" and .head_sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts" | jq -e --argjson id "$artifact_id" --arg digest "sha256:$artifact_digest" '.artifacts | any(.id == $id and .name == "HackerKeyboardExtended-v4-test" and .digest == $digest and .expired == false)'
+          mkdir -p "$RUNNER_TEMP/verified-v4"
+          gh run download "$run_id" --repo "$GITHUB_REPOSITORY" --name HackerKeyboardExtended-v4-test --dir "$RUNNER_TEMP/verified-v4"
+          cd "$RUNNER_TEMP/verified-v4"
+          test -f app-release.apk
+          printf '%s  %s\n' "$apk_digest" app-release.apk | sha256sum --check
+          mv app-release.apk HackersKeyboardExtended-v4.apk
+      - name: Publish stable release from the exact tested source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="9fdaa57e42ca6efc9621cb6d9022a3ec01e27837"
+          apk="$RUNNER_TEMP/verified-v4/HackersKeyboardExtended-v4.apk"
+          cat > "$RUNNER_TEMP/v4-notes.md" <<'NOTES'
+          Fourth official release of Hacker's Keyboard Extended, based on Hacker's Keyboard 1.41.1.
+
+          ### Changes since Extended v3
+          - Remove the legacy sudden-jump touch-event filter and unused input-processing and logging code.
+          - Restore the input connection summary in settings and the historical Holo activity theme.
+          - Expand numeric key popups in the symbol layouts.
+          - Retain the v3 secondary-character replacement behavior and preference defaults.
+          - Enable ProGuard code shrinking to remove unused application and dependency code. Instruction-level optimization and obfuscation remain disabled.
+
+          ### APK
+          - Version: v1.41.1-extended.4 (1041005)
+          - Package: org.pocketworkstation.pckeyboard
+          - Android 4.0+ (API 14), target API 26
+          - Native libraries: armeabi-v7a, arm64-v8a, x86, x86_64
+          - Signed with the same public AOSP testkey as Extended v1–v3, using v1 signing only.
+          - Rebuilt from the reconstructed source. Build, signature, preference, theme and numeric popup checks passed; the maintainer confirmed the exact code-shrunk APK works on their device.
+
+          SHA-256: `94674c9de32570ce8af94781c43d6ef7e03181fb10fff039a67601689fdec821`
+          NOTES
+          # Refuse to overwrite an existing v4 tag or release.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/tags/v4 -f sha="$source_sha"
+          gh release create v4 "$apk" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Hacker's Keyboard Extended v4" --notes-file "$RUNNER_TEMP/v4-notes.md" --latest
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/v4" | jq -e --arg digest "sha256:94674c9de32570ce8af94781c43d6ef7e03181fb10fff039a67601689fdec821" '.draft == false and .prerelease == false and (.assets | any(.name == "HackersKeyboardExtended-v4.apk" and .state == "uploaded" and .digest == $digest))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v4" | jq -e --arg sha "$source_sha" '.object.sha == $sha'
