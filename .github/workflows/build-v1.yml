@@ -86,7 +86,7 @@ jobs:
           "$tools/zipalign" -f 4 "$RUNNER_TEMP/normalized.apk" "$RUNNER_TEMP/aligned.apk"
           "$tools/apksigner" sign --key "$signing/testkey.pk8" --cert "$signing/testkey.x509.pem" \
             --v1-signer-name ANDROIDT --v1-signing-enabled true \
-            --v2-signing-enabled false --v3-signing-enabled false \
+            --v2-signing-enabled false \
             --out "$apk" "$RUNNER_TEMP/aligned.apk"
           "$tools/apksigner" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/apk-signature.txt"
           grep -F "Verified using v1 scheme (JAR signing): true" "$RUNNER_TEMP/apk-signature.txt"
