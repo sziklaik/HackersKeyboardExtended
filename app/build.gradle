@@ -19,10 +19,7 @@ android {
     }
     buildTypes {
         release {
-            // CI uses an ephemeral test key only; this is not a published release.
-            if (project.hasProperty('ciTestSigning')) {
-                signingConfig signingConfigs.debug
-            }
+            // CI signs the unsigned release APK with the historical AOSP testkey.
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
