@@ -1,0 +1,64 @@
+name: Publish verified Extended v3
+on:
+  push:
+    branches: [publish-v3]
+    paths:
+      - '.github/workflows/publish-v3.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download and verify the exact device-tested v3 APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="11fe770f4d573ef901fdda802781eddd6c45c3a7"
+          run_id=49142295664
+          artifact_id=16688530170
+          artifact_digest=a493531513c2078b1c51b7915c973a64fef3d949a0e5b50d25d62084c81347c6
+          apk_digest=11cd37e51b7293324322db607bed5ee10671fe0964cf7e20c25638abf0e02f80
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" | jq -e --arg sha "$source_sha" '.conclusion == "success" and .head_sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts" | jq -e --argjson id "$artifact_id" --arg digest "sha256:$artifact_digest" '.artifacts | any(.id == $id and .name == "HackerKeyboardExtended-v3-test" and .digest == $digest and .expired == false)'
+          mkdir -p "$RUNNER_TEMP/verified-v3"
+          gh run download "$run_id" --repo "$GITHUB_REPOSITORY" --name HackerKeyboardExtended-v3-test --dir "$RUNNER_TEMP/verified-v3"
+          cd "$RUNNER_TEMP/verified-v3"
+          test -f app-release.apk
+          printf '%s  %s\n' "$apk_digest" app-release.apk | sha256sum --check
+          mv app-release.apk HackersKeyboardExtended-v3.apk
+      - name: Publish stable release from the exact tested source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="11fe770f4d573ef901fdda802781eddd6c45c3a7"
+          apk="$RUNNER_TEMP/verified-v3/HackersKeyboardExtended-v3.apk"
+          cat > "$RUNNER_TEMP/v3-notes.md" <<'NOTES'
+          Third official release of Hacker's Keyboard Extended, based on Hacker's Keyboard 1.41.1.
+
+          ### Changes since Extended v2
+          - Use the selected secondary-character replacement method across editor types.
+          - Improve composing-region replacement and correct the cursor-position helper's accessibility.
+          - Set composing-region replacement as the default for new preferences.
+          - Route direct long-press actions through the popup replacement handler, including 0-to-plus on phone keyboards.
+          - Remove unused dependency version markers from the APK.
+
+          ### APK
+          - Version: v1.41.1-extended.3 (1041004)
+          - Package: org.pocketworkstation.pckeyboard
+          - Android 4.0+ (API 14), target API 26
+          - Native libraries: armeabi-v7a, arm64-v8a, x86, x86_64
+          - Signed with the same public AOSP testkey as Extended v1 and v2, using v1 signing only.
+          - Rebuilt from the reconstructed source. Build, signature and preference checks passed; the maintainer confirmed the rebuilt APK works on their device.
+
+          SHA-256: `11cd37e51b7293324322db607bed5ee10671fe0964cf7e20c25638abf0e02f80`
+          NOTES
+          # Refuse to overwrite an existing v3 tag or release.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/tags/v3 -f sha="$source_sha"
+          gh release create v3 "$apk" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Hacker's Keyboard Extended v3" --notes-file "$RUNNER_TEMP/v3-notes.md" --latest
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/v3" | jq -e --arg digest "sha256:11cd37e51b7293324322db607bed5ee10671fe0964cf7e20c25638abf0e02f80" '.draft == false and .prerelease == false and (.assets | any(.name == "HackersKeyboardExtended-v3.apk" and .state == "uploaded" and .digest == $digest))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v3" | jq -e --arg sha "$source_sha" '.object.sha == $sha'
