@@ -1,4 +1,4 @@
-name: Build Extended v2
+name: Build Extended v3
 on:
   push:
     branches: [develop]
@@ -107,6 +107,7 @@ jobs:
               central_directory = z.start_dir
               assert "META-INF/ANDROIDT.RSA" in z.namelist()
               assert "META-INF/ANDROIDT.SF" in z.namelist()
+              assert not any(n.startswith("META-INF/") and n.endswith(".version") for n in z.namelist()), "Unexpected dependency version markers"
           with open(sys.argv[1], "rb") as f:
               f.seek(central_directory - 16)
               assert f.read(16) != b"APK Sig Block 42", "Unexpected APK Signing Block"
@@ -114,7 +115,7 @@ jobs:
           PY
           "$tools/zipalign" -c 4 "$apk"
       - name: Verify compiled Extended preference values
-        run: python3 tools/verify_v1_preferences.py app/build/outputs/apk/release/app-release.apk
+        run: python3 tools/verify_v1_preferences.py app/build/outputs/apk/release/app-release.apk 2
       - name: Verify native libraries and APK metadata
         run: |
           set -euo pipefail
@@ -124,10 +125,10 @@ jobs:
           done
           "$ANDROID_HOME/build-tools/28.0.3/aapt" dump badging "$apk" > "$RUNNER_TEMP/apk-badging.txt"
           head -n 8 "$RUNNER_TEMP/apk-badging.txt"
-          grep -F "package: name='org.pocketworkstation.pckeyboard' versionCode='1041003' versionName='v1.41.1-extended.2'" "$RUNNER_TEMP/apk-badging.txt"
+          grep -F "package: name='org.pocketworkstation.pckeyboard' versionCode='1041004' versionName='v1.41.1-extended.3'" "$RUNNER_TEMP/apk-badging.txt"
           sha256sum "$apk"
       - uses: actions/upload-artifact@v4
         with:
-          name: HackerKeyboardExtended-v2-test
+          name: HackerKeyboardExtended-v3-test
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error

@@ -6,8 +6,8 @@ android {
         applicationId 'org.pocketworkstation.pckeyboard'
         minSdkVersion 14
         targetSdkVersion 26
-        versionCode 1041003
-        versionName "v1.41.1-extended.2"
+        versionCode 1041004
+        versionName "v1.41.1-extended.3"
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
         if (!project.hasProperty('prebuiltNative')) {
             externalNativeBuild {
@@ -32,6 +32,20 @@ android {
                 path "CMakeLists.txt"
             }
         }
+    }
+    // The historical v3 APK omits these dependency version markers.
+    packagingOptions {
+        exclude 'META-INF/android.arch.core_runtime.version'
+        exclude 'META-INF/android.arch.lifecycle_livedata-core.version'
+        exclude 'META-INF/android.arch.lifecycle_runtime.version'
+        exclude 'META-INF/android.arch.lifecycle_viewmodel.version'
+        exclude 'META-INF/com.android.support_animated-vector-drawable.version'
+        exclude 'META-INF/com.android.support_appcompat-v7.version'
+        exclude 'META-INF/com.android.support_support-compat.version'
+        exclude 'META-INF/com.android.support_support-core-ui.version'
+        exclude 'META-INF/com.android.support_support-core-utils.version'
+        exclude 'META-INF/com.android.support_support-fragment.version'
+        exclude 'META-INF/com.android.support_support-vector-drawable.version'
     }
     productFlavors {
     }

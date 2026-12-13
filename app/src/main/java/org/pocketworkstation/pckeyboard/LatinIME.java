@@ -2741,10 +2741,11 @@ public class LatinIME extends InputMethodService implements
      * @return true if an alternative was found, false otherwise.
      */
     private boolean applyTypedAlternatives(EditingUtil.SelectedWord touching) {
-        // Historical v1: select a replacement operation, not a word-history lookup.
+        // Historical v3 treats all values >= 2 as composing-region replacement.
+        // Its fallback string is "12", which takes the same branch as 2.
         int method = Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(this)
-                .getString("replaceText", "0"));
-        if (method == 2) {
+                .getString("replaceText", "12"));
+        if (method >= 2) {
             showCorrections(null);
         } else {
             InputConnection ic = getCurrentInputConnection();

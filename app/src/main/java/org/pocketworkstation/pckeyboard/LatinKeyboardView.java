@@ -248,9 +248,7 @@ public class LatinKeyboardView extends LatinKeyboardBaseView {
     }
 
     private boolean invokeOnKey(int primaryCode) {
-        getOnKeyboardActionListener().onKey(primaryCode, null,
-                LatinKeyboardBaseView.NOT_A_TOUCH_COORDINATE,
-                LatinKeyboardBaseView.NOT_A_TOUCH_COORDINATE);
+        createPopupKeyboardActionListener().onKey(primaryCode, null, 0, 0);
         return true;
     }
 

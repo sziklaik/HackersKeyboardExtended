@@ -39,3 +39,16 @@ The published v1 tag remains on `a677a6c066a05f451adb5646379a9986fb20908b`. The 
 - LatinKeyboardBaseView.shouldDrawIconFully returns false, matching the original v2's intrinsic-size icon rendering.
 
 The version advances to v1.41.1-extended.2 (1041003). The package ID and AOSP testkey v1-only signing policy are unchanged. The v1 preference regression checks remain active. No reference DEX, resources or native binaries are copied into the rebuilt application. The new APK must be compared and device-tested before creating the v2 release.
+
+## Extended v3 reconstruction
+
+The published v2 source commit is `dcf765a40fe2620c46e1959aeebd891826bb21ea`. The uploaded original v3 APK has SHA-256 `77493eebe5725abee447d02cf97d1469acc05cee561a2988700577cd40d76a87`. Direct ZIP and DEX comparison against the historical v2 APK identified three changed method bodies (1150 of 1153 application method disassemblies unchanged), one method access flag change, one XML preference change, and removal of eleven dependency version markers from META-INF. The original resource table and four native libraries are byte-identical across v2 and v3.
+
+- The popup listener dispatches negative action codes directly and removes the preceding character for the historical KEYCODE_OPTIONS (-100) path in touch-down mode.
+- The selected replacement method is used regardless of editor type: delete-and-type in a batch, select-and-replace with normalized selection bounds, or composing-region replacement using the extracted selection bounds. Values >= 2 take the composing-region path; the historical fallback literal is "12". The XML default is "2".
+- LatinIME.applyTypedAlternatives uses the same fallback and >= 2 test.
+- Direct long-press actions call the same popup listener with coordinates 0, 0, including 0-to-plus on phone keyboards. A source-level listener factory replaces the original DEX's direct construction of a compiler-generated anonymous class.
+- EditingUtil.getCursorPosition is public static as in the v3 reference.
+- Gradle omits the eleven dependency version markers removed in v3. Existing preference, signing and APK metadata checks are retained; the preference checker expects replacement default 2 for v3.
+
+Version: v1.41.1-extended.3 (1041004). The package ID and original AOSP testkey v1-only signing policy are unchanged. Existing user preferences are not forcibly migrated. No original APK binary contents are copied into the rebuilt APK. The result requires comparison and device testing before release.

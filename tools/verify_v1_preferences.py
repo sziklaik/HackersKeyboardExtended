@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the resolved Extended v1 preference defaults in the compiled APK.
+"""Verify the resolved Extended preference defaults in the compiled APK.
 
 No Android SDK or third-party Python modules are needed for this check.
 """
@@ -114,7 +114,7 @@ def preferences(data):
     return result
 
 
-def main(apk):
+def main(apk, replacement_default='0'):
     with zipfile.ZipFile(apk) as z:
         names, values = default_resources(z.read("resources.arsc"))
         prefs = preferences(z.read("res/xml/prefs.xml"))
@@ -129,7 +129,7 @@ def main(apk):
             raise ValueError(f"Expected string, found value type {kind}")
         return val
 
-    for key, expected in (("keyboard_vertical_correction", "8"), ("replaceText", "0")):
+    for key, expected in (("keyboard_vertical_correction", "8"), ("replaceText", replacement_default)):
         actual = resolve(prefs[key]["defaultValue"])
         if actual != expected:
             raise ValueError(f"{key}: expected {expected!r}, got {actual!r}")
@@ -146,8 +146,8 @@ def main(apk):
         raise ValueError("replaceText: touch-down dependency missing")
     if prefs["compactModeEnabled"].get("defaultValue") != (18, 0xffffffff):
         raise ValueError("Touch-down mode must default to true")
-    print("All Extended v1 preference checks passed.")
+    print("All Extended preference checks passed.")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "0")

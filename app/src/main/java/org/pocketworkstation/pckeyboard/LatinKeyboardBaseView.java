@@ -42,7 +42,6 @@ import android.os.Handler;
 import android.os.Message;
 import android.os.SystemClock;
 import android.preference.PreferenceManager;
-import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.ExtractedText;
 import android.view.inputmethod.ExtractedTextRequest;
 import android.view.inputmethod.InputConnection;
@@ -1369,25 +1368,48 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
 
         mMiniKeyboard =
                 (LatinKeyboardBaseView)container.findViewById(R.id.LatinKeyboardBaseView);
-        mMiniKeyboard.setOnKeyboardActionListener(new OnKeyboardActionListener() {
+        mMiniKeyboard.setOnKeyboardActionListener(createPopupKeyboardActionListener());
+        // Override default ProximityKeyDetector.
+        mMiniKeyboard.mKeyDetector = new MiniKeyboardKeyDetector(mMiniKeyboardSlideAllowance);
+        // Remove gesture detector on mini-keyboard
+        mMiniKeyboard.mGestureDetector = null;
+
+        mMiniKeyboard.setPopupParent(this);
+
+        mMiniKeyboardContainer = container;
+    }
+
+    // v3 uses the same listener for popup characters and direct long-press actions.
+    protected OnKeyboardActionListener createPopupKeyboardActionListener() {
+        return new OnKeyboardActionListener() {
             public void onKey(int primaryCode, int[] keyCodes, int x, int y) {
-                // The reference popup listener performs the replacement directly.
-                final int code = primaryCode;
-                final int[] nearby = keyCodes;
                 popupDispatch: {
-                    if (code == mOldPreviewKeyIndex) break popupDispatch;
+                    if (primaryCode == mOldPreviewKeyIndex) break popupDispatch;
                     LatinIME ime = (LatinIME) mKeyboardActionListener;
-                    if (!PreferenceManager.getDefaultSharedPreferences(ime)
-                            .getBoolean("compactModeEnabled", true)) {
-                        ime.onKey(code, nearby, x, y);
+                    boolean touchDown = PreferenceManager.getDefaultSharedPreferences(ime)
+                            .getBoolean("compactModeEnabled", true);
+
+                    // Negative codes represent actions rather than characters.
+                    // The historical v3 removes the already typed primary
+                    // character before dispatching KEYCODE_OPTIONS.
+                    if (primaryCode < 0) {
+                        if (primaryCode == LatinKeyboardView.KEYCODE_OPTIONS && touchDown) {
+                            InputConnection ic = ime.getCurrentInputConnection();
+                            if (ic != null) ic.deleteSurroundingText(1, 0);
+                        }
+                        ime.onKey(primaryCode, keyCodes, x, y);
                         break popupDispatch;
                     }
-                    EditorInfo info = ime.getCurrentInputEditorInfo();
-                    int method = info != null && (info.inputType & 0xff0) == 0x10 ? 1
-                            : Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(ime)
-                                    .getString("replaceText", "0"));
+                    if (!touchDown) {
+                        ime.onKey(primaryCode, keyCodes, x, y);
+                        break popupDispatch;
+                    }
+
+                    // Unlike v2, v3 uses the selected method in all editor types.
+                    int method = Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(ime)
+                            .getString("replaceText", "12"));
+                    InputConnection ic = ime.getCurrentInputConnection();
                     if (method == 1) {
-                        InputConnection ic = ime.getCurrentInputConnection();
                         if (ic != null) {
                             ExtractedText et = ic.getExtractedText(new ExtractedTextRequest(), 0);
                             if (et != null) {
@@ -1395,27 +1417,39 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                                 int b = et.startOffset + et.selectionEnd;
                                 int start = Math.min(a, b), end = Math.max(a, b);
                                 if (start > 0 && ic.setSelection(start - 1, end)) {
-                                    ime.onKey(code, nearby, x, y);
+                                    ime.onKey(primaryCode, keyCodes, x, y);
                                     break popupDispatch;
                                 }
                             }
                         }
-                    } else if (method == 2) {
-                        InputConnection ic = ime.getCurrentInputConnection();
+                    } else if (method >= 2) {
                         if (ic != null) {
-                            int cursor = EditingUtil.getCursorPosition(ic);
-                            if (cursor > 0) {
-                                EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
-                                word.start = cursor - 1;
-                                word.end = cursor;
-                                EditingUtil.underlineWord(ic, word);
-                                ic.commitText(Character.toString((char) code), 1);
+                            ExtractedText et = ic.getExtractedText(new ExtractedTextRequest(), 0);
+                            if (et != null) {
+                                int a = et.startOffset + et.selectionStart;
+                                int b = et.startOffset + et.selectionEnd;
+                                int start = Math.min(a, b), end = Math.max(a, b);
+                                if (start > 0) {
+                                    EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
+                                    word.start = start - 1;
+                                    word.end = end;
+                                    EditingUtil.underlineWord(ic, word);
+                                    ic.commitText(Character.toString((char) primaryCode), 1);
+                                }
                             }
                         }
                         break popupDispatch;
+                    } else if (ic != null) {
+                        ic.beginBatchEdit();
+                        ic.deleteSurroundingText(1, 0);
+                        ime.onKey(primaryCode, keyCodes, x, y);
+                        ic.endBatchEdit();
+                        break popupDispatch;
                     }
+                    // Preserve the historical fallback if selection or deletion
+                    // cannot be performed through the current input connection.
                     ime.onText(null);
-                    ime.onKey(code, nearby, x, y);
+                    ime.onKey(primaryCode, keyCodes, x, y);
                 }
                 dismissPopupKeyboard();
             }
@@ -1448,15 +1482,7 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
             public void onRelease(int primaryCode) {
                 mKeyboardActionListener.onRelease(primaryCode);
             }
-        });
-        // Override default ProximityKeyDetector.
-        mMiniKeyboard.mKeyDetector = new MiniKeyboardKeyDetector(mMiniKeyboardSlideAllowance);
-        // Remove gesture detector on mini-keyboard
-        mMiniKeyboard.mGestureDetector = null;
-
-        mMiniKeyboard.setPopupParent(this);
-
-        mMiniKeyboardContainer = container;
+        };
     }
 
     private static boolean isOneRowKeys(List<Key> keys) {
