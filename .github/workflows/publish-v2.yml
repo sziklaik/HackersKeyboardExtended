@@ -1,0 +1,62 @@
+name: Publish verified Extended v2
+on:
+  push:
+    branches: [publish-v2]
+    paths:
+      - '.github/workflows/publish-v2.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download and verify the exact approved v2 APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="dcf765a40fe2620c46e1959aeebd891826bb21ea"
+          run_id=49140783988
+          artifact_id=16687751335
+          artifact_digest=fd366ecc357902af293b1174884312dfd020cc284c4716ccafa6e10dd1f020dc
+          apk_digest=00273d1f26593380ac34ce9a69fb37af9780c849827d19cf75fb013059b9e14b
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" | jq -e --arg sha "$source_sha" '.conclusion == "success" and .head_sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts" | jq -e --argjson id "$artifact_id" --arg digest "sha256:$artifact_digest" '.artifacts | any(.id == $id and .name == "HackerKeyboardExtended-v2-test" and .digest == $digest and .expired == false)'
+          mkdir -p "$RUNNER_TEMP/verified-v2"
+          gh run download "$run_id" --repo "$GITHUB_REPOSITORY" --name HackerKeyboardExtended-v2-test --dir "$RUNNER_TEMP/verified-v2"
+          cd "$RUNNER_TEMP/verified-v2"
+          test -f app-release.apk
+          printf '%s  %s\n' "$apk_digest" app-release.apk | sha256sum --check
+          mv app-release.apk HackersKeyboardExtended-v2.apk
+      - name: Publish stable release from the exact source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="dcf765a40fe2620c46e1959aeebd891826bb21ea"
+          apk="$RUNNER_TEMP/verified-v2/HackersKeyboardExtended-v2.apk"
+          cat > "$RUNNER_TEMP/v2-notes.md" <<'NOTES'
+          Second official release of Hacker's Keyboard Extended, based on Hacker's Keyboard 1.41.1.
+
+          ### Changes since Extended v1
+          - Refresh Shift immediately after character input to fix capitalization during overlapping touches.
+          - Preserve the press-time Shift state when opening a popup by long press or sliding.
+          - Use intrinsic key-icon dimensions.
+
+          ### APK
+          - Version: v1.41.1-extended.2 (1041003)
+          - Package: org.pocketworkstation.pckeyboard
+          - Android 4.0+ (API 14), target API 26
+          - Native libraries: armeabi-v7a, arm64-v8a, x86, x86_64
+          - Signed with the same public AOSP testkey as Extended v1, using v1 signing only.
+          - Rebuilt from the reconstructed source. Build, signature and preference checks passed.
+
+          SHA-256: `00273d1f26593380ac34ce9a69fb37af9780c849827d19cf75fb013059b9e14b`
+          NOTES
+          # Refuse to overwrite an existing v2 tag or release.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/tags/v2 -f sha="$source_sha"
+          gh release create v2 "$apk" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Hacker's Keyboard Extended v2" --notes-file "$RUNNER_TEMP/v2-notes.md" --latest
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/v2" | jq -e --arg digest "sha256:00273d1f26593380ac34ce9a69fb37af9780c849827d19cf75fb013059b9e14b" '.draft == false and .prerelease == false and (.assets | any(.name == "HackersKeyboardExtended-v2.apk" and .state == "uploaded" and .digest == $digest))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v2" | jq -e --arg sha "$source_sha" '.object.sha == $sha'
