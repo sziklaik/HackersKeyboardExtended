@@ -520,10 +520,10 @@ public class PointerTracker {
             tryOpenPopupBySliding(curKey, newKey);
             return true;
         }
-        // The v1 APK uses >= here (not the upstream < comparison).
+        // The reference v1 DEX branches to true when distance is strictly below hysteresis.
         return isValidKeyIndex(curKey)
                 && getSquareDistanceToKeyEdge(x, y, mKeys[curKey])
-                        >= mKeyHysteresisDistanceSquared;
+                        < mKeyHysteresisDistanceSquared;
     }
 
     private void tryOpenPopupBySliding(int from, int to) {

@@ -39,7 +39,7 @@
     
     <string name="key_ae03_main">3</string>
     <string name="key_ae03_shift">#</string>
-    <string name="key_ae03_alt">3#Â³Â¾â…œâ™¥â™ â™¦â™£</string>
+    <string name="key_ae03_alt">3#Â³Â¾â…œâ™¥â™ â™¦â™£</string>
     
     <string name="key_ae04_main">4</string>
     <string name="key_ae04_shift">$</string>
@@ -59,7 +59,7 @@
     
     <string name="key_ae08_main">8</string>
     <string name="key_ae08_shift">*</string>
-    <string name="key_ae08_alt">8*â€¢â˜…âˆžâ€ â€¡</string>
+    <string name="key_ae08_alt">8*â€¢â˜…âˆžâ€ â€¡</string>
     
     <string name="key_ae09_main">9</string>
     <string name="key_ae09_shift">(</string>
@@ -75,7 +75,7 @@
     
     <string name="key_ae12_main">=</string>
     <string name="key_ae12_shift">+</string>
-    <string name="key_ae12_alt">=+â‰ˆâ‰ Â±Ã—Ã·</string>
+    <string name="key_ae12_alt">=+â‰ˆâ‰ Â±Ã—Ã·</string>
 
 
     <string name="key_ad01_main">ු</string>

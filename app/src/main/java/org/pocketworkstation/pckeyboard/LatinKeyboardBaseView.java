@@ -1208,7 +1208,7 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                 && (mShowPreview
                         || (hidePreviewOrShowSpaceKeyPreview && isLanguageSwitchEnabled))) {
             if (keyIndex == NOT_A_KEY) {
-                mHandler.cancelPopupPreview();
+                mHandler.cancelAllMessages();
                 mHandler.dismissPreview(mDelayAfterPreview);
             } else if (tracker != null) {
                 int delay = mShowPreview ? mDelayBeforePreview : mDelayBeforeSpacePreview;

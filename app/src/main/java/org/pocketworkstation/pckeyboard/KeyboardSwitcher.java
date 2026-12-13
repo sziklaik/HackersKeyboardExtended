@@ -674,18 +674,9 @@ public class KeyboardSwitcher implements
     private void updateSettingsKeyState(SharedPreferences prefs) {
         Resources resources = mInputMethodService.getResources();
         final String settingsKeyMode = prefs.getString(
-                LatinIMESettings.PREF_SETTINGS_KEY, resources
-                        .getString(DEFAULT_SETTINGS_KEY_MODE));
-        // We show the settings key when 1) SETTINGS_KEY_MODE_ALWAYS_SHOW or
-        // 2) SETTINGS_KEY_MODE_AUTO and there are two or more enabled IMEs on
-        // the system
-        if (settingsKeyMode.equals(resources
-                .getString(SETTINGS_KEY_MODE_ALWAYS_SHOW))
-                || (settingsKeyMode.equals(resources
-                        .getString(SETTINGS_KEY_MODE_AUTO)))) {
-            mHasSettingsKey = true;
-        } else {
-            mHasSettingsKey = false;
-        }
+                LatinIMESettings.PREF_SETTINGS_KEY, null);
+        mHasSettingsKey = resources.getString(SETTINGS_KEY_MODE_ALWAYS_SHOW)
+                .equals(settingsKeyMode)
+                || resources.getString(SETTINGS_KEY_MODE_AUTO).equals(settingsKeyMode);
     }
 }

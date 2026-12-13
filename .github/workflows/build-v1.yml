@@ -19,13 +19,17 @@ jobs:
           packages: 'platform-tools'
       - name: Install Android SDK components
         run: |
-          sdkmanager "platforms;android-26" "build-tools;28.0.3" "ndk;21.4.7075529" "cmake;3.22.1"
+          sdkmanager "platforms;android-26" "build-tools;28.0.3" "cmake;3.22.1"
+          # The original v1 ELF notes identify NDK r18b (build 5063045).
+          mkdir -p "$RUNNER_TEMP/ndk-r18b"
+          curl --fail --location --retry 3 https://dl.google.com/android/repository/android-ndk-r18b-linux-x86_64.zip -o "$RUNNER_TEMP/ndk-r18b.zip"
+          unzip -q "$RUNNER_TEMP/ndk-r18b.zip" -d "$RUNNER_TEMP/ndk-r18b"
           printf 'sdk.dir=%s\n' "$ANDROID_HOME" > local.properties
       - name: Compile JNI library for all four ABIs
         shell: bash
         run: |
           set -euo pipefail
-          ndk="$ANDROID_HOME/ndk/21.4.7075529"
+          ndk="$RUNNER_TEMP/ndk-r18b/android-ndk-r18b"
           cmake="$ANDROID_HOME/cmake/3.22.1/bin/cmake"
           ninja="$ANDROID_HOME/cmake/3.22.1/bin/ninja"
           for abi in armeabi-v7a arm64-v8a x86 x86_64; do
@@ -41,6 +45,18 @@ jobs:
               -DANDROID_STL=c++_static -DCMAKE_BUILD_TYPE=Release
             "$cmake" --build "$build" --parallel 2
             install -D "$build/libjni_pckeyboard.so" "app/src/main/jniLibs/$abi/libjni_pckeyboard.so"
+            # Strip debug information as in the original release APK.
+            case "$abi" in
+              armeabi-v7a) triple=arm-linux-androideabi ;;
+              arm64-v8a) triple=aarch64-linux-android ;;
+              x86) triple=i686-linux-android ;;
+              x86_64) triple=x86_64-linux-android ;;
+            esac
+            strip=$(find "$ndk/toolchains" -type f -name "$triple-strip" | head -n 1)
+            if [ -z "$strip" ]; then
+              strip="$ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip"
+            fi
+            "$strip" --strip-unneeded "app/src/main/jniLibs/$abi/libjni_pckeyboard.so"
           done
       - uses: actions/setup-java@v4
         with:
@@ -49,12 +65,12 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '4.6'
-      - name: Build debug APK
-        run: gradle --no-daemon -PprebuiltNative :app:assembleDebug --stacktrace
+      - name: Build release-mode test APK
+        run: gradle --no-daemon -PprebuiltNative -PciTestSigning :app:assembleRelease --stacktrace
       - name: Verify native libraries and APK metadata
         run: |
           set -euo pipefail
-          apk=app/build/outputs/apk/debug/app-debug.apk
+          apk=app/build/outputs/apk/release/app-release.apk
           for abi in armeabi-v7a arm64-v8a x86 x86_64; do
             unzip -l "$apk" | grep "lib/$abi/libjni_pckeyboard.so"
           done
@@ -63,5 +79,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: HackerKeyboardExtended-v1-test
-          path: app/build/outputs/apk/debug/*.apk
+          path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error

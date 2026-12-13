@@ -38,22 +38,19 @@ class MiniKeyboardKeyDetector extends KeyDetector {
 
     @Override
     public int getKeyIndexAndNearbyCodes(int x, int y, int[] allKeys) {
-        final Key[] keys = getKeys();
-        final int touchX = getTouchX(x);
-        final int touchY = getTouchY(y);
+        // Historical Extended v1: choose the nearest popup key without a distance limit.
+        final Key[] keys = mKeys;
+        final int touchY = y + mCorrectionY;
         int closestKeyIndex = LatinKeyboardBaseView.NOT_A_KEY;
-        int closestKeyDist = (y < 0) ? mSlideAllowanceSquareTop : mSlideAllowanceSquare;
-        final int keyCount = keys.length;
-        for (int i = 0; i < keyCount; i++) {
+        for (int i = 0; i < keys.length; i++) {
             final Key key = keys[i];
-            int dist = key.squaredDistanceFrom(touchX, touchY);
-            if (dist < closestKeyDist) {
+            final int dist = key.squaredDistanceFrom(x, touchY);
+            if (closestKeyIndex < 0
+                    || dist < keys[closestKeyIndex].squaredDistanceFrom(x, touchY)) {
                 closestKeyIndex = i;
-                closestKeyDist = dist;
+                if (allKeys != null) allKeys[0] = key.getPrimaryCode();
             }
         }
-        if (allKeys != null && closestKeyIndex != LatinKeyboardBaseView.NOT_A_KEY)
-            allKeys[0] = keys[closestKeyIndex].getPrimaryCode();
         return closestKeyIndex;
     }
 }

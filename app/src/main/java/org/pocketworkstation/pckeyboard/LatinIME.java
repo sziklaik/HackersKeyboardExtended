@@ -2250,7 +2250,9 @@ public class LatinIME extends InputMethodService implements
         int newState = Keyboard.SHIFT_ON;
         if (mKeyboardSwitcher.isAlphabetMode()) {
             mSavedShiftState = getShiftState();
-            if (mSavedShiftState == Keyboard.SHIFT_LOCKED) newState = Keyboard.SHIFT_CAPS;
+            if (mSavedShiftState != Keyboard.SHIFT_OFF) {
+                newState = nextShiftState(mSavedShiftState, true);
+            }
         }
         handleShiftInternal(true, newState);
     }

@@ -26,7 +26,7 @@ import java.util.List;
 abstract class KeyDetector {
     protected Keyboard mKeyboard;
 
-    private Key[] mKeys;
+    protected Key[] mKeys;
 
     protected int mCorrectionX;
 
