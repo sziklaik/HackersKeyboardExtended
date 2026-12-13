@@ -78,6 +78,8 @@ jobs:
           "$tools/apksigner" sign --ks "$HOME/.android/debug.keystore" --ks-key-alias androiddebugkey --ks-pass pass:android --key-pass pass:android --out "$RUNNER_TEMP/verified.apk" "$RUNNER_TEMP/aligned.apk"
           "$tools/apksigner" verify --verbose "$RUNNER_TEMP/verified.apk"
           mv "$RUNNER_TEMP/verified.apk" "$apk"
+      - name: Verify compiled Extended v1 preference values
+        run: python3 tools/verify_v1_preferences.py app/build/outputs/apk/release/app-release.apk
       - name: Verify native libraries and APK metadata
         run: |
           set -euo pipefail
