@@ -67,6 +67,9 @@ jobs:
           gradle-version: '4.6'
       - name: Build release-mode test APK
         run: gradle --no-daemon -PprebuiltNative :app:assembleRelease --stacktrace
+      - name: Install current APK signer (separate from legacy build tools)
+        shell: bash
+        run: JAVA_HOME="$JAVA_HOME_17_X64" sdkmanager "build-tools;35.0.0"
       - name: Normalize DEX and sign with original AOSP testkey (v1 only)
         shell: bash
         run: |
@@ -74,6 +77,8 @@ jobs:
           unsigned=app/build/outputs/apk/release/app-release-unsigned.apk
           apk=app/build/outputs/apk/release/app-release.apk
           tools="$ANDROID_HOME/build-tools/28.0.3"
+          signer="$ANDROID_HOME/build-tools/35.0.0/apksigner"
+          export JAVA_HOME="$JAVA_HOME_17_X64"
           signing="$RUNNER_TEMP/aosp-testkey"
           mkdir -p "$signing"
           base="https://android.googlesource.com/platform/build/+/refs/tags/android-9.0.0_r1/target/product/security"
@@ -84,13 +89,14 @@ jobs:
           test "$actual" = "$expected"
           python3 tools/normalize_dex_header.py "$unsigned" "$RUNNER_TEMP/normalized.apk"
           "$tools/zipalign" -f 4 "$RUNNER_TEMP/normalized.apk" "$RUNNER_TEMP/aligned.apk"
-          "$tools/apksigner" sign --key "$signing/testkey.pk8" --cert "$signing/testkey.x509.pem" \
+          "$signer" sign --key "$signing/testkey.pk8" --cert "$signing/testkey.x509.pem" \
             --v1-signer-name ANDROIDT --v1-signing-enabled true \
-            --v2-signing-enabled false \
+            --v2-signing-enabled false --v3-signing-enabled false --v4-signing-enabled false \
             --out "$apk" "$RUNNER_TEMP/aligned.apk"
-          "$tools/apksigner" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/apk-signature.txt"
+          "$signer" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/apk-signature.txt"
           grep -F "Verified using v1 scheme (JAR signing): true" "$RUNNER_TEMP/apk-signature.txt"
           grep -F "Verified using v2 scheme (APK Signature Scheme v2): false" "$RUNNER_TEMP/apk-signature.txt"
+          grep -F "Verified using v3 scheme (APK Signature Scheme v3): false" "$RUNNER_TEMP/apk-signature.txt"
           grep -F "Signer #1 certificate SHA-256 digest: $expected" "$RUNNER_TEMP/apk-signature.txt"
           # v2 and v3 both require an APK Signing Block before the ZIP central directory.
           python3 - "$apk" <<'PY'
