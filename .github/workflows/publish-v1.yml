@@ -1,0 +1,63 @@
+name: Publish verified Extended v1
+on:
+  push:
+    branches: [publish-v1]
+    paths:
+      - '.github/workflows/publish-v1.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download and verify the exact device-tested APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="a677a6c066a05f451adb5646379a9986fb20908b"
+          run_id=49137830804
+          artifact_id=16686540831
+          artifact_digest=c5a0dc3b363d90d20d8277462918d033be7ce7483c1aecaafb9439ac8f1e9de9
+          apk_digest=626833afd852662d4f16769ee204f4fd80c604b595ab069917b3f28c6aba35eb
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" | jq -e --arg sha "$source_sha" '.conclusion == "success" and .head_sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts" | jq -e --argjson id "$artifact_id" --arg digest "sha256:$artifact_digest" '.artifacts | any(.id == $id and .name == "HackerKeyboardExtended-v1-test" and .digest == $digest and .expired == false)'
+          mkdir -p "$RUNNER_TEMP/verified-v1"
+          gh run download "$run_id" --repo "$GITHUB_REPOSITORY" --name HackerKeyboardExtended-v1-test --dir "$RUNNER_TEMP/verified-v1"
+          cd "$RUNNER_TEMP/verified-v1"
+          test -f app-release.apk
+          printf '%s  %s\n' "$apk_digest" app-release.apk | sha256sum --check
+          mv app-release.apk HackersKeyboardExtended-v1.apk
+      - name: Publish stable release from the exact tested source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_sha="a677a6c066a05f451adb5646379a9986fb20908b"
+          apk="$RUNNER_TEMP/verified-v1/HackersKeyboardExtended-v1.apk"
+          cat > "$RUNNER_TEMP/v1-notes.md" <<'NOTES'
+          First official release of Hacker's Keyboard Extended, based on Hacker's Keyboard 1.41.1.
+
+          ### Features
+          - Touch-down typing, enabled by default.
+          - Instant popup opening by sliding toward the center of the keyboard.
+          - Three selectable secondary-character replacement methods.
+          - Adjustable vertical touch correction (0–16 dp).
+
+          ### APK
+          - Version: v1.41.1-extended.1
+          - Package: org.pocketworkstation.pckeyboard
+          - Android 4.0+ (API 14), target API 26
+          - Native libraries: armeabi-v7a, arm64-v8a, x86, x86_64
+          - Signed with the same public AOSP testkey as the original Extended APK, using v1 signing only.
+          - Built from the reconstructed source; the maintainer confirmed the rebuilt APK works on their device.
+
+          SHA-256: `626833afd852662d4f16769ee204f4fd80c604b595ab069917b3f28c6aba35eb`
+          NOTES
+          # Refuse to overwrite an existing v1 tag or release.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/tags/v1 -f sha="$source_sha"
+          gh release create v1 "$apk" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Hacker's Keyboard Extended v1" --notes-file "$RUNNER_TEMP/v1-notes.md" --latest
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/v1" | jq -e '.draft == false and .prerelease == false and (.assets | any(.name == "HackersKeyboardExtended-v1.apk" and .state == "uploaded"))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v1" | jq -e --arg sha "$source_sha" '.object.sha == $sha'
