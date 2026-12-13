@@ -116,18 +116,6 @@ public class ComposeSequence {
         return mMap.get(key);
     }
 
-    private static String showString(String in) {
-        // TODO Auto-generated method stub
-        StringBuilder out = new StringBuilder(in);
-        out.append("{");
-        for (int i = 0; i < in.length(); ++i) {
-            if (i > 0) out.append(",");
-            out.append((int) in.charAt(i));
-        }
-        out.append("}");
-        return out.toString();
-    }
-
     private static boolean isValid(String partialKey) {
         if (partialKey == null || partialKey.length() == 0) {
             return false;

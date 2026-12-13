@@ -16,7 +16,6 @@
 
 package org.pocketworkstation.pckeyboard;
 
-import org.pocketworkstation.pckeyboard.LatinIMEUtil.RingCharBuffer;
 
 import com.google.android.voiceime.VoiceRecognitionTrigger;
 
@@ -1004,7 +1003,6 @@ public class LatinIME extends InputMethodService implements
             }
         }
         mJustAccepted = false;
-        postUpdateShiftKeyState();
 
         // Make a note of the cursor position
         mLastSelectionStart = newSelStart;
@@ -1284,17 +1282,6 @@ public class LatinIME extends InputMethodService implements
             }
             updateSuggestions();
         }
-    }
-
-    private void postUpdateShiftKeyState() {
-        // TODO(klausw): disabling, I have no idea what this is supposed to accomplish.
-//        //updateShiftKeyState(getCurrentInputEditorInfo());
-//
-//        // FIXME: why the delay?
-//        mHandler.removeMessages(MSG_UPDATE_SHIFT_STATE);
-//        // TODO: Should remove this 300ms delay?
-//        mHandler.sendMessageDelayed(mHandler
-//                .obtainMessage(MSG_UPDATE_SHIFT_STATE), 300);
     }
 
     public void updateShiftKeyState(EditorInfo attr) {
@@ -2073,7 +2060,6 @@ public class LatinIME extends InputMethodService implements
             if (primaryCode != ASCII_ENTER) {
                 mJustAddedAutoSpace = false;
             }
-            RingCharBuffer.getInstance().push((char) primaryCode, x, y);
             if (isWordSeparator(primaryCode)) {
                 handleSeparator(primaryCode);
             } else {
@@ -2151,7 +2137,6 @@ public class LatinIME extends InputMethodService implements
         } else {
             deleteChar = true;
         }
-        postUpdateShiftKeyState();
         TextEntryState.backspace();
         if (TextEntryState.getState() == TextEntryState.State.UNDO_COMMIT) {
             revertLastWord(deleteChar);
@@ -2469,26 +2454,6 @@ public class LatinIME extends InputMethodService implements
         return isPredictionOn();
     }
 
-    // Retain the original anonymous Runnable class present in the reference APK.
-    @SuppressWarnings("unused")
-    private void unusedLegacyKeyboardViewRunnable() {
-        mHandler.post(new Runnable() {
-            public void run() {
-                LatinKeyboardView view = mKeyboardSwitcher.getInputView(); 
-                if (view != null) {
-                    ViewParent p = view.getParent();
-                    if (p != null && p instanceof ViewGroup) {
-                        ((ViewGroup) p).removeView(view);
-                    }
-                    setInputView(mKeyboardSwitcher.getInputView());
-                }
-                setCandidatesViewShown(true);
-                updateInputViewShown();
-                postUpdateSuggestions();
-            }
-        });
-    }
-
     static void switchToKeyboardView() {
         sInstance.updateShiftKeyState(sInstance.getCurrentInputEditorInfo());
     }
@@ -2695,9 +2660,6 @@ public class LatinIME extends InputMethodService implements
         }
     }
 
-    private void rememberReplacedWord(CharSequence suggestion) {
-    }
-
     /**
      * Commits the chosen word to the text field and saves it for later
      * retrieval.
@@ -2716,7 +2678,6 @@ public class LatinIME extends InputMethodService implements
         }
         InputConnection ic = getCurrentInputConnection();
         if (ic != null) {
-            rememberReplacedWord(suggestion);
             ic.commitText(suggestion, 1);
         }
         saveWordInHistory(suggestion);
@@ -3481,13 +3442,6 @@ public class LatinIME extends InputMethodService implements
         }
 
         updateShiftKeyState(getCurrentInputEditorInfo());
-    }
-
-    public static <E> ArrayList<E> newArrayList(E... elements) {
-        int capacity = (elements.length * 110) / 100 + 5;
-        ArrayList<E> list = new ArrayList<E>(capacity);
-        Collections.addAll(list, elements);
-        return list;
     }
 
     @Override

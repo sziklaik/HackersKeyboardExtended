@@ -124,7 +124,6 @@ public class TextEntryState {
         sTypedChars += typedWord.length();
         sActualChars += actualWord.length();
         sState = State.ACCEPTED_DEFAULT;
-        displayState();
     }
 
     // State.ACCEPTED_DEFAULT will be changed to other sub-states
@@ -139,18 +138,15 @@ public class TextEntryState {
                 sState = State.ACCEPTED_DEFAULT;
                 break;
         }
-        displayState();
     }
 
     public static void manualTyped(CharSequence typedWord) {
         sState = State.START;
-        displayState();
     }
 
     public static void acceptedTyped(CharSequence typedWord) {
         sWordNotInDictionaryCount++;
         sState = State.PICKED_SUGGESTION;
-        displayState();
     }
 
     public static void acceptedSuggestion(CharSequence typedWord, CharSequence actualWord) {
@@ -164,12 +160,6 @@ public class TextEntryState {
         } else {
             sState = State.PICKED_SUGGESTION;
         }
-        displayState();
-    }
-
-    public static void selectedForCorrection() {
-        sState = State.CORRECTING;
-        displayState();
     }
 
     public static void typedCharacter(char c, boolean isSeparator) {
@@ -225,7 +215,6 @@ public class TextEntryState {
                 sState = State.START;
                 break;
         }
-        displayState();
     }
     
     public static void backspace() {
@@ -236,12 +225,10 @@ public class TextEntryState {
             sState = State.IN_WORD;
         }
         sBackspaceCount++;
-        displayState();
     }
 
     public static void reset() {
         sState = State.START;
-        displayState();
     }
 
     public static State getState() {
@@ -255,28 +242,5 @@ public class TextEntryState {
         return sState == State.CORRECTING || sState == State.PICKED_CORRECTION;
     }
 
-    public static void keyPressedAt(Key key, int x, int y) {
-        if (LOGGING && sKeyLocationFile != null && key.codes[0] >= 32) {
-            String out = 
-                    "KEY: " + (char) key.codes[0] 
-                    + " X: " + x 
-                    + " Y: " + y
-                    + " MX: " + (key.x + key.width / 2)
-                    + " MY: " + (key.y + key.height / 2) 
-                    + "\n";
-            try {
-                sKeyLocationFile.write(out.getBytes());
-            } catch (IOException ioe) {
-                // TODO: May run out of space
-            }
-        }
-    }
-
-    private static void displayState() {
-        if (DBG) {
-            //Log.w(TAG, "State = " + sState, new Throwable());
-            Log.i(TAG, "State = " + sState);
-        }
-    }
 }
 

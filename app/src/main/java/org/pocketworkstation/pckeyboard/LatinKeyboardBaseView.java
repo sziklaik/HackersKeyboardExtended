@@ -794,10 +794,6 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
         return mShowPreview;
     }
 
-    private boolean isBlackSym() {
-        return mSymbolColorScheme == 1;
-    }
-
     public void setPopupParent(View v) {
         mMiniKeyboardParent = v;
     }
@@ -1626,10 +1622,6 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
 
     private boolean isNonMicLatinF1Key(Key key) {
         return isLatinF1Key(key) && key.label != null;
-    }
-
-    private static boolean isNumberAtEdgeOfPopupChars(Key key) {
-        return isNumberAtLeftmostPopupChar(key) || isNumberAtRightmostPopupChar(key);
     }
 
     /* package */ static boolean isNumberAtLeftmostPopupChar(Key key) {

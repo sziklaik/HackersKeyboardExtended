@@ -30,38 +30,44 @@
         <Key
             android:keyLabel="1"
             android:popupKeyboard="@xml/kbd_popup_template"
-            android:popupCharacters="¹½⅓¼⅛"
+            android:popupCharacters="¹½⅓¼⅕⅙⅐⅛⅑"
             android:keyEdgeFlags="left" />
         <Key
             android:keyLabel="2"
             android:popupKeyboard="@xml/kbd_popup_template"
-            android:popupCharacters="²⅔" />
+            android:popupCharacters="²⅔⅖" />
         <Key
             android:keyLabel="3"
             android:popupKeyboard="@xml/kbd_popup_template"
-            android:popupCharacters="³¾⅜" />
+            android:popupCharacters="³¾⅗⅜" />
         <Key
             android:keyLabel="4"
             android:popupKeyboard="@xml/kbd_popup_template"
-            android:popupCharacters="⁴" />
+            android:popupCharacters="⁴⅘" />
         <Key
             android:keyLabel="5"
             android:popupKeyboard="@xml/kbd_popup_template"
-            android:popupCharacters="⅝" />
+            android:popupCharacters="⁵⅚⅝" />
         <Key
-            android:keyLabel="6" />
+            android:keyLabel="6"
+            android:popupKeyboard="@xml/kbd_popup_template"
+            android:popupCharacters="⁶" />
         <Key
             android:keyLabel="7"
             android:popupKeyboard="@xml/kbd_popup_template"
-            android:popupCharacters="⅞" />
+            android:popupCharacters="⁷⅞" />
         <Key
-            android:keyLabel="8" />
+            android:keyLabel="8"
+            android:popupKeyboard="@xml/kbd_popup_template"
+            android:popupCharacters="⁸" />
         <Key
-            android:keyLabel="9" />
+            android:keyLabel="9"
+            android:popupKeyboard="@xml/kbd_popup_template"
+            android:popupCharacters="⁹" />
         <Key
             android:keyLabel="0"
             android:popupKeyboard="@xml/kbd_popup_template"
-            android:popupCharacters="ⁿ∅"
+            android:popupCharacters="⁰⅒ⁿ∅"
             android:keyEdgeFlags="right" />
     </Row>
     <Row>

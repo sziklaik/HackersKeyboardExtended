@@ -96,7 +96,10 @@ public class LatinIMESettings extends PreferenceActivity
                     .removePreference(mQuickFixes);
         }
         
-        Log.i(TAG, "compactModeEnabled=" + LatinIME.sKeyboardSettings.compactModeEnabled);
+        // Extended v4 restores the input connection information summary.
+        GlobalKeyboardSettings settings = LatinIME.sKeyboardSettings;
+        mInputConnectionInfo.setSummary(String.format("%s type=%s",
+                settings.editorPackageName, inputTypeDesc(settings.editorInputType)));
         if (!LatinIME.sKeyboardSettings.compactModeEnabled) {
             CharSequence[] oldEntries = mKeyboardModePortraitPreference.getEntries();
             CharSequence[] oldValues = mKeyboardModePortraitPreference.getEntryValues();
@@ -279,6 +282,4 @@ public class LatinIMESettings extends PreferenceActivity
         }
     }
 
-    private void updateVoicePreference() {
-    }
 }
