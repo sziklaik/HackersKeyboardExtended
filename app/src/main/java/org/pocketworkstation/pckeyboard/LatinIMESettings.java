@@ -246,10 +246,9 @@ public class LatinIMESettings extends PreferenceActivity
                 res.getStringArray(R.array.settings_key_modes)
                 [mSettingsKeyPreference.findIndexOfValue(mSettingsKeyPreference.getValue())]);
 
-        mInputConnectionInfo.setSummary(String.format("%s type=%s",
-                LatinIME.sKeyboardSettings.editorPackageName,
-                inputTypeDesc(LatinIME.sKeyboardSettings.editorInputType)
-                ));
+        ListPreference replacement = (ListPreference) findPreference("replaceText");
+        CheckBoxPreference touchDown = (CheckBoxPreference) findPreference("compactModeEnabled");
+        replacement.setEnabled(touchDown.isChecked());
     }
 
     private void showVoiceConfirmation() {

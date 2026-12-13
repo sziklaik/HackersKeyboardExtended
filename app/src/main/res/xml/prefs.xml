@@ -90,7 +90,7 @@
             android:persistent="true"
             android:entryValues="@array/settings_key_modes_values"
             android:entries="@array/settings_key_modes"
-            android:defaultValue="@string/settings_key_mode_auto"
+            android:defaultValue="@string/settings_key_mode_always_hide"
             />
 
     <ListPreference
@@ -99,7 +99,7 @@
             android:persistent="true"
             android:entryValues="@array/voice_input_modes_values"
             android:entries="@array/voice_input_modes"
-            android:defaultValue="@string/voice_mode_symbols"
+            android:defaultValue="@string/voice_mode_off"
             />
 
     <PreferenceScreen
@@ -194,7 +194,35 @@
             android:persistent="true" 
             android:entries="@array/slide_keys_entries"
             android:entryValues="@array/slide_keys_values"
+            android:defaultValue="8"
+            />
+
+    <org.pocketworkstation.pckeyboard.SeekBarPreferenceString
+            android:key="keyboard_vertical_correction"
+            android:title="Vertical touch correction"
+            android:defaultValue="8"
+            android:persistent="true"
+            hk:minValue="0"
+            hk:maxValue="16"
+            hk:step="1"
+            hk:displayFormat="%.0f dp"
+            />
+
+    <CheckBoxPreference
+            android:key="compactModeEnabled"
+            android:title="Touch-down mode"
+            android:defaultValue="true"
+            android:persistent="true"
+            />
+
+    <org.pocketworkstation.pckeyboard.AutoSummaryListPreference
+            android:key="replaceText"
+            android:title="Secondary character replacement"
+            android:entries="@array/popup_replace_method_entries"
+            android:entryValues="@array/popup_replace_method_values"
             android:defaultValue="0"
+            android:dependency="compactModeEnabled"
+            android:persistent="true"
             />
     </PreferenceCategory>
 

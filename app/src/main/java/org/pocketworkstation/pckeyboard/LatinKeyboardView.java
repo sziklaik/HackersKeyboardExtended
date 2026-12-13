@@ -242,6 +242,7 @@ public class LatinKeyboardView extends LatinKeyboardBaseView {
             // Long pressing on 0 in phone number keypad gives you a '+'.
             return invokeOnKey('+');
         } else {
+            mDisableDisambiguation = true;
             return super.onLongPress(key);
         }
     }

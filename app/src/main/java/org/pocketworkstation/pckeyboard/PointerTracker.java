@@ -23,6 +23,7 @@ import org.pocketworkstation.pckeyboard.LatinKeyboardBaseView.OnKeyboardActionLi
 import org.pocketworkstation.pckeyboard.LatinKeyboardBaseView.UIHandler;
 
 import android.content.res.Resources;
+import android.preference.PreferenceManager;
 import org.pocketworkstation.pckeyboard.Keyboard.Key;
 import android.util.Log;
 import android.view.MotionEvent;
@@ -309,12 +310,33 @@ public class PointerTracker {
         if (isValidKeyIndex(keyIndex)) {
             if (mKeys[keyIndex].repeatable) {
                 repeatKey(keyIndex);
+                LatinIME.refreshShiftAfterKey();
                 mHandler.startKeyRepeatTimer(mDelayBeforeKeyRepeatStart, keyIndex, this);
                 mIsRepeatableKey = true;
+            } else if (!isModifierInternal(keyIndex)
+                    && !(mKeyDetector instanceof MiniKeyboardKeyDetector)
+                    && PreferenceManager.getDefaultSharedPreferences(LatinIME.sInstance)
+                            .getBoolean("compactModeEnabled", true)) {
+                sendKeyOnTouchDown();
+                return;
             }
             startLongPressTimer(keyIndex);
         }
         showKeyPreviewAndUpdateKey(keyIndex);
+    }
+
+    // Extended v1: dispatch on DOWN, but retain long-press and popup handling.
+    private void sendKeyOnTouchDown() {
+        int index = mKeyState.getKeyIndex();
+        repeatKey(index);
+        if (mKeyboardLayoutHasBeenChanged) {
+            mKeyboardLayoutHasBeenChanged = false;
+            index = mKeyState.onDownKey(mKeyState.getStartX(),
+                    mKeyState.getStartY(), mKeyState.getDownTime());
+        }
+        mIsRepeatableKey = true;
+        startLongPressTimer(index);
+        showKeyPreviewAndUpdateKey(index);
     }
 
     private static void addSlideKey(Key key) {
@@ -440,8 +462,10 @@ public class PointerTracker {
             detectAndSendKey(keyIndex, x, y, eventTime);
         }
 
-        if (isValidKeyIndex(keyIndex))
-            mProxy.invalidateKey(mKeys[keyIndex]);
+        Key key = getKey(keyIndex);
+        if (key != null && key.getPrimaryCode() > 0) {
+            LatinIME.refreshShiftAfterKey();
+        }
     }
 
     public void onCancelEvent(int x, int y, long eventTime) {
@@ -487,17 +511,36 @@ public class PointerTracker {
     }
 
     private boolean isMinorMoveBounce(int x, int y, int newKey) {
-        if (mKeys == null || mKeyHysteresisDistanceSquared < 0)
-            throw new IllegalStateException("keyboard and/or hysteresis not set");
+        if (mKeys == null || mKeyHysteresisDistanceSquared < 0) return false;
         int curKey = mKeyState.getKeyIndex();
-        if (newKey == curKey) {
+        if (newKey == curKey) return true;
+        if (mProxy instanceof LatinKeyboardView
+                && LatinIME.sKeyboardSettings.sendSlideKeys == 8
+                && isValidKeyIndex(curKey) && isValidKeyIndex(newKey)) {
+            tryOpenPopupBySliding(curKey, newKey);
             return true;
-        } else if (isValidKeyIndex(curKey)) {
-            //return false; // TODO(klausw): tweak this?
-            return getSquareDistanceToKeyEdge(x, y, mKeys[curKey]) < mKeyHysteresisDistanceSquared;
-        } else {
-            return false;
         }
+        // The v1 APK uses >= here (not the upstream < comparison).
+        return isValidKeyIndex(curKey)
+                && getSquareDistanceToKeyEdge(x, y, mKeys[curKey])
+                        >= mKeyHysteresisDistanceSquared;
+    }
+
+    private void tryOpenPopupBySliding(int from, int to) {
+        Key first = mKeys[from], next = mKeys[to];
+        if (first.y != next.y) return;
+        if ((first.popupCharacters == null || first.popupCharacters.length() == 0)
+                && first.popupResId == 0) return;
+        boolean open;
+        if (first.getPrimaryCode() == '.') {
+            open = next.x != first.x;
+        } else {
+            int twiceCenter = 2 * first.x + first.width;
+            int width = mKeyDetector.mKeyboard.getMinWidth();
+            open = (twiceCenter < width && next.x > first.x)
+                    || (twiceCenter > width && next.x < first.x);
+        }
+        if (open) ((LatinKeyboardBaseView) mProxy).openPopupIfRequired(from, this);
     }
 
     private static int getSquareDistanceToKeyEdge(int x, int y, Key key) {
@@ -514,6 +557,7 @@ public class PointerTracker {
 
     private void showKeyPreviewAndUpdateKey(int keyIndex) {
         updateKey(keyIndex);
+        if (mKeyAlreadyProcessed) return;
         // The modifier key, such as shift key, should not be shown as preview when multi-touch is
         // supported. On the other hand, if multi-touch is not supported, the modifier key should
         // be shown as preview.

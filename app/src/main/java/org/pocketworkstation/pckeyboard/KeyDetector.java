@@ -37,11 +37,10 @@ abstract class KeyDetector {
     protected int mProximityThresholdSquare;
 
     public Key[] setKeyboard(Keyboard keyboard, float correctionX, float correctionY) {
-        Log.i("KeyDetector", "KeyDetector correctionX=" + correctionX + " correctionY=" + correctionY);
         if (keyboard == null)
             throw new NullPointerException();
-        mCorrectionX = (int)correctionX;
-        mCorrectionY = (int)correctionY;
+        mCorrectionX = 0;
+        mCorrectionY = (int) (correctionX + correctionY);
         mKeyboard = keyboard;
         List<Key> keys = mKeyboard.getKeys();
         Key[] array = keys.toArray(new Key[keys.size()]);
@@ -54,7 +53,16 @@ abstract class KeyDetector {
     }
 
     protected int getTouchY(int y) {
-        return y + mCorrectionY;
+        int correction = mCorrectionY;
+        int keyHeight = mKeyboard.getKeyHeight();
+        if (keyHeight > 0) {
+            int height = mKeyboard.getHeight();
+            if (y <= 0 || y >= height) return y;
+            if (y < keyHeight) correction = correction * y / keyHeight;
+            else if (y > height - keyHeight)
+                correction = correction * (height - y) / keyHeight;
+        }
+        return y + correction;
     }
 
     protected Key[] getKeys() {

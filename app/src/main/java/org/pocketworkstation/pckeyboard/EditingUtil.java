@@ -64,7 +64,7 @@ public class EditingUtil {
         connection.setComposingText(newText, 1);
     }
 
-    private static int getCursorPosition(InputConnection connection) {
+    static int getCursorPosition(InputConnection connection) {
         ExtractedText extracted = connection.getExtractedText(
             new ExtractedTextRequest(), 0);
         if (extracted == null) {

@@ -41,6 +41,11 @@ import org.pocketworkstation.pckeyboard.Keyboard.Key;
 import android.os.Handler;
 import android.os.Message;
 import android.os.SystemClock;
+import android.preference.PreferenceManager;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.ExtractedText;
+import android.view.inputmethod.ExtractedTextRequest;
+import android.view.inputmethod.InputConnection;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.util.TypedValue;
@@ -671,7 +676,11 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
         mKeyboard = keyboard;
         // Disable correctionX and correctionY, it doesn't seem to work as intended.
         // mKeys = mKeyDetector.setKeyboard(keyboard, -getPaddingLeft(),-getPaddingTop() + mVerticalCorrection);
-        mKeys = mKeyDetector.setKeyboard(keyboard, 0, 0);
+        String offset = PreferenceManager.getDefaultSharedPreferences(getContext())
+                .getString("keyboard_vertical_correction", null);
+        float dp = offset == null ? 8f : Float.parseFloat(offset);
+        float extra = -(dp - 8f) * getResources().getDisplayMetrics().density;
+        mKeys = mKeyDetector.setKeyboard(keyboard, mVerticalCorrection, extra);
         mKeyboardVerticalGap = (int)getResources().getDimension(R.dimen.key_bottom_gap);
         for (PointerTracker tracker : mPointerTrackers) {
             tracker.setKeyboard(mKeys, mKeyHysteresisDistance);
@@ -1318,26 +1327,68 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                 key.x + key.width + getPaddingLeft(), key.y + key.height + getPaddingTop());
     }
 
-    private boolean openPopupIfRequired(int keyIndex, PointerTracker tracker) {
-        // Check if we have a popup layout specified first.
-        if (mPopupLayout == 0) {
-            return false;
-        }
-
+    boolean openPopupIfRequired(int keyIndex, PointerTracker tracker) {
         Key popupKey = tracker.getKey(keyIndex);
         if (popupKey == null)
             return false;
+        int primaryCode = popupKey.getPrimaryCode();
         if (tracker.isInSlidingKeyInput())
             return false;
         boolean result = onLongPress(popupKey);
         if (result) {
             dismissKeyPreview();
+            mOldPreviewKeyIndex = primaryCode;
             mMiniKeyboardTrackerId = tracker.mPointerId;
             // Mark this tracker "already processed" and remove it from the pointer queue
             tracker.setAlreadyProcessed();
             mPointerQueue.remove(tracker);
         }
         return result;
+    }
+
+    // Extended v1 popup replacement: preserve the historical URI override and fallbacks.
+    private void handlePopupKeyV1(int code, int[] nearby, int x, int y) {
+        if (code == mOldPreviewKeyIndex) return;
+        LatinIME ime = (LatinIME) mKeyboardActionListener;
+        if (!PreferenceManager.getDefaultSharedPreferences(ime)
+                .getBoolean("compactModeEnabled", true)) {
+            ime.onKey(code, nearby, x, y);
+            return;
+        }
+        EditorInfo info = ime.getCurrentInputEditorInfo();
+        int method = info != null && (info.inputType & 0xff0) == 0x10 ? 1
+                : Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(ime)
+                        .getString("replaceText", "0"));
+        if (method == 1) {
+            InputConnection ic = ime.getCurrentInputConnection();
+            if (ic != null) {
+                ExtractedText et = ic.getExtractedText(new ExtractedTextRequest(), 0);
+                if (et != null) {
+                    int a = et.startOffset + et.selectionStart;
+                    int b = et.startOffset + et.selectionEnd;
+                    int start = Math.min(a, b), end = Math.max(a, b);
+                    if (start > 0 && ic.setSelection(start - 1, end)) {
+                        ime.onKey(code, nearby, x, y);
+                        return;
+                    }
+                }
+            }
+        } else if (method == 2) {
+            InputConnection ic = ime.getCurrentInputConnection();
+            if (ic != null) {
+                int cursor = EditingUtil.getCursorPosition(ic);
+                if (cursor > 0) {
+                    EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
+                    word.start = cursor - 1;
+                    word.end = cursor;
+                    EditingUtil.underlineWord(ic, word);
+                    ic.commitText(Character.toString((char) code), 1);
+                }
+            }
+            return;
+        }
+        ime.onText(null);
+        ime.onKey(code, nearby, x, y);
     }
 
     private void inflateMiniKeyboardContainer() {
@@ -1350,7 +1401,7 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                 (LatinKeyboardBaseView)container.findViewById(R.id.LatinKeyboardBaseView);
         mMiniKeyboard.setOnKeyboardActionListener(new OnKeyboardActionListener() {
             public void onKey(int primaryCode, int[] keyCodes, int x, int y) {
-                mKeyboardActionListener.onKey(primaryCode, keyCodes, x, y);
+                handlePopupKeyV1(primaryCode, keyCodes, x, y);
                 dismissPopupKeyboard();
             }
 
@@ -1808,6 +1859,7 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
                 mMiniKeyboardPopup.dismiss();
             }
             mMiniKeyboardVisible = false;
+            mOldPreviewKeyIndex = NOT_A_KEY;
             mPointerQueue.releaseAllPointersExcept(null, 0); // https://github.com/klausw/hackerskeyboard/issues/477
             invalidateAllKeys();
         }

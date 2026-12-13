@@ -1,0 +1,14 @@
+# Hacker's Keyboard Extended — v1 reconstruction
+
+Development candidate reconstructed from the historical Extended v1 APK on upstream Hacker's Keyboard 1.41.1 (commit `0e1a65fe37b70dcb0f6b4e0e49cd8a9a23011d46`).
+Original project and license are retained.
+
+- Touch-down typing (enabled by default).
+- Inward slide opens the secondary-character popup; period supports both directions.
+- Three secondary-character replacement options, default delete-then-type.
+- Adjustable vertical touch correction from 0 to 16 dp, default 8 dp.
+- Historical v1 defaults and shift timing retained where identified.
+
+Version: `v1.41.1-extended.1`, versionCode 1041002, original application ID unchanged.
+
+This is a reconstruction candidate, not a verified release. The reference APK SHA-256 is `bfe9244fdd126f1f0720bd51fd893dabf011cf36a61464d5a069a5299bf6fde3`. The source uses named helpers rather than overwriting unrelated methods. EditingUtil.getCursorPosition has package visibility instead of the reference DEX's private visibility, which is necessary for Java source compilation and may change historical composing-region failure behavior. Full APK comparison and device testing remain required. Do not treat this branch as a release.

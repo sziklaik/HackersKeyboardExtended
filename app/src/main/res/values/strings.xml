@@ -506,6 +506,7 @@
         <item>Send last key touched</item>
         <item>Send first and last key</item>
         <item>Send all keys touched during sliding movement</item>
+        <item>Open popup by sliding toward center</item>
     </string-array>
     <string-array name="slide_keys_values">
         <item>0</item>
@@ -513,6 +514,18 @@
         <item>2</item>
         <item>3</item>
         <item>4</item>
+        <item>8</item>
+    </string-array>
+
+    <string-array name="popup_replace_method_entries">
+        <item>Delete previous, then type secondary</item>
+        <item>Select previous, then replace</item>
+        <item>Composing-region replacement</item>
+    </string-array>
+    <string-array name="popup_replace_method_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
     </string-array>
  
     <string name="percent">percent</string>
@@ -590,8 +603,8 @@
         <item>lang_prev</item>
 -       <item>lang_next</item>
     </string-array>    
-    <string name="default_swipe_up">extension</string>
-    <string name="default_swipe_down">close</string>
+    <string name="default_swipe_up">none</string>
+    <string name="default_swipe_down">none</string>
     <string name="default_swipe_left">none</string>
     <string name="default_swipe_right">none</string>
     <string name="default_vol_up">none</string>

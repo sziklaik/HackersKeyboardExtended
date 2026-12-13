@@ -2089,6 +2089,10 @@ public class LatinIME extends InputMethodService implements
     }
 
     public void onText(CharSequence text) {
+        if (text == null) {
+            prepareSecondaryReplacement();
+            return;
+        }
         //mDeadAccentBuffer.clear();  // FIXME
         InputConnection ic = getCurrentInputConnection();
         if (ic == null)
@@ -2116,6 +2120,42 @@ public class LatinIME extends InputMethodService implements
         mJustRevertedSeparator = null;
         mJustAddedAutoSpace = false;
         mEnteredText = text;
+    }
+
+    // Extended v1: keep the original DOWN/UP shift timing.
+    static void refreshShiftAfterKey() {
+        sInstance.updateShiftKeyState(sInstance.getCurrentInputEditorInfo());
+    }
+
+    private void prepareSecondaryReplacement() {
+        InputConnection ic = getCurrentInputConnection();
+        if (ic == null) return;
+        ic.beginBatchEdit();
+        if (mPredicting && mComposing.length() > 0) {
+            int length = mComposing.length();
+            mComposing.delete(length - 1, length);
+            mWord.deleteLast();
+            ic.setComposingText(mComposing, 1);
+            if (length == 1) mPredicting = false;
+        } else {
+            int method = Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(this)
+                    .getString("replaceText", "0"));
+            if (method == 2) {
+                int cursor = EditingUtil.getCursorPosition(ic);
+                if (cursor > 0) {
+                    EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
+                    word.start = cursor - 1;
+                    word.end = cursor;
+                    EditingUtil.underlineWord(ic, word);
+                }
+            } else if (method == 0) {
+                ic.deleteSurroundingText(1, 0);
+            } else {
+                int cursor = EditingUtil.getCursorPosition(ic);
+                if (cursor > 0) ic.setSelection(cursor - 1, cursor);
+            }
+        }
+        ic.endBatchEdit();
     }
 
     public void onCancel() {
@@ -2330,7 +2370,6 @@ public class LatinIME extends InputMethodService implements
         } else {
             sendModifiableKeyChar((char) primaryCode);
         }
-        updateShiftKeyState(getCurrentInputEditorInfo());
         TextEntryState.typedCharacter((char) primaryCode,
                 isWordSeparator(primaryCode));
     }
@@ -3495,22 +3534,7 @@ public class LatinIME extends InputMethodService implements
 
     @Override
     protected void dump(FileDescriptor fd, PrintWriter fout, String[] args) {
-        super.dump(fd, fout, args);
-
-        final Printer p = new PrintWriterPrinter(fout);
-        p.println("LatinIME state :");
-        p.println("  Keyboard mode = " + mKeyboardSwitcher.getKeyboardMode());
-        p.println("  mComposing=" + mComposing.toString());
-        p.println("  mPredictionOnForMode=" + mPredictionOnForMode);
-        p.println("  mCorrectionMode=" + mCorrectionMode);
-        p.println("  mPredicting=" + mPredicting);
-        p.println("  mAutoCorrectOn=" + mAutoCorrectOn);
-        p.println("  mAutoSpace=" + mAutoSpace);
-        p.println("  mCompletionOn=" + mCompletionOn);
-        p.println("  TextEntryState.state=" + TextEntryState.getState());
-        p.println("  mSoundOn=" + mSoundOn);
-        p.println("  mVibrateOn=" + mVibrateOn);
-        p.println("  mPopupOn=" + mPopupOn);
+        // Disabled in the historical v1 APK.
     }
 
     // Characters per second measurement
