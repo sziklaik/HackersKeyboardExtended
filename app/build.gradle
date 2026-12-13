@@ -9,9 +9,11 @@ android {
         versionCode 1041002
         versionName "v1.41.1-extended.1"
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
-        externalNativeBuild {
-            cmake {
-                cppFlags ""
+        if (!project.hasProperty('prebuiltNative')) {
+            externalNativeBuild {
+                cmake {
+                    cppFlags ""
+                }
             }
         }
     }
@@ -21,9 +23,13 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }
-    externalNativeBuild {
-        cmake {
-            path "CMakeLists.txt"
+    // CI compiles these same C++ sources directly with the NDK and CMake,
+    // avoiding the legacy Android Gradle plugin's CMake server protocol.
+    if (!project.hasProperty('prebuiltNative')) {
+        externalNativeBuild {
+            cmake {
+                path "CMakeLists.txt"
+            }
         }
     }
     productFlavors {
