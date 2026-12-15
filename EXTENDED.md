@@ -60,3 +60,9 @@ The published v3 source commit is `11fe770f4d573ef901fdda802781eddd6c45c3a7`. Th
 The historical v4 DEX has 1096 application method definitions with class data compared with 1153 in v3. Of the 1096 common methods, 1079 disassemble identically and 17 have changed instructions. The source reconstruction removes the sudden-jump event filter and its four fields, unused autoplay helpers, old character-buffer logging, unused delayed Shift-update and replacement-history stubs, text-entry state logging, unused contacts dictionary, and other unused helpers identified by comparison. The input connection summary is restored in onResume. The six activities use the exact historical framework theme (Theme.Holo, 0x0103006b). Both symbol layouts contain the ten reference numeric popup strings. The previous v3 replacement behavior and preference defaults remain unchanged.
 
 The original v4 also pruned unused code in dependency classes and removed DEX debug-info sections. This reconstruction retains compiler-generated R/BuildConfig classes and normal dependency packaging; it does not patch generated DEX class data, manually delete library methods, or attempt to reproduce the original binary shrinker. No APK binaries are copied into the source. Automated checks verify the compiled activity themes, numeric popups, preferences, original testkey certificate, v1-only signing, and version metadata. Version v1.41.1-extended.4, code 1041005. Full comparison of the rebuilt APK and device testing remain required.
+
+## Extended v5 beta 1
+
+On the second symbols page (`?123` → `ALT`), **Add shifted** and **Add upper** now exclude the character the key already types. Holding `√` opens no popup. Holding `=` offers `≠≈∞`. **Add self** still includes the current character once.
+
+This beta uses `v1.41.1-extended.5-beta.1` (1041006) and keeps the v4 package ID, signing configuration and shrink-only build.

@@ -552,7 +552,7 @@ public class Keyboard {
             }
         }
 
-        private String getPopupKeyboardContent(boolean isShiftCaps, boolean isShifted, boolean addExtra) {
+        String getPopupKeyboardContent(boolean isShiftCaps, boolean isShifted, boolean addExtra) {
             int mainChar = getPrimaryCode(false, false);
             int shiftChar = getPrimaryCode(false, true);
             int capsChar = getPrimaryCode(true, true);
@@ -577,16 +577,15 @@ public class Keyboard {
             if (addExtra) {
                 StringBuilder extra = new StringBuilder(3 + popup.length());
                 int flags = LatinIME.sKeyboardSettings.popupKeyboardFlags;
-                if ((flags & POPUP_ADD_SELF) != 0) {
-                    // if shifted, add unshifted key to extra, and vice versa
-                    if (isDistinctUppercase && isShiftCaps) {
-                        if (capsChar > 0) { extra.append((char) capsChar); capsChar = 0; }
-                    } else if (isShifted) {
-                        if (shiftChar > 0) { extra.append((char) shiftChar); shiftChar = 0; }
-                    } else {
-                        if (mainChar > 0) { extra.append((char) mainChar); mainChar = 0; }
-                    }
+                // ALT locks Shift even for symbols with no separate shifted character.
+                // Only Add self may include the character this key currently types.
+                int activeChar = getPrimaryCode(isShiftCaps, isShifted);
+                if ((flags & POPUP_ADD_SELF) != 0 && activeChar > 0) {
+                    extra.append((char) activeChar);
                 }
+                if (mainChar == activeChar) mainChar = 0;
+                if (shiftChar == activeChar) shiftChar = 0;
+                if (capsChar == activeChar) capsChar = 0;
 
                 if ((flags & POPUP_ADD_CASE) != 0) {
                     // if shifted, add unshifted key to popup, and vice versa
