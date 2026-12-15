@@ -4,7 +4,7 @@ Hacker's Keyboard Extended is a fork of [Hacker's Keyboard 1.41.1](https://githu
 
 With the default settings, a character appears as soon as you touch its key. You can then slide to choose an alternate character without waiting for a long press.
 
-**[Download v4 (APK)](https://github.com/sziklaik/HackersKeyboardExtended/releases/download/v4/HackersKeyboardExtended-v4.apk)** · [All releases and source code](https://github.com/sziklaik/HackersKeyboardExtended/releases)
+**[Download v4 (APK)](https://github.com/sziklaik/HackersKeyboardExtended/releases/download/v4/HackersKeyboardExtended-v4.apk)** · [All releases and source code](https://github.com/sziklaik/HackersKeyboardExtended/releases) · [XDA discussion and changelog](https://xdaforums.com/t/4800778/)
 
 ## How to type an accented letter
 
