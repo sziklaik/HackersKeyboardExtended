@@ -1,0 +1,66 @@
+name: Publish Extended v5 beta 1
+on:
+  push:
+    branches: [publish-v5-beta.1]
+    paths:
+      - '.github/workflows/publish-v5-beta.1.yml'
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_SHA: 'e01372afa89cdf9c386f8b965215a02f709a99d8'
+      RUN_ID: '49654928470'
+      ARTIFACT_ID: '16934706263'
+      ARTIFACT_DIGEST: 'sha256:6d80eefc780aa646f397c3234c6d32f14acc085844bd8af407161e29c3ba3354'
+      APK_SHA256: '57fc8428a760a331e9a34dfc804b31f844ab47bb439c0571e3dd9c919530af97'
+      TAG: v5-beta.1
+      APK: HackersKeyboardExtended-v5-beta.1.apk
+    steps:
+      - name: Check the source commit and download the tested APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" |
+            jq -e --arg sha "$SOURCE_SHA" '.conclusion == "success" and .head_sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/artifacts" |
+            jq -e --argjson id "$ARTIFACT_ID" --arg digest "$ARTIFACT_DIGEST" '
+              .artifacts | any(.id == $id and .name == "HackersKeyboardExtended-v5-beta.1"
+              and .digest == $digest and .expired == false)'
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name HackersKeyboardExtended-v5-beta.1 --dir "$RUNNER_TEMP/verified"
+          mv "$RUNNER_TEMP/verified/app-release.apk" "$APK"
+          printf '%s  %s\n' "$APK_SHA256" "$APK" | sha256sum --check
+      - name: Publish the beta without changing the stable release
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v4"'
+          cat > notes.md <<'NOTES'
+          On the **?123 → ALT** page, **Add shifted** and **Add upper** now show only alternate characters. Holding **√** no longer opens a popup containing just **√**. Holding **=** now offers **≠≈∞**. **Add self** still includes the key's own character once.
+
+          ### Testing
+          Automated popup, build, resource and signature checks passed. This beta has not been tested on a physical device.
+
+          ### APK
+          - Version `v1.41.1-extended.5-beta.1` (1041006)
+          - Package `org.pocketworkstation.pckeyboard`
+          - Same public AOSP testkey and v1 signing as v4
+          - Same code shrinking settings as v4, with instruction optimization and obfuscation disabled
+
+          Installing this beta updates v4 in place. Returning to v4 may require uninstalling the beta and losing stored settings.
+          NOTES
+          printf '\nSHA-256 `%s`\n' "$APK_SHA256" >> notes.md
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$SOURCE_SHA"
+          gh release create "$TAG" "$APK" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease \
+            --title "Hacker's Keyboard Extended v5 beta 1" --notes-file notes.md
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" |
+            jq -e --arg digest "sha256:$APK_SHA256" --arg name "$APK" '
+              .prerelease and (.draft | not) and (.assets | any(.name == $name and .state == "uploaded" and .digest == $digest))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" | jq -e --arg sha "$SOURCE_SHA" '.object.sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v4"'
