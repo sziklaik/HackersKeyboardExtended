@@ -1,0 +1,68 @@
+name: Publish Extended v5 beta 3
+on:
+  push:
+    branches: [publish-v5-beta.3]
+    paths:
+      - '.github/workflows/publish-v5-beta.3.yml'
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_SHA: '6990f9ea54998f27865c345682d06df3518c12e2'
+      RUN_ID: '52288518445'
+      ARTIFACT_ID: '18048340375'
+      ARTIFACT_DIGEST: 'sha256:b0c90ae53f20bf55e8d072c1f67e9189f87d4129b6ee7fe81217aa464a651515'
+      APK_SHA256: 'e803f822ffe0788408ab92a08b517619293ba7252ad1d6ad113ddc5dbce660dd'
+      TAG: v5-beta.3
+      APK: HackersKeyboardExtended-v5-beta.3.apk
+    steps:
+      - name: Check the source commit and download the tested APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" |
+            jq -e --arg sha "$SOURCE_SHA" '.conclusion == "success" and .head_sha == $sha and .head_branch == "beta/v5" and .event == "push"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/artifacts" |
+            jq -e --argjson id "$ARTIFACT_ID" --arg digest "$ARTIFACT_DIGEST" '
+              .artifacts | any(.id == $id and .name == "HackersKeyboardExtended-v5-beta.3"
+              and .digest == $digest and .expired == false)'
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name HackersKeyboardExtended-v5-beta.3 --dir "$RUNNER_TEMP/verified"
+          mv "$RUNNER_TEMP/verified/app-release.apk" "$APK"
+          printf '%s  %s\n' "$APK_SHA256" "$APK" | sha256sum --check
+      - name: Publish the beta without changing the stable release
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v4"'
+          cat > notes.md <<'NOTES'
+          Android now uses the existing 46 language and region variants for the setup guide, settings, option lists and notifications. The interface follows your Android language preferences. You can switch typing layouts independently.
+
+          Long labels can wrap on the setup screen and the instructions scroll. The theme screen now shows the correct title. This update keeps your saved preferences, including **Disable Tab key** from beta 2.
+
+          ### Testing
+          Automated checks passed for the translations, packaged labels, keyboard behavior, preference values, layouts and APK signature. These checks do not replace native-speaker review or physical device testing. If you spot a translation issue, please include your system language and the name of the screen.
+
+          ### APK
+          - Version `v1.41.1-extended.5-beta.3` (1041008)
+          - Package `org.pocketworkstation.pckeyboard`
+          - Same public AOSP testkey and v1 signing as v4
+          - Same code shrinking settings as v4, with instruction optimization and obfuscation disabled
+
+          Installing this beta updates v4 or earlier v5 betas in place. Returning to an earlier version may require uninstalling the beta and losing stored settings.
+          NOTES
+          printf '\nSHA-256 `%s`\n' "$APK_SHA256" >> notes.md
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$SOURCE_SHA"
+          gh release create "$TAG" "$APK" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --latest=false \
+            --title "Hacker's Keyboard Extended v5 beta 3" --notes-file notes.md
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" |
+            jq -e --arg digest "sha256:$APK_SHA256" --arg name "$APK" '
+              .prerelease and (.draft | not) and (.assets | any(.name == $name and .state == "uploaded" and .digest == $digest))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" | jq -e --arg sha "$SOURCE_SHA" '.object.sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v4"'
