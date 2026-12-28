@@ -109,7 +109,7 @@
     <!-- Option to show/hide the settings key -->
     <string name="prefs_settings_key">Show settings key</string>
     <string name="title_disable_web_tab">Disable Tab key</string>
-    <string name="summary_disable_web_tab">Extend the spacebar over the Tab key in web text fields on the 4-row layout.</string>
+    <string name="summary_disable_web_tab">Use the normal 4-row layout in web text fields.</string>
     <!-- Array of the settings key mode values -->
     <string-array name="settings_key_modes_values" translatable="false">
         <item>@string/settings_key_mode_auto</item>

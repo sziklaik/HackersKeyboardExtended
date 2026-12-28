@@ -20,7 +20,7 @@ For other keys with alternate characters, slide horizontally toward the center o
 | Sliding key events | Controls what happens when you slide from one key to another. | Open popup by sliding toward center |
 | Secondary character replacement | Chooses how a popup character replaces the one already typed in touch-down mode. | Composing-region replacement |
 | Vertical touch correction | Adjusts the vertical touch offset from 0 to 16 dp. | 8 dp |
-| Disable Tab key (v5 beta 2) | Expands the 4-row spacebar into the Tab key’s position in web text fields. Available under **Key layout options**. | Off |
+| Disable Tab key (v5 beta 2) | Uses the normal 4-row layout in web text fields. Available under **Key layout options**. | Off |
 
 If an app leaves the original character in place, try **Select previous, then replace** or **Delete previous, then type secondary** under **Secondary character replacement**.
 

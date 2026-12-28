@@ -50,7 +50,7 @@
     <string name="auto_complete_summary" msgid="6113149638718274624">"A szóköz és az írásjelek használata automatikusan beszúrja a kiemelt szót"</string>
     <string name="prefs_settings_key" msgid="4623341240804046498">"Beállítások billentyű megjelenítése"</string>
     <string name="title_disable_web_tab">Tab billentyű letiltása</string>
-    <string name="summary_disable_web_tab">A négysoros kiosztáson webes szövegmezőkben a szóköz a Tab helyét is elfoglalja.</string>
+    <string name="summary_disable_web_tab">A normál négysoros kiosztás használata a webes szövegmezőkben is.</string>
     <string name="settings_key_mode_auto_name" msgid="2993460277873684680">"Automatikus"</string>
     <string name="settings_key_mode_always_show_name" msgid="3047567041784760575">"Mindig látszik"</string>
     <string name="settings_key_mode_always_hide_name" msgid="7833948046716923994">"Mindig rejtve"</string>

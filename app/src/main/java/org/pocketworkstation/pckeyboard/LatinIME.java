@@ -859,8 +859,11 @@ public class LatinIME extends InputMethodService implements
             } else if (variation == EditorInfo.TYPE_TEXT_VARIATION_FILTER) {
                 mPredictionOnForMode = false;
             } else if (variation == EditorInfo.TYPE_TEXT_VARIATION_WEB_EDIT_TEXT) {
-                mKeyboardSwitcher.setKeyboardMode(KeyboardSwitcher.MODE_WEB,
-                        attribute.imeOptions, enableVoiceButton);
+                // MODE_TEXT is already active. Only the web layout adds Tab.
+                if (!sKeyboardSettings.disableWebTab) {
+                    mKeyboardSwitcher.setKeyboardMode(KeyboardSwitcher.MODE_WEB,
+                            attribute.imeOptions, enableVoiceButton);
+                }
                 // If it's a browser edit field and auto correct is not ON
                 // explicitly, then
                 // disable auto correction, but keep suggestions on.
