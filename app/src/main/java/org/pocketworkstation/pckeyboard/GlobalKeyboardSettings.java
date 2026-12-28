@@ -36,6 +36,8 @@ public final class GlobalKeyboardSettings {
     // Read by Keyboard
     public int popupKeyboardFlags = 0x1;
     public float topRowScale = 1.0f;
+    // Read by LatinKeyboard
+    public boolean disableWebTab = false;
     //
     // Read by LatinKeyboardView
     public boolean showTouchPos = false;
@@ -137,6 +139,12 @@ public final class GlobalKeyboardSettings {
             public void set(String val) { sendSlideKeys = Integer.valueOf(val); }
             public String getDefault() { return "0"; }
             public int getFlags() { return FLAG_PREF_NONE; }
+        });
+
+        addBooleanPref("pref_disable_web_tab", new BooleanPref() {
+            public void set(boolean val) { disableWebTab = val; }
+            public boolean getDefault() { return false; }
+            public int getFlags() { return FLAG_PREF_NEED_RELOAD; }
         });
 
         addBooleanPref("pref_touch_pos", new BooleanPref() {

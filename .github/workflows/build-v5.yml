@@ -65,7 +65,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '4.6'
-      - name: Run popup tests and build the release APK
+      - name: Run keyboard tests and build the release APK
         run: gradle --no-daemon -PprebuiltNative :app:testDebugUnitTest :app:assembleRelease --stacktrace
       - name: Install current APK signer (separate from legacy build tools)
         shell: bash
@@ -127,10 +127,10 @@ jobs:
           done
           "$ANDROID_HOME/build-tools/28.0.3/aapt" dump badging "$apk" > "$RUNNER_TEMP/apk-badging.txt"
           head -n 8 "$RUNNER_TEMP/apk-badging.txt"
-          grep -F "package: name='org.pocketworkstation.pckeyboard' versionCode='1041006' versionName='v1.41.1-extended.5-beta.1'" "$RUNNER_TEMP/apk-badging.txt"
+          grep -F "package: name='org.pocketworkstation.pckeyboard' versionCode='1041007' versionName='v1.41.1-extended.5-beta.2'" "$RUNNER_TEMP/apk-badging.txt"
           sha256sum "$apk"
       - uses: actions/upload-artifact@v4
         with:
-          name: HackersKeyboardExtended-v5-beta.1
+          name: HackersKeyboardExtended-v5-beta.2
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error

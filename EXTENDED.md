@@ -66,3 +66,9 @@ The original v4 also pruned unused code in dependency classes and removed DEX de
 On the second symbols page (`?123` → `ALT`), **Add shifted** and **Add upper** now exclude the character the key already types. Holding `√` opens no popup. Holding `=` offers `≠≈∞`. **Add self** still includes the current character once.
 
 This beta uses `v1.41.1-extended.5-beta.1` (1041006) and keeps the v4 package ID, signing configuration and shrink-only build.
+
+## Extended v5 beta 2
+
+Enable **Settings → Key layout options → Disable Tab key** to extend the 4-row spacebar into the area normally occupied by Tab in web text fields. The option defaults to off. The period and Enter keys stay in place. Tab remains available on the second symbols page and the 5-row layouts.
+
+Version `v1.41.1-extended.5-beta.2` (1041007) retains the beta 1 popup fixes, package ID, signing and build settings.

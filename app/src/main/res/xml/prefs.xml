@@ -93,6 +93,14 @@
             android:defaultValue="@string/settings_key_mode_always_hide"
             />
 
+    <CheckBoxPreference
+            android:key="pref_disable_web_tab"
+            android:title="@string/title_disable_web_tab"
+            android:summary="@string/summary_disable_web_tab"
+            android:persistent="true"
+            android:defaultValue="false"
+            />
+
     <ListPreference
             android:key="voice_mode"
             android:title="@string/voice_input"

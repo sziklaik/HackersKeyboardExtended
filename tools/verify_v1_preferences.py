@@ -146,6 +146,11 @@ def main(apk, replacement_default='0'):
         raise ValueError("replaceText: touch-down dependency missing")
     if prefs["compactModeEnabled"].get("defaultValue") != (18, 0xffffffff):
         raise ValueError("Touch-down mode must default to true")
+    web_tab = prefs["pref_disable_web_tab"]
+    if web_tab.get("defaultValue") != (18, 0) or "dependency" in web_tab:
+        raise ValueError("Disable Tab key must default to off and work in both typing modes")
+    if resolve(web_tab["title"]) != "Disable Tab key":
+        raise ValueError("Incorrect Web Tab preference title")
     print("All Extended preference checks passed.")
 
 

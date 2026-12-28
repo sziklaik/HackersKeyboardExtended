@@ -147,9 +147,25 @@ public class LatinKeyboard extends Keyboard {
         mIsAlphaFullKeyboard = xmlLayoutResId == R.xml.kbd_full;
         mIsFnFullKeyboard = xmlLayoutResId == R.xml.kbd_full_fn || xmlLayoutResId == R.xml.kbd_compact_fn;
         // The index of space key is available only after Keyboard constructor has finished.
-        mSpaceKeyIndexArray = new int[] { indexOf(LatinIME.ASCII_SPACE) };
+        int spaceIndex = indexOf(LatinIME.ASCII_SPACE);
+        applyWebTabPreference(mode, getKeys(), spaceIndex);
+        mSpaceKeyIndexArray = new int[] { spaceIndex };
         // TODO remove this initialization after cleanup
         mVerticalGap = super.getVerticalGap();
+    }
+
+    // Merge before the touch grid is built. Tab widths vary by language.
+    static void applyWebTabPreference(int mode, List<Key> keys, int spaceIndex) {
+        if (!LatinIME.sKeyboardSettings.disableWebTab
+                || (mode != R.id.mode_webentry && mode != R.id.mode_webentry_with_settings_key)
+                || spaceIndex < 0 || spaceIndex + 1 >= keys.size()) return;
+
+        Key space = keys.get(spaceIndex);
+        Key tab = keys.get(spaceIndex + 1);
+        if (tab.codes[0] != '\t' || tab.y != space.y) return;
+
+        space.width = tab.x + tab.width - space.x;
+        keys.remove(spaceIndex + 1);
     }
 
     @Override
