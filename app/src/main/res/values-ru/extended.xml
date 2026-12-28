@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Настройки</string>
+    <string name="main_setup_configure_imes">Включить клавиатуру</string>
+    <string name="main_setup_set_ime">Выбрать клавиатуру</string>
+    <string name="main_setup_get_dicts">Словари</string>
+    <string name="main_setup_test">Проверка</string>
+    <string name="title_version">Версия</string>
+    <string name="build_official">Официальная сборка</string>
+    <string name="build_custom">Пользовательская сборка</string>
+    <string name="project_page">Страница проекта</string>
+    <string name="no_market_warning">Не удалось открыть Google Play</string>
+    <string name="help_enable">Включите Hacker’s Keyboard в настройках Android, подтвердите выбор в окне предупреждения и вернитесь сюда.</string>
+    <string name="help_choose">Выберите Hacker’s Keyboard в списке.</string>
+    <string name="help_layouts">Отметьте нужные раскладки. Чтобы сменить раскладку, проведите пальцем по пробелу.</string>
+    <string name="help_dictionaries">В Google Play можно скачать бесплатные словари для подсказок при вводе.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Настройки</string>
+    <string name="title_keyboard_view_settings">Внешний вид клавиатуры</string>
+    <string name="title_keyboard_height_portrait">Высота в книжной ориентации</string>
+    <string name="title_keyboard_height_landscape">Высота в альбомной ориентации</string>
+    <string name="title_keyboard_mode_portrait">Раскладка в книжной ориентации</string>
+    <string name="title_keyboard_mode_landscape">Раскладка в альбомной ориентации</string>
+    <string name="rows_four">4 ряда</string>
+    <string name="rows_five">5 рядов</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 ряда)</item>
+        <item>5 рядов · Компактная (только QWERTY США)</item>
+        <item>Полная (5 рядов)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Подсказки в альбомной ориентации</string>
+    <string name="summary_suggestions_in_landscape_true">Как в книжной ориентации</string>
+    <string name="summary_suggestions_in_landscape_false">Скрыть подсказки</string>
+    <string name="pref_screen_view_title">Тема и надписи</string>
+    <string name="summary_view">Тема, обозначения и размер текста</string>
+    <string name="title_hint_mode">Дополнительные символы на клавишах</string>
+    <string-array name="hint_modes">
+        <item>Скрыть все</item>
+        <item>Только знаки препинания ASCII</item>
+        <item>Показать все</item>
+    </string-array>
+    <string name="title_label_scale">Размер надписей на клавишах</string>
+    <string name="title_candidate_scale">Размер текста подсказок</string>
+    <string name="title_top_row_scale">Высота верхнего ряда при пяти рядах</string>
+    <string name="title_render_mode">Отрисовка</string>
+    <string name="render_mode_unavailable">На этом устройстве изменить нельзя</string>
+    <string-array name="render_mode_entries">
+        <item>Напрямую (экономит память)</item>
+        <item>Программная буферизация (по умолчанию)</item>
+        <item>Аппаратное ускорение (экспериментально)</item>
+    </string-array>
+    <string name="title_key_layout_options">Настройки раскладки</string>
+    <string name="title_disable_web_tab">Отключить клавишу Tab</string>
+    <string name="summary_disable_web_tab">Использовать обычную четырёхрядную раскладку и в полях ввода на сайтах.</string>
+    <string name="title_key_behavior_settings">Действия клавиш</string>
+    <string name="title_caps_lock">Двойное нажатие Shift</string>
+    <string name="title_shift_lock_modifiers">Фиксация Shift для клавиш-модификаторов</string>
+    <string name="summary_shift_lock_modifiers_true">Включая клавиши со стрелками</string>
+    <string name="summary_shift_lock_modifiers_false">Только обычные клавиши</string>
+    <string name="pref_screen_feedback_title">Отклик при нажатии</string>
+    <string name="summary_feedback">Звук, вибрация и показ нажатой клавиши</string>
+    <string name="pref_screen_actions_title">Жесты и кнопки</string>
+    <string name="summary_actions">Действия для жестов и физических кнопок</string>
+    <string name="title_ctrl_a_override">Выделить всё (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Сочетание Ctrl+A отключено. Нажмите Ctrl+Alt+A или измените настройки.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Отключено</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Код клавиши (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Игнорировать одиночное нажатие</item>
+        <item>Ctrl (Левый)</item>
+        <item>Ctrl (Правый)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Код клавиши (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Игнорировать одиночное нажатие</item>
+        <item>Alt (Левый)</item>
+        <item>Alt (Правый)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Код клавиши (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Игнорировать одиночное нажатие</item>
+        <item>Meta (Левый)</item>
+        <item>Meta (Правый)</item>
+    </string-array>
+    <string name="title_vertical_correction">Поправка точки касания по вертикали</string>
+    <string name="title_touch_down">Ввод при касании</string>
+    <string name="title_replacement">Замена на дополнительный символ</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Удалить и ввести заново</item>
+        <item>Выделить и заменить</item>
+        <item>Заменить неподтверждённый текст</item>
+    </string-array>
+    <string name="title_slide_keys">Скольжение по клавишам</string>
+    <string-array name="slide_keys_entries">
+        <item>Игнорировать клавиши при скольжении</item>
+        <item>Первая клавиша</item>
+        <item>Последняя клавиша</item>
+        <item>Первая и последняя клавиши</item>
+        <item>Все затронутые клавиши</item>
+        <item>Провести к центру для выбора символа</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Долгое нажатие</string>
+    <string name="title_long_press_duration">Длительность долгого нажатия</string>
+    <string name="title_suggested_punctuation">Предлагаемые знаки препинания</string>
+    <string name="title_popup_content">Символы во всплывающем окне</string>
+    <string-array name="popup_content_entries">
+        <item>Без всплывающего окна</item>
+        <item>Автоповтор вместо окна</item>
+        <item>Только дополнительные символы  3 ⇒ ³, e ⇒ é</item>
+        <item>Добавить символы с Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Добавить также заглавные буквы  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Добавить и сам символ клавиши  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Настройки ввода</string>
+    <string name="title_fullscreen_override">Полноэкранный редактор в альбомной ориентации</string>
+    <string name="summary_fullscreen_override_true">Обычный режим</string>
+    <string name="summary_fullscreen_override_false">Во весь экран на небольших устройствах</string>
+    <string name="title_force_keyboard_on">Показывать экранную клавиатуру</string>
+    <string name="summary_force_keyboard_on_true">Всегда</string>
+    <string name="summary_force_keyboard_on_false">Только при отсутствии физической клавиатуры</string>
+    <string name="title_keyboard_notification">Постоянное уведомление</string>
+    <string name="summary_keyboard_notification_true">Нажмите на уведомление, чтобы открыть клавиатуру</string>
+    <string name="summary_keyboard_notification_false">Без уведомления</string>
+    <string name="title_application_category">Настройки для отдельных приложений</string>
+    <string name="summary_connectbot_tab_hack_true">Режим совместимости</string>
+    <string name="summary_connectbot_tab_hack_false">Отправлять обычное нажатие Tab</string>
+    <string name="title_debugging">Отладка</string>
+    <string name="title_input_connection_details">Сведения о подключении к полю ввода</string>
+    <string name="title_touch_pos">Координаты касания</string>
+    <string name="summary_touch_pos_true">Отмечать касания на экране</string>
+    <string name="title_vibrate_len">Длительность вибрации</string>
+    <string name="title_click_volume">Громкость звука клавиш</string>
+    <string name="title_click_method">Регулировка громкости</string>
+    <string name="summary_touch_pos_false">Отключено</string>
+    <string-array name="click_method_entries">
+        <item>Как в системе</item>
+        <item>Фиксированная громкость</item>
+        <item>Вместе с громкостью мультимедиа</item>
+        <item>Чем громче мультимедиа, тем тише клавиши</item>
+    </string-array>
+    <string name="percent">процентов</string>
+    <string name="title_swipe_gestures">Жесты смахивания (экспериментально)</string>
+    <string name="title_hardware_key_actions">Физические кнопки</string>
+    <string name="title_swipe_up">Смахивание вверх</string>
+    <string name="title_swipe_down">Смахивание вниз</string>
+    <string name="title_swipe_left">Смахивание влево</string>
+    <string name="title_swipe_right">Смахивание вправо</string>
+    <string name="title_vol_up">Увеличение громкости</string>
+    <string name="title_vol_down">Уменьшение громкости</string>
+    <string-array name="swipe_action_entries">
+        <item>Нет действия</item>
+        <item>Скрыть клавиатуру</item>
+        <item>Показать или скрыть дополнительный ряд</item>
+        <item>@string/main_setup_settings</item>
+        <item>Показать или скрыть подсказки</item>
+        <item>@string/voice_input</item>
+        <item>Сменить раскладку</item>
+        <item>Увеличить высоту</item>
+        <item>Уменьшить высоту</item>
+        <item>Предыдущий язык</item>
+        <item>Следующий язык</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Светлые обозначения)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Тёмные обозначения)</string>
+    <string name="layout_stone_bold">Stone (Полужирный)</string>
+    <string name="layout_stone_normal">Stone (Обычный)</string>
+    <string name="layout_trans">Прозрачная</string>
+    <string name="layout_trans_neon">Прозрачная (Экспериментальная)</string>
+    <string name="layout_high_contrast">Basic (Высокая контрастность)</string>
+    <string name="voice_not_enabled_warning">В этой версии голосовой ввод недоступен.</string>
+    <string name="recorrect_warning">Для исправления ранее введённых слов нужен Android 2.3 или новее.</string>
+</resources>

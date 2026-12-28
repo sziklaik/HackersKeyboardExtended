@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Подешавања</string>
+    <string name="main_setup_configure_imes">Омогући тастатуру</string>
+    <string name="main_setup_set_ime">Изабери тастатуру</string>
+    <string name="main_setup_get_dicts">Речници</string>
+    <string name="main_setup_test">Испробај</string>
+    <string name="title_version">Верзија</string>
+    <string name="build_official">Званична верзија</string>
+    <string name="build_custom">Прилагођена верзија</string>
+    <string name="project_page">Страница пројекта</string>
+    <string name="no_market_warning">Није могуће отворити Google Play</string>
+    <string name="help_enable">У подешавањима Android-а укључите Hacker’s Keyboard, потврдите упозорење и вратите се овде.</string>
+    <string name="help_choose">На листи изаберите Hacker’s Keyboard.</string>
+    <string name="help_layouts">Изаберите распореде тастера. Да бисте променили распоред, превуците прстом преко размака.</string>
+    <string name="help_dictionaries">На Google Play-у можете да нађете бесплатне речнике за предлагање речи.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Подешавања</string>
+    <string name="title_keyboard_view_settings">Изглед тастатуре</string>
+    <string name="title_keyboard_height_portrait">Висина у усправном приказу</string>
+    <string name="title_keyboard_height_landscape">Висина у водоравном приказу</string>
+    <string name="title_keyboard_mode_portrait">Распоред у усправном приказу</string>
+    <string name="title_keyboard_mode_landscape">Распоред у водоравном приказу</string>
+    <string name="rows_four">4 реда</string>
+    <string name="rows_five">5 редова</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 реда)</item>
+        <item>5 редова · Компактни (само амерички QWERTY)</item>
+        <item>Пуни (5 редова)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Предлози у водоравном приказу</string>
+    <string name="summary_suggestions_in_landscape_true">Као у усправном приказу</string>
+    <string name="summary_suggestions_in_landscape_false">Сакриј предлоге</string>
+    <string name="pref_screen_view_title">Тема и ознаке</string>
+    <string name="summary_view">Тема, ознаке и величина текста</string>
+    <string name="title_hint_mode">Додатни знакови на тастерима</string>
+    <string-array name="hint_modes">
+        <item>Сакриј све</item>
+        <item>Само знакови интерпункције из скупа ASCII</item>
+        <item>Прикажи све</item>
+    </string-array>
+    <string name="title_label_scale">Величина ознака на тастерима</string>
+    <string name="title_candidate_scale">Величина текста предлога</string>
+    <string name="title_top_row_scale">Висина горњег реда у распореду са 5 редова</string>
+    <string name="title_render_mode">Исцртавање</string>
+    <string name="render_mode_unavailable">Не може да се промени на овом уређају</string>
+    <string-array name="render_mode_entries">
+        <item>Директно (штеди меморију)</item>
+        <item>Софтверско баферовање (подразумевано)</item>
+        <item>Хардверско убрзање (експериментално)</item>
+    </string-array>
+    <string name="title_key_layout_options">Распоред тастера</string>
+    <string name="title_disable_web_tab">Онемогући тастер Tab</string>
+    <string name="summary_disable_web_tab">Користи уобичајени распоред са 4 реда и у текстуалним пољима на вебу.</string>
+    <string name="title_key_behavior_settings">Понашање тастера</string>
+    <string name="title_caps_lock">Двоструки додир тастера Shift</string>
+    <string name="title_shift_lock_modifiers">Закључај Shift и за модификаторске тастере</string>
+    <string name="summary_shift_lock_modifiers_true">Обухвати и тастере са стрелицама</string>
+    <string name="summary_shift_lock_modifiers_false">Само обични тастери</string>
+    <string name="pref_screen_feedback_title">Одзив тастера</string>
+    <string name="summary_feedback">Звук, вибрација и преглед притиснутог тастера</string>
+    <string name="pref_screen_actions_title">Покрети и дугмад</string>
+    <string name="summary_actions">Доделите радње превлачењу прстом и физичкој дугмади</string>
+    <string name="title_ctrl_a_override">Изабери све (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Пречица Ctrl+A је онемогућена. Користите Ctrl+Alt+A или промените подешавања.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Онемогућено</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Код тастера (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Занемари самосталан притисак</item>
+        <item>Ctrl (Леви)</item>
+        <item>Ctrl (Десни)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Код тастера (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Занемари самосталан притисак</item>
+        <item>Alt (Леви)</item>
+        <item>Alt (Десни)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Код тастера (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Занемари самосталан притисак</item>
+        <item>Meta (Леви)</item>
+        <item>Meta (Десни)</item>
+    </string-array>
+    <string name="title_vertical_correction">Усправна корекција места додира</string>
+    <string name="title_touch_down">Унос одмах при додиру</string>
+    <string name="title_replacement">Замена додатним знаком</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Избриши па унеси нови знак</item>
+        <item>Означи па замени</item>
+        <item>Замени још непотврђени текст</item>
+    </string-array>
+    <string name="title_slide_keys">Клизање прстом преко тастера</string>
+    <string-array name="slide_keys_entries">
+        <item>Занемари тастере током клизања</item>
+        <item>Први тастер</item>
+        <item>Последњи тастер</item>
+        <item>Први и последњи тастер</item>
+        <item>Сви додирнути тастери</item>
+        <item>Превуците ка средини да бисте изабрали други знак</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Дуги притисак</string>
+    <string name="title_long_press_duration">Трајање дугог притиска</string>
+    <string name="title_suggested_punctuation">Предложени знакови интерпункције</string>
+    <string name="title_popup_content">Знакови у искачућем менију</string>
+    <string-array name="popup_content_entries">
+        <item>Без искачућег менија</item>
+        <item>Аутоматско понављање уместо менија</item>
+        <item>Само додатни знакови  3 ⇒ ³, e ⇒ é</item>
+        <item>Додај знакове доступне уз Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Додај и велика слова  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Додај и основни знак тастера  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Подешавања уноса</string>
+    <string name="title_fullscreen_override">Уређивач преко целог екрана у водоравном приказу</string>
+    <string name="summary_fullscreen_override_true">Уобичајени приказ</string>
+    <string name="summary_fullscreen_override_false">Преко целог екрана на малим уређајима</string>
+    <string name="title_force_keyboard_on">Прикажи тастатуру на екрану</string>
+    <string name="summary_force_keyboard_on_true">Увек</string>
+    <string name="summary_force_keyboard_on_false">Само кад нема физичке тастатуре</string>
+    <string name="title_keyboard_notification">Стално обавештење</string>
+    <string name="summary_keyboard_notification_true">Додирните обавештење да бисте отворили тастатуру</string>
+    <string name="summary_keyboard_notification_false">Без обавештења</string>
+    <string name="title_application_category">Подешавања за појединачне апликације</string>
+    <string name="summary_connectbot_tab_hack_true">Режим компатибилности</string>
+    <string name="summary_connectbot_tab_hack_false">Пошаљи обичан притисак тастера Tab</string>
+    <string name="title_debugging">Отклањање грешака</string>
+    <string name="title_input_connection_details">Детаљи о вези са пољем за унос</string>
+    <string name="title_touch_pos">Место додира</string>
+    <string name="summary_touch_pos_true">Означи додире на екрану</string>
+    <string name="title_vibrate_len">Трајање вибрације</string>
+    <string name="title_click_volume">Јачина звука тастера</string>
+    <string name="title_click_method">Подешавање јачине звука</string>
+    <string name="summary_touch_pos_false">Онемогућено</string>
+    <string-array name="click_method_entries">
+        <item>Системска подешавања</item>
+        <item>Стална јачина звука</item>
+        <item>Прати јачину звука медија</item>
+        <item>Што су медији гласнији, тастери су тиши</item>
+    </string-array>
+    <string name="percent">процената</string>
+    <string name="title_swipe_gestures">Превлачење прстом (експериментално)</string>
+    <string name="title_hardware_key_actions">Физичка дугмад</string>
+    <string name="title_swipe_up">Превлачење нагоре</string>
+    <string name="title_swipe_down">Превлачење надоле</string>
+    <string name="title_swipe_left">Превлачење налево</string>
+    <string name="title_swipe_right">Превлачење надесно</string>
+    <string name="title_vol_up">Појачавање звука</string>
+    <string name="title_vol_down">Смањивање звука</string>
+    <string-array name="swipe_action_entries">
+        <item>Без радње</item>
+        <item>Сакриј тастатуру</item>
+        <item>Прикажи или сакриј додатни ред</item>
+        <item>@string/main_setup_settings</item>
+        <item>Прикажи или сакриј предлоге</item>
+        <item>@string/voice_input</item>
+        <item>Промени распоред</item>
+        <item>Повећај висину</item>
+        <item>Смањи висину</item>
+        <item>Претходни језик</item>
+        <item>Следећи језик</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Светле ознаке)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Тамне ознаке)</string>
+    <string name="layout_stone_bold">Stone (Подебљано)</string>
+    <string name="layout_stone_normal">Stone (Обично)</string>
+    <string name="layout_trans">Провидна</string>
+    <string name="layout_trans_neon">Провидна (Експериментално)</string>
+    <string name="layout_high_contrast">Basic (Висок контраст)</string>
+    <string name="voice_not_enabled_warning">Гласовни унос није доступан у овој верзији.</string>
+    <string name="recorrect_warning">За исправљање претходних речи потребан је Android 2.3 или новији.</string>
+</resources>

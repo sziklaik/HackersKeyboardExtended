@@ -24,6 +24,12 @@ For other keys with alternate characters, slide horizontally toward the center o
 
 If an app leaves the original character in place, try **Select previous, then replace** or **Delete previous, then type secondary** under **Secondary character replacement**.
 
+## Interface language (v5 beta 3)
+
+The interface follows the Android language preferences. The 46 existing language and region variants share translations where appropriate. English is the fallback. Switching typing layouts with the space bar does not switch the settings language.
+
+Run `python3 tools/verify_localizations.py` to check translations, list lengths and format arguments. Pass the signed APK path to check packaged labels as well.
+
 ## Installation
 
 Download the APK from [GitHub Releases](https://github.com/sziklaik/HackersKeyboardExtended/releases/latest), install it, then enable Hacker's Keyboard in Android's keyboard settings and select it as your input method.

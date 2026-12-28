@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Postavke</string>
+    <string name="main_setup_configure_imes">Omogući tipkovnicu</string>
+    <string name="main_setup_set_ime">Odaberi tipkovnicu</string>
+    <string name="main_setup_get_dicts">Rječnici</string>
+    <string name="main_setup_test">Isprobaj</string>
+    <string name="title_version">Verzija</string>
+    <string name="build_official">Službena verzija</string>
+    <string name="build_custom">Prilagođena verzija</string>
+    <string name="project_page">Stranica projekta</string>
+    <string name="no_market_warning">Nije moguće otvoriti Google Play</string>
+    <string name="help_enable">U postavkama Androida uključite Hacker’s Keyboard, potvrdite upozorenje i vratite se ovamo.</string>
+    <string name="help_choose">Na popisu odaberite Hacker’s Keyboard.</string>
+    <string name="help_layouts">Odaberite rasporede tipki. Za promjenu rasporeda prijeđite prstom preko razmaknice.</string>
+    <string name="help_dictionaries">Na Google Playu možete pronaći besplatne rječnike za predlaganje riječi.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Postavke</string>
+    <string name="title_keyboard_view_settings">Izgled tipkovnice</string>
+    <string name="title_keyboard_height_portrait">Visina u okomitom prikazu</string>
+    <string name="title_keyboard_height_landscape">Visina u vodoravnom prikazu</string>
+    <string name="title_keyboard_mode_portrait">Raspored u okomitom prikazu</string>
+    <string name="title_keyboard_mode_landscape">Raspored u vodoravnom prikazu</string>
+    <string name="rows_four">4 retka</string>
+    <string name="rows_five">5 redaka</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 retka)</item>
+        <item>5 redaka · Kompaktni (samo američki QWERTY)</item>
+        <item>Puni (5 redaka)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Prijedlozi u vodoravnom prikazu</string>
+    <string name="summary_suggestions_in_landscape_true">Kao u okomitom prikazu</string>
+    <string name="summary_suggestions_in_landscape_false">Sakrij prijedloge</string>
+    <string name="pref_screen_view_title">Tema i oznake</string>
+    <string name="summary_view">Tema, oznake i veličina teksta</string>
+    <string name="title_hint_mode">Dodatni znakovi na tipkama</string>
+    <string-array name="hint_modes">
+        <item>Sakrij sve</item>
+        <item>Samo interpunkcijski znakovi iz skupa ASCII</item>
+        <item>Prikaži sve</item>
+    </string-array>
+    <string name="title_label_scale">Veličina oznaka na tipkama</string>
+    <string name="title_candidate_scale">Veličina teksta prijedloga</string>
+    <string name="title_top_row_scale">Visina gornjeg retka u rasporedu s 5 redaka</string>
+    <string name="title_render_mode">Iscrtavanje</string>
+    <string name="render_mode_unavailable">Na ovom se uređaju ne može promijeniti</string>
+    <string-array name="render_mode_entries">
+        <item>Izravno (troši manje memorije)</item>
+        <item>Softverska međumemorija (zadano)</item>
+        <item>Hardversko ubrzanje (eksperimentalno)</item>
+    </string-array>
+    <string name="title_key_layout_options">Raspored tipki</string>
+    <string name="title_disable_web_tab">Onemogući tipku Tab</string>
+    <string name="summary_disable_web_tab">Koristi uobičajena 4 retka i u tekstnim poljima na webu.</string>
+    <string name="title_key_behavior_settings">Ponašanje tipki</string>
+    <string name="title_caps_lock">Dvostruki dodir tipke Shift</string>
+    <string name="title_shift_lock_modifiers">Zaključaj Shift i za modifikacijske tipke</string>
+    <string name="summary_shift_lock_modifiers_true">Uključi i tipke sa strelicama</string>
+    <string name="summary_shift_lock_modifiers_false">Samo obične tipke</string>
+    <string name="pref_screen_feedback_title">Odziv tipki</string>
+    <string name="summary_feedback">Zvuk, vibracija i pretpregled tipke</string>
+    <string name="pref_screen_actions_title">Geste i tipke</string>
+    <string name="summary_actions">Dodijelite radnje prelascima prstom i fizičkim tipkama</string>
+    <string name="title_ctrl_a_override">Odaberi sve (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Prečac Ctrl+A je onemogućen. Upotrijebite Ctrl+Alt+A ili promijenite postavke.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Onemogućeno</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Kod tipke (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Zanemari samostalan pritisak</item>
+        <item>Ctrl (Lijeva)</item>
+        <item>Ctrl (Desna)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Kod tipke (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Zanemari samostalan pritisak</item>
+        <item>Alt (Lijeva)</item>
+        <item>Alt (Desna)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Kod tipke (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Zanemari samostalan pritisak</item>
+        <item>Meta (Lijeva)</item>
+        <item>Meta (Desna)</item>
+    </string-array>
+    <string name="title_vertical_correction">Okomita korekcija mjesta dodira</string>
+    <string name="title_touch_down">Unos odmah pri dodiru</string>
+    <string name="title_replacement">Zamjena dodatnim znakom</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Izbriši pa upiši novi znak</item>
+        <item>Označi pa zamijeni</item>
+        <item>Zamijeni još nepotvrđeni tekst</item>
+    </string-array>
+    <string name="title_slide_keys">Klizanje prstom po tipkama</string>
+    <string-array name="slide_keys_entries">
+        <item>Zanemari tipke tijekom klizanja</item>
+        <item>Prva tipka</item>
+        <item>Zadnja tipka</item>
+        <item>Prva i zadnja tipka</item>
+        <item>Sve dodirnute tipke</item>
+        <item>Kliznite prema sredini za odabir drugog znaka</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Dugi pritisak</string>
+    <string name="title_long_press_duration">Trajanje dugog pritiska</string>
+    <string name="title_suggested_punctuation">Predloženi interpunkcijski znakovi</string>
+    <string name="title_popup_content">Znakovi u skočnom izborniku</string>
+    <string-array name="popup_content_entries">
+        <item>Bez skočnog izbornika</item>
+        <item>Automatsko ponavljanje umjesto izbornika</item>
+        <item>Samo dodatni znakovi  3 ⇒ ³, e ⇒ é</item>
+        <item>Dodaj znakove dostupne uz Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Dodaj i velika slova  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Dodaj i izvorni znak tipke  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Postavke unosa</string>
+    <string name="title_fullscreen_override">Uređivač preko cijelog zaslona u vodoravnom prikazu</string>
+    <string name="summary_fullscreen_override_true">Uobičajeni prikaz</string>
+    <string name="summary_fullscreen_override_false">Prikaz preko cijelog zaslona na malim uređajima</string>
+    <string name="title_force_keyboard_on">Prikaži zaslonsku tipkovnicu</string>
+    <string name="summary_force_keyboard_on_true">Uvijek</string>
+    <string name="summary_force_keyboard_on_false">Samo ako nema fizičke tipkovnice</string>
+    <string name="title_keyboard_notification">Trajna obavijest</string>
+    <string name="summary_keyboard_notification_true">Dodirnite obavijest da biste otvorili tipkovnicu</string>
+    <string name="summary_keyboard_notification_false">Bez obavijesti</string>
+    <string name="title_application_category">Postavke za pojedine aplikacije</string>
+    <string name="summary_connectbot_tab_hack_true">Način kompatibilnosti</string>
+    <string name="summary_connectbot_tab_hack_false">Pošalji uobičajeni pritisak tipke Tab</string>
+    <string name="title_debugging">Otklanjanje pogrešaka</string>
+    <string name="title_input_connection_details">Pojedinosti o vezi s poljem za unos</string>
+    <string name="title_touch_pos">Mjesto dodira</string>
+    <string name="summary_touch_pos_true">Označi dodire na zaslonu</string>
+    <string name="title_vibrate_len">Trajanje vibracije</string>
+    <string name="title_click_volume">Glasnoća tipki</string>
+    <string name="title_click_method">Upravljanje glasnoćom</string>
+    <string name="summary_touch_pos_false">Onemogućeno</string>
+    <string-array name="click_method_entries">
+        <item>Zadana postavka sustava</item>
+        <item>Stalna glasnoća</item>
+        <item>Prati glasnoću medija</item>
+        <item>Što su mediji glasniji, tipke su tiše</item>
+    </string-array>
+    <string name="percent">posto</string>
+    <string name="title_swipe_gestures">Geste prelaska prstom (eksperimentalno)</string>
+    <string name="title_hardware_key_actions">Fizičke tipke</string>
+    <string name="title_swipe_up">Prijelaz prstom prema gore</string>
+    <string name="title_swipe_down">Prijelaz prstom prema dolje</string>
+    <string name="title_swipe_left">Prijelaz prstom ulijevo</string>
+    <string name="title_swipe_right">Prijelaz prstom udesno</string>
+    <string name="title_vol_up">Pojačavanje zvuka</string>
+    <string name="title_vol_down">Stišavanje zvuka</string>
+    <string-array name="swipe_action_entries">
+        <item>Bez radnje</item>
+        <item>Sakrij tipkovnicu</item>
+        <item>Prikaži ili sakrij dodatni redak</item>
+        <item>@string/main_setup_settings</item>
+        <item>Prikaži ili sakrij prijedloge</item>
+        <item>@string/voice_input</item>
+        <item>Promijeni raspored</item>
+        <item>Povećaj visinu</item>
+        <item>Smanji visinu</item>
+        <item>Prethodni jezik</item>
+        <item>Sljedeći jezik</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Svijetle oznake)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Tamne oznake)</string>
+    <string name="layout_stone_bold">Stone (Podebljano)</string>
+    <string name="layout_stone_normal">Stone (Uobičajeno)</string>
+    <string name="layout_trans">Prozirna</string>
+    <string name="layout_trans_neon">Prozirna (Eksperimentalno)</string>
+    <string name="layout_high_contrast">Basic (Visoki kontrast)</string>
+    <string name="voice_not_enabled_warning">Glasovni unos nije dostupan u ovoj verziji.</string>
+    <string name="recorrect_warning">Za ispravljanje prethodnih riječi potreban je Android 2.3 ili noviji.</string>
+</resources>

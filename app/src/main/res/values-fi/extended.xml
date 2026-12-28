@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Asetukset</string>
+    <string name="main_setup_configure_imes">Ota näppäimistö käyttöön</string>
+    <string name="main_setup_set_ime">Valitse näppäimistö</string>
+    <string name="main_setup_get_dicts">Sanakirjat</string>
+    <string name="main_setup_test">Kokeilu</string>
+    <string name="title_version">Versio</string>
+    <string name="build_official">Virallinen</string>
+    <string name="build_custom">Mukautettu</string>
+    <string name="project_page">Projektin sivu</string>
+    <string name="no_market_warning">Google Playta ei voi avata.</string>
+    <string name="help_enable">Ota Hacker’s Keyboard käyttöön Androidin asetuksissa, hyväksy varoitus ja palaa tänne.</string>
+    <string name="help_choose">Valitse luettelosta Hacker’s Keyboard.</string>
+    <string name="help_layouts">Valitse haluamasi näppäinasettelut. Vaihda asettelua pyyhkäisemällä välilyöntinäppäintä sivusuunnassa.</string>
+    <string name="help_dictionaries">Google Playsta saat maksuttomia sanakirjoja sanaehdotuksia varten.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Asetukset</string>
+    <string name="title_keyboard_view_settings">Näppäimistön ulkoasu</string>
+    <string name="title_keyboard_height_portrait">Korkeus pystytilassa</string>
+    <string name="title_keyboard_height_landscape">Korkeus vaakatilassa</string>
+    <string name="title_keyboard_mode_portrait">Asettelu pystytilassa</string>
+    <string name="title_keyboard_mode_landscape">Asettelu vaakatilassa</string>
+    <string name="rows_four">4 riviä</string>
+    <string name="rows_five">5 riviä</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 riviä)</item>
+        <item>5 riviä · Tiivis (vain yhdysvaltalainen QWERTY)</item>
+        <item>Täysi (5 riviä)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Ehdotukset vaakatilassa</string>
+    <string name="summary_suggestions_in_landscape_true">Kuten pystytilassa</string>
+    <string name="summary_suggestions_in_landscape_false">Piilota ehdotukset</string>
+    <string name="pref_screen_view_title">Teema ja merkinnät</string>
+    <string name="summary_view">Teema, lisämerkit ja tekstin koko</string>
+    <string name="title_hint_mode">Näppäimissä näkyvät lisämerkit</string>
+    <string-array name="hint_modes">
+        <item>Piilota kaikki</item>
+        <item>Vain ASCII-välimerkit</item>
+        <item>Näytä kaikki</item>
+    </string-array>
+    <string name="title_label_scale">Näppäinten tekstikoko</string>
+    <string name="title_candidate_scale">Ehdotusten tekstikoko</string>
+    <string name="title_top_row_scale">Ylärivin korkeus 5-rivisessä asettelussa</string>
+    <string name="title_render_mode">Piirtotapa</string>
+    <string name="render_mode_unavailable">Ei voi muuttaa tällä laitteella</string>
+    <string-array name="render_mode_entries">
+        <item>Suora piirto (säästää muistia)</item>
+        <item>Ohjelmistopuskurointi (oletus)</item>
+        <item>Laitteistokiihdytys (kokeellinen)</item>
+    </string-array>
+    <string name="title_key_layout_options">Näppäinasettelu</string>
+    <string name="title_disable_web_tab">Poista sarkainnäppäin käytöstä</string>
+    <string name="summary_disable_web_tab">Käytä tavallista nelirivistä asettelua myös verkkosivujen tekstikentissä.</string>
+    <string name="title_key_behavior_settings">Näppäinten toiminta</string>
+    <string name="title_caps_lock">Vaihtonäppäimen kaksoisnapautus</string>
+    <string name="title_shift_lock_modifiers">Vaihtolukitus myös muunnosnäppäimille</string>
+    <string name="summary_shift_lock_modifiers_true">Myös nuolinäppäimet</string>
+    <string name="summary_shift_lock_modifiers_false">Vain tavalliset näppäimet</string>
+    <string name="pref_screen_feedback_title">Näppäinpalaute</string>
+    <string name="summary_feedback">Ääni, värinä ja näppäinten esikatselu</string>
+    <string name="pref_screen_actions_title">Eleet ja painikkeet</string>
+    <string name="summary_actions">Valitse pyyhkäisyjen ja laitteen painikkeiden toiminnot</string>
+    <string name="title_ctrl_a_override">Valitse kaikki (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A ei ole käytössä. Käytä yhdistelmää Ctrl+Alt+A tai muuta asetuksia.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Ei käytössä</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Näppäinkoodi (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ei toimintoa yksin painettaessa</item>
+        <item>Ctrl (Vasen)</item>
+        <item>Ctrl (Oikea)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Näppäinkoodi (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ei toimintoa yksin painettaessa</item>
+        <item>Alt (Vasen)</item>
+        <item>Alt (Oikea)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Näppäinkoodi (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ei toimintoa yksin painettaessa</item>
+        <item>Meta (Vasen)</item>
+        <item>Meta (Oikea)</item>
+    </string-array>
+    <string name="title_vertical_correction">Kosketuskohdan pystysuuntainen korjaus</string>
+    <string name="title_touch_down">Syötä merkki heti kosketettaessa</string>
+    <string name="title_replacement">Korvaaminen vaihtoehtoisella merkillä</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Poista ja kirjoita uusi</item>
+        <item>Valitse ja korvaa</item>
+        <item>Korvaa vielä vahvistamaton teksti</item>
+    </string-array>
+    <string name="title_slide_keys">Sormen liu’utus näppäimillä</string>
+    <string-array name="slide_keys_entries">
+        <item>Ohita näppäimet liu’utuksen aikana</item>
+        <item>Ensimmäinen näppäin</item>
+        <item>Viimeinen näppäin</item>
+        <item>Ensimmäinen ja viimeinen näppäin</item>
+        <item>Kaikki kosketetut näppäimet</item>
+        <item>Näytä lisämerkit liu’uttamalla keskelle päin</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Pitkä painallus</string>
+    <string name="title_long_press_duration">Pitkän painalluksen kesto</string>
+    <string name="title_suggested_punctuation">Ehdotetut välimerkit</string>
+    <string name="title_popup_content">Ponnahdusvalikon merkit</string>
+    <string-array name="popup_content_entries">
+        <item>Ei ponnahdusvalikkoa</item>
+        <item>Toista merkkiä automaattisesti</item>
+        <item>Vain vaihtoehtoiset merkit  3 ⇒ ³, e ⇒ é</item>
+        <item>Myös vaihtonäppäimellä saatavat symbolit  3 ⇒ #³, e ⇒ é</item>
+        <item>Myös isot kirjaimet  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Myös näppäimen oma merkki  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Syöttöasetukset</string>
+    <string name="title_fullscreen_override">Koko näytön tekstieditori vaakatilassa</string>
+    <string name="summary_fullscreen_override_true">Käytä tavallista näkymää</string>
+    <string name="summary_fullscreen_override_false">Koko näytön tila pienillä näytöillä</string>
+    <string name="title_force_keyboard_on">Näytä näyttönäppäimistö</string>
+    <string name="summary_force_keyboard_on_true">Aina</string>
+    <string name="summary_force_keyboard_on_false">Vain ilman fyysistä näppäimistöä</string>
+    <string name="title_keyboard_notification">Pysyvä ilmoitus</string>
+    <string name="summary_keyboard_notification_true">Avaa näppäimistö napauttamalla ilmoitusta</string>
+    <string name="summary_keyboard_notification_false">Ei ilmoitusta</string>
+    <string name="title_application_category">Sovelluskohtaiset asetukset</string>
+    <string name="summary_connectbot_tab_hack_true">Yhteensopivuustila</string>
+    <string name="summary_connectbot_tab_hack_false">Lähetä tavallinen sarkainnäppäimen painallus</string>
+    <string name="title_debugging">Virheenkorjaus</string>
+    <string name="title_input_connection_details">Syöttöyhteyden tiedot</string>
+    <string name="title_touch_pos">Kosketuskohta</string>
+    <string name="summary_touch_pos_true">Merkitse kosketukset näytölle</string>
+    <string name="title_vibrate_len">Värinän kesto</string>
+    <string name="title_click_volume">Näppäinäänten voimakkuus</string>
+    <string name="title_click_method">Äänenvoimakkuuden säätö</string>
+    <string name="summary_touch_pos_false">Ei käytössä</string>
+    <string-array name="click_method_entries">
+        <item>Järjestelmän oletus</item>
+        <item>Kiinteä voimakkuus</item>
+        <item>Seuraa median äänenvoimakkuutta</item>
+        <item>Käänteinen median äänenvoimakkuuteen nähden</item>
+    </string-array>
+    <string name="percent">prosenttia</string>
+    <string name="title_swipe_gestures">Pyyhkäisyeleet (kokeellinen)</string>
+    <string name="title_hardware_key_actions">Laitteen painikkeet</string>
+    <string name="title_swipe_up">Pyyhkäise ylös</string>
+    <string name="title_swipe_down">Pyyhkäise alas</string>
+    <string name="title_swipe_left">Pyyhkäise vasemmalle</string>
+    <string name="title_swipe_right">Pyyhkäise oikealle</string>
+    <string name="title_vol_up">Lisää äänenvoimakkuutta</string>
+    <string name="title_vol_down">Vähennä äänenvoimakkuutta</string>
+    <string-array name="swipe_action_entries">
+        <item>Ei toimintoa</item>
+        <item>Piilota näppäimistö</item>
+        <item>Näytä tai piilota lisärivi</item>
+        <item>@string/main_setup_settings</item>
+        <item>Näytä tai piilota ehdotukset</item>
+        <item>@string/voice_input</item>
+        <item>Vaihda asettelua</item>
+        <item>Lisää korkeutta</item>
+        <item>Vähennä korkeutta</item>
+        <item>Edellinen kieli</item>
+        <item>Seuraava kieli</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Vaaleat lisämerkit)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Tummat lisämerkit)</string>
+    <string name="layout_stone_bold">Stone (Lihavoitu)</string>
+    <string name="layout_stone_normal">Stone (Normaali)</string>
+    <string name="layout_trans">Läpinäkyvä</string>
+    <string name="layout_trans_neon">Läpinäkyvä (Kokeellinen)</string>
+    <string name="layout_high_contrast">Basic (Suuri kontrasti)</string>
+    <string name="voice_not_enabled_warning">Puheella syöttäminen ei ole käytettävissä tässä versiossa.</string>
+    <string name="recorrect_warning">Aiempien sanojen muokkaaminen vaatii Android 2.3:n tai uudemman.</string>
+</resources>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Definições</string>
+    <string name="help_enable">Ative o Hacker’s Keyboard nas definições do Android, confirme o aviso e volte a este ecrã.</string>
+    <string name="help_layouts">Escolha os esquemas de teclado. Deslize o dedo sobre a barra de espaços para alternar entre eles.</string>
+    <string name="help_dictionaries">Encontre dicionários gratuitos no Google Play para obter sugestões de palavras.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Definições</string>
+    <string name="title_keyboard_view_settings">Aspeto do teclado</string>
+    <string name="title_keyboard_height_portrait">Altura na vertical</string>
+    <string name="title_keyboard_height_landscape">Altura na horizontal</string>
+    <string name="title_keyboard_mode_portrait">Esquema na vertical</string>
+    <string name="title_keyboard_mode_landscape">Esquema na horizontal</string>
+    <string name="rows_four">4 filas</string>
+    <string name="rows_five">5 filas</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 filas)</item>
+        <item>5 filas · Compacto (apenas QWERTY dos EUA)</item>
+        <item>Completo (5 filas)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Sugestões na horizontal</string>
+    <string name="summary_suggestions_in_landscape_true">Como na vertical</string>
+    <string name="pref_screen_view_title">Tema e legendas</string>
+    <string name="summary_view">Tema, carateres secundários e tamanho do texto</string>
+    <string name="title_hint_mode">Carateres secundários nas teclas</string>
+    <string name="title_label_scale">Tamanho das legendas das teclas</string>
+    <string name="title_top_row_scale">Altura da fila superior (5 filas)</string>
+    <string-array name="render_mode_entries">
+        <item>Direto (poupa memória)</item>
+        <item>Memória intermédia por software (predefinição)</item>
+        <item>Aceleração por hardware (experimental)</item>
+    </string-array>
+    <string name="summary_disable_web_tab">Usar o esquema normal de 4 filas também nos campos de texto de páginas Web.</string>
+    <string name="summary_shift_lock_modifiers_false">Apenas teclas normais</string>
+    <string name="summary_feedback">Som, vibração e pré-visualização das teclas</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A está desativado. Use Ctrl+Alt+A ou altere as definições.</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ignorar quando premida isoladamente</item>
+        <item>Ctrl (Esquerda)</item>
+        <item>Ctrl (Direita)</item>
+    </string-array>
+    <string-array name="chording_alt_key_entries">
+        <item>Ignorar quando premida isoladamente</item>
+        <item>Alt (Esquerda)</item>
+        <item>Alt (Direita)</item>
+    </string-array>
+    <string-array name="chording_meta_key_entries">
+        <item>Ignorar quando premida isoladamente</item>
+        <item>Meta (Esquerda)</item>
+        <item>Meta (Direita)</item>
+    </string-array>
+    <string name="title_touch_down">Escrever logo ao tocar na tecla</string>
+    <string name="title_replacement">Substituição por um caráter secundário</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Apagar e escrever</item>
+        <item>Selecionar e substituir</item>
+        <item>Substituir o texto em composição</item>
+    </string-array>
+    <string name="title_slide_keys">Deslizar sobre as teclas</string>
+    <string-array name="slide_keys_entries">
+        <item>Ignorar as teclas ao deslizar</item>
+        <item>Primeira tecla</item>
+        <item>Última tecla</item>
+        <item>Primeira e última teclas</item>
+        <item>Todas as teclas tocadas</item>
+        <item>Deslizar para o centro para ver mais carateres</item>
+    </string-array>
+    <string name="title_popup_content">Carateres do menu de contexto</string>
+    <string-array name="popup_content_entries">
+        <item>Sem menu</item>
+        <item>Repetir automaticamente em vez de abrir o menu</item>
+        <item>Apenas variantes  3 ⇒ ³, e ⇒ é</item>
+        <item>Incluir símbolos da tecla Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Incluir também as maiúsculas  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Incluir também o caráter da própria tecla  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Definições de escrita</string>
+    <string name="title_fullscreen_override">Editor em ecrã inteiro na horizontal</string>
+    <string name="summary_fullscreen_override_true">Usar a vista normal</string>
+    <string name="summary_fullscreen_override_false">Ecrã inteiro em ecrãs pequenos</string>
+    <string name="title_force_keyboard_on">Mostrar teclado no ecrã</string>
+    <string name="summary_force_keyboard_on_false">Apenas sem teclado físico</string>
+    <string name="title_application_category">Definições por aplicação</string>
+    <string name="summary_connectbot_tab_hack_false">Enviar uma pressão normal da tecla Tab</string>
+    <string name="title_input_connection_details">Detalhes da ligação de entrada</string>
+    <string name="summary_touch_pos_true">Assinalar os toques no ecrã</string>
+    <string name="title_click_method">Controlo do volume</string>
+    <string-array name="click_method_entries">
+        <item>Predefinição do sistema</item>
+        <item>Volume fixo</item>
+        <item>Acompanhar o volume multimédia</item>
+        <item>Variar na razão inversa do volume multimédia</item>
+    </string-array>
+    <string-array name="swipe_action_entries">
+        <item>Nenhuma ação</item>
+        <item>Ocultar teclado</item>
+        <item>Mostrar ou ocultar a fila adicional</item>
+        <item>@string/main_setup_settings</item>
+        <item>Mostrar ou ocultar sugestões</item>
+        <item>@string/voice_input</item>
+        <item>Mudar de esquema</item>
+        <item>Aumentar altura</item>
+        <item>Reduzir altura</item>
+        <item>Idioma anterior</item>
+        <item>Idioma seguinte</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Carateres secundários claros)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Carateres secundários escuros)</string>
+    <string name="voice_not_enabled_warning">A introdução por voz não está disponível nesta versão.</string>
+    <string name="recorrect_warning">Para editar palavras anteriores, é necessário o Android 2.3 ou posterior.</string>
+</resources>

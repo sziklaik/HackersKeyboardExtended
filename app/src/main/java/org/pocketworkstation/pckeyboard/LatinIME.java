@@ -478,17 +478,14 @@ public class LatinIME extends InputMethodService implements
         String ns = Context.NOTIFICATION_SERVICE;
         NotificationManager mNotificationManager = (NotificationManager) getSystemService(ns);
 
-        if (visible && mNotificationReceiver == null) {
+        if (visible) {
             createNotificationChannel();
-            int icon = R.drawable.icon;
-            CharSequence text = "Keyboard notification enabled.";
-            long when = System.currentTimeMillis();
-
-            // TODO: clean this up?
-            mNotificationReceiver = new NotificationReceiver(this);
-            final IntentFilter pFilter = new IntentFilter(NotificationReceiver.ACTION_SHOW);
-            pFilter.addAction(NotificationReceiver.ACTION_SETTINGS);
-            registerReceiver(mNotificationReceiver, pFilter);
+            if (mNotificationReceiver == null) {
+                mNotificationReceiver = new NotificationReceiver(this);
+                final IntentFilter pFilter = new IntentFilter(NotificationReceiver.ACTION_SHOW);
+                pFilter.addAction(NotificationReceiver.ACTION_SETTINGS);
+                registerReceiver(mNotificationReceiver, pFilter);
+            }
             
             Intent notificationIntent = new Intent(NotificationReceiver.ACTION_SHOW);
             PendingIntent contentIntent = PendingIntent.getBroadcast(getApplicationContext(), 1, notificationIntent, 0);
@@ -498,35 +495,22 @@ public class LatinIME extends InputMethodService implements
             PendingIntent configPendingIntent =
                     PendingIntent.getBroadcast(getApplicationContext(), 2, configIntent, 0);
 
-            String title = "Show Hacker's Keyboard";
-            String body = "Select this to open the keyboard. Disable in settings.";
+            String title = getString(R.string.english_ime_name);
+            String body = getString(R.string.summary_keyboard_notification_true);
 
             NotificationCompat.Builder mBuilder = new NotificationCompat.Builder(this, NOTIFICATION_CHANNEL_ID)
                     .setSmallIcon(R.drawable.icon_hk_notification)
                     .setColor(0xff220044)
                     .setAutoCancel(false) //Make this notification automatically dismissed when the user touches it -> false.
-                    .setTicker(text)
+                    .setTicker(body)
+                    .setOnlyAlertOnce(true)
                     .setContentTitle(title)
                     .setContentText(body)
                     .setContentIntent(contentIntent)
                     .setOngoing(true)
-                    .addAction(R.drawable.icon_hk_notification, getString(R.string.notification_action_settings),
+                    .addAction(R.drawable.icon_hk_notification, getString(R.string.main_setup_settings),
                             configPendingIntent)
                     .setPriority(NotificationCompat.PRIORITY_DEFAULT);
-
-            /*
-            Notification notification = new Notification.Builder(getApplicationContext())
-                    .setAutoCancel(false) //Make this notification automatically dismissed when the user touches it -> false.
-                    .setTicker(text)
-                    .setContentTitle(title)
-                    .setContentText(body)
-                    .setWhen(when)
-                    .setSmallIcon(icon)
-                    .setContentIntent(contentIntent)
-                    .getNotification();
-            notification.flags |= Notification.FLAG_ONGOING_EVENT | Notification.FLAG_NO_CLEAR;
-            mNotificationManager.notify(ID, notification);
-            */
 
             NotificationManagerCompat notificationManager = NotificationManagerCompat.from(this);
 
@@ -669,6 +653,7 @@ public class LatinIME extends InputMethodService implements
         final String systemLocale = conf.locale.toString();
         if (!TextUtils.equals(systemLocale, mSystemLocale)) {
             mSystemLocale = systemLocale;
+            if (mKeyboardNotification) setNotification(true);
             if (mLanguageSwitcher != null) {
                 mLanguageSwitcher.loadLocales(PreferenceManager
                         .getDefaultSharedPreferences(this));

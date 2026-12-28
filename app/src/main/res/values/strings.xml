@@ -19,7 +19,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Title for Latin keyboard  -->
-    <string name="english_ime_name">Hacker\'s Keyboard</string>
+    <string name="english_ime_name" translatable="false">Hacker\'s Keyboard</string>
     <!-- Title for Latin keyboard settings activity / dialog -->
     <string name="english_ime_settings">Settings for Hacker\'s Keyboard</string>
     <!-- Title for Latin keyboard input options dialog -->
@@ -123,7 +123,7 @@
     <!-- Option to always hide the settings key -->
     <string name="settings_key_mode_always_hide_name">Always hide</string>
     <!-- Array of the settings key modes -->
-    <string-array name="settings_key_modes">
+    <string-array name="settings_key_modes" translatable="false">
         <item>@string/settings_key_mode_auto_name</item>
         <item>@string/settings_key_mode_always_show_name</item>
         <item>@string/settings_key_mode_always_hide_name</item>
@@ -346,14 +346,14 @@
     <!-- Description for keyboard theme switcher -->
     <string name="keyboard_layout">Keyboard Theme</string>
     <string name="layout_basic" translatable="false">Basic</string>
-    <string name="layout_high_contrast" translatable="false">Basic (High Contrast)</string>
-    <string name="layout_stone_bold"  translatable="false">Stone (bold)</string>
-    <string name="layout_stone_normal"  translatable="false">Stone (normal)</string>
+    <string name="layout_high_contrast">Basic (High Contrast)</string>
+    <string name="layout_stone_bold">Stone (bold)</string>
+    <string name="layout_stone_normal">Stone (normal)</string>
     <string name="layout_gingerbread"  translatable="false">Gingerbread</string>
-    <string name="layout_ics"  translatable="false">Ice Cream Sandwich (bright hints)</string>
-    <string name="layout_ics_darker"  translatable="false">Ice Cream Sandwich (dark hints)</string>
-    <string name="layout_trans"  translatable="false">Transparent</string>
-    <string name="layout_trans_neon"  translatable="false">Transparent (experimental)</string>
+    <string name="layout_ics">Ice Cream Sandwich (bright hints)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (dark hints)</string>
+    <string name="layout_trans">Transparent</string>
+    <string name="layout_trans_neon">Transparent (experimental)</string>
     <string name="layout_material_dark" translatable="false">Material Dark</string>
     <string name="layout_material_light" translatable="false">Material Light</string>
 
@@ -393,7 +393,7 @@
         <item>5-row compact layout (US QWERTY only!)</item>
         <item>Full 5-row layout</item>
     </string-array>
-    <string-array name="keyboard_mode_values">
+    <string-array name="keyboard_mode_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
@@ -401,52 +401,52 @@
 
     <string name="title_ctrl_a_override">Ctrl-A (select all) override</string>
     <string name="toast_ctrl_a_override_info">Ctrl-A is disabled. Use Ctrl-Alt-A instead, or enable it in settings.</string>
-    <string name="default_ctrl_a_override">0</string>
+    <string name="default_ctrl_a_override" translatable="false">0</string>
     <string-array name="ctrl_a_override_entries">
         <item>Disable Ctrl-A, use Ctrl-Alt-A instead</item>
         <item>Disable Ctrl-A completely</item>
         <item>Use Ctrl-A (no override)</item>
     </string-array>
-    <string-array name="ctrl_a_override_values">
+    <string-array name="ctrl_a_override_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
     </string-array>
 
     <string name="title_chording_ctrl_key">Ctrl key code</string>
-    <string name="default_chording_ctrl_key">0</string>
+    <string name="default_chording_ctrl_key" translatable="false">0</string>
     <string-array name="chording_ctrl_key_entries">
         <item>None (ignored when not modifying other keys)</item>
         <item>Left Ctrl</item>
         <item>Right Ctrl</item>
     </string-array>
-    <string-array name="chording_ctrl_key_values">
+    <string-array name="chording_ctrl_key_values" translatable="false">
         <item>0</item>
         <item>113</item>
         <item>114</item>
     </string-array>
 
     <string name="title_chording_alt_key">Alt key code</string>
-    <string name="default_chording_alt_key">0</string>
+    <string name="default_chording_alt_key" translatable="false">0</string>
     <string-array name="chording_alt_key_entries">
         <item>None (ignored when not modifying other keys)</item>
         <item>Left Alt</item>
         <item>Right Alt</item>
     </string-array>
-    <string-array name="chording_alt_key_values">
+    <string-array name="chording_alt_key_values" translatable="false">
         <item>0</item>
         <item>57</item>
         <item>58</item>
     </string-array>
 
     <string name="title_chording_meta_key">Meta key code</string>
-    <string name="default_chording_meta_key">0</string>
+    <string name="default_chording_meta_key" translatable="false">0</string>
     <string-array name="chording_meta_key_entries">
         <item>None (ignored when not modifying other keys)</item>
         <item>Left Meta</item>
         <item>Right Meta</item>
     </string-array>
-    <string-array name="chording_meta_key_values">
+    <string-array name="chording_meta_key_values" translatable="false">
         <item>0</item>
         <item>117</item>
         <item>118</item>
@@ -470,13 +470,13 @@
 
     <string name="title_application_category">Application-specific settings</string>
     
-    <string name="title_connectbot_tab_hack">ConnectBot tab key mode</string>
+    <string name="title_connectbot_tab_hack" translatable="false">ConnectBot · Tab</string>
     <string name="summary_connectbot_tab_hack_true">Enable compatibility workaround</string>
     <string name="summary_connectbot_tab_hack_false">Send plain Tab key event</string>
 
     <string name="title_caps_lock">Double-tap Shift mode</string>
-    <string name="summary_caps_lock_true">Caps Lock (q1 => Q1)</string>
-    <string name="summary_caps_lock_false">Shift Lock (q1 => Q!)</string>
+    <string name="summary_caps_lock_true" translatable="false">Caps Lock (q1 => Q1)</string>
+    <string name="summary_caps_lock_false" translatable="false">Shift Lock (q1 => Q!)</string>
 
     <string name="title_shift_lock_modifiers">Apply Shift Lock to modifier keys?</string>
     <string name="summary_shift_lock_modifiers_true">Yes, including arrow keys</string>
@@ -489,12 +489,12 @@
         <item>Show all hint labels</item>
     </string-array>
 
-    <string-array name="hint_modes_values">
+    <string-array name="hint_modes_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
     </string-array>
-    <string name="default_hint_mode">1</string>
+    <string name="default_hint_mode" translatable="false">1</string>
 
     <string name="title_touch_pos">Debug touch screen position</string>
     <string name="summary_touch_pos_true">Show feedback for touch screen location</string>
@@ -510,7 +510,7 @@
         <item>Send all keys touched during sliding movement</item>
         <item>Open popup by sliding toward center</item>
     </string-array>
-    <string-array name="slide_keys_values">
+    <string-array name="slide_keys_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
@@ -524,7 +524,7 @@
         <item>Select previous, then replace</item>
         <item>Composing-region replacement</item>
     </string-array>
-    <string-array name="popup_replace_method_values">
+    <string-array name="popup_replace_method_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
@@ -540,16 +540,16 @@
     <string name="title_vibrate_len">Vibrate duration</string>
 
     <string name="title_click_volume">Key click volume</string>
-    <string name="default_click_volume">0.2</string>
+    <string name="default_click_volume" translatable="false">0.2</string>
     <string name="title_click_method">Click volume control method</string>
-    <string name="default_click_method">0</string>
+    <string name="default_click_method" translatable="false">0</string>
     <string-array name="click_method_entries">
         <item>System default (ignore click volume)</item>
         <item>Absolute click volume</item>
         <item>Follow media volume</item>
         <item>Reverse media volume</item>
     </string-array>
-    <string-array name="click_method_values">
+    <string-array name="click_method_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
@@ -566,7 +566,7 @@
         <item>Hardware accelerated (experimental)</item>
     </string-array>
     <!-- Keep these values in sync with android.view.View LAYER_TYPE_* definitions -->
-    <string-array name="render_mode_values">
+    <string-array name="render_mode_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
@@ -590,9 +590,9 @@
         <item>Increase height</item>
         <item>Decrease height</item>
         <item>Previous language</item>
--       <item>Next language</item>
+        <item>Next language</item>
         </string-array>
-    <string-array name="swipe_action_values">
+    <string-array name="swipe_action_values" translatable="false">
         <item>none</item>
         <item>close</item>
         <item>extension</item>
@@ -603,14 +603,14 @@
         <item>height_up</item>
         <item>height_down</item>
         <item>lang_prev</item>
--       <item>lang_next</item>
+        <item>lang_next</item>
     </string-array>    
-    <string name="default_swipe_up">none</string>
-    <string name="default_swipe_down">none</string>
-    <string name="default_swipe_left">none</string>
-    <string name="default_swipe_right">none</string>
-    <string name="default_vol_up">none</string>
-    <string name="default_vol_down">none</string>
+    <string name="default_swipe_up" translatable="false">none</string>
+    <string name="default_swipe_down" translatable="false">none</string>
+    <string name="default_swipe_left" translatable="false">none</string>
+    <string name="default_swipe_right" translatable="false">none</string>
+    <string name="default_vol_up" translatable="false">none</string>
+    <string name="default_vol_down" translatable="false">none</string>
         
     <string name="title_popup_content">Popup mini-keyboard contents</string>
     <string-array name="popup_content_entries">
@@ -622,7 +622,7 @@
         <item>Add self: 3 &#x21d2; 3#³, e &#x21d2; eEé</item>
     </string-array>
     <!--  The values are a bitmap, keep in sync with Keyboard.java -->
-    <string-array name="popup_content_values">
+    <string-array name="popup_content_values" translatable="false">
         <item>256</item>
         <item>768</item>
         <item>0</item>
@@ -630,61 +630,48 @@
         <item>3</item>
         <item>7</item>
     </string-array>
-    <string name="default_popup_content">1</string>
+    <string name="default_popup_content" translatable="false">1</string>
 
     <string name="voice_not_enabled_warning">Voice input is not available in this version.</string>
     <string name="recorrect_warning">FYI: recorrection does not work correctly on pre-Gingerbread devices due to missing operating system support.</string>
     <string name="no_market_warning">Unable to launch Play Store.</string>
     <!-- Title for Latin keyboard debug settings activity / dialog -->
-    <string name="english_ime_debug_settings" translatable="false">Debug settings</string>
-    <string name="prefs_debug_mode" translatable="false">Debug Mode</string>
+    <string name="english_ime_debug_settings" translatable="false">@string/title_debugging</string>
+    <string name="prefs_debug_mode" translatable="false">@string/title_debugging</string>
     <string name="main_setup_configure_imes">Enable keyboard</string>
-    <string name="main_setup_set_ime">Set input method</string>
-    <string name="main_setup_get_dicts">More</string>
-    <string name="main_setup_input_lang">Input languages</string>
+    <string name="main_setup_set_ime">Choose keyboard</string>
+    <string name="main_setup_get_dicts">Dictionaries</string>
     <string name="main_setup_settings">Settings</string>
     <string name="main_setup_test">Test</string>
-    <string name="main_body"><Data>
-      <![CDATA["
-        <h2>Enabling Hacker's Keyboard</h2>
-        
-        <p><i>Hacker's Keyboard</i> provides a new Android input method. It is <b>disabled by default</b>, and for security reasons Android doesn't allow programs to change input method settings. Please follow the following steps to activate it.<p>
-        
-        <h3>Add the keyboard to the system's input method list:</h3>
-        <blockquote>
-          <p>&#8226; Open the system input settings configuration by pressing the <b>Enable Keyboard</b> button above.</p>
-          <p>&#8226; Find <i>Hacker's Keyboard</i> in the input method list, tap the checkmark to switch it on.</p>
-          <p>&#8226; Acknowledge the warning shown by the system. The system always shows this message when enabling a third-party input method.</p>
-          <p>&#8226; Press the <i>Back</i> button to return to this page.</p>
-        </blockquote>
-        
-        <h3>Choose the currently active input method:</h3>
-        <blockquote>
-          <p>&#8226; Press the <b>Set input method</b> button above.</p>
-          <p>&#8226; Select <i>Hacker's Keyboard</i> from the list.</p>
-        </blockquote>
+    <!-- The headings reuse the actual button labels. Only the markup is shared. -->
+    <string name="main_body" translatable="false"><![CDATA[
+        <p><b>1. %1$s</b><br>%2$s</p>
+        <p><b>2. %3$s</b><br>%4$s</p>
+        <p><b>%5$s</b><br>%6$s</p>
+        <p><b>%7$s</b><br>%8$s</p>
+        <p><a href=\"https://github.com/klausw/hackerskeyboard\">%9$s</a></p>
+        <p><i>%10$s %11$s</i></p>
+    ]]></string>
+    <string name="text_test" translatable="false">@string/main_setup_test</string>
+    <string name="seek_pref_0" translatable="false">0%</string>
+    <string name="seek_pref_val" translatable="false">x%</string>
+    <string name="seek_pref_max" translatable="false">100%</string>
+    <string name="notification_channel_name" translatable="false">Hacker\'s Keyboard</string>
+    <string name="notification_channel_description" translatable="false">Hacker\'s Keyboard</string>
 
-        <h3>Optional: Select input languages:</h3>
-        <blockquote>
-          <p>&#8226; Press the <b>Input languages</b> button above to select which keyboard layouts you want to use. You <b>must</b> configure this if you want to use a language or layout other than the one corresponding to your system's default language.</p>
-          <p>&#8226; Press the <i>Back</i> button to return to this page.</p>
-          <p>&#8226; When typing, slide the space bar horizontally to switch between selected layouts.
-        </blockquote>
-
-        <h3>Optional: Install completion dictionary packages:</h3>
-        <blockquote>
-          <p>&#8226; Press the <b>More</b> button above to do a Play Store search for the keyboard's developer name, this will show free downloadable completion dictionary packages.</p>
-        </blockquote>
-        
-        <h2>Additional information</h2>
-        <p>Please refer to the <a href='https://github.com/klausw/hackerskeyboard'>project web page</a> for more information, including the user's guide, issue tracker, and discussion group.</p>
-      "]]>
-    </Data></string>
-    <string name="text_test">Test</string>
-    <string name="seek_pref_0">0%</string>
-    <string name="seek_pref_val">x%</string>
-    <string name="seek_pref_max">100%</string>
-    <string name="notification_channel_name">Hacker\'s Keyboard</string>
-    <string name="notification_channel_description">Hacker\'s Keyboard</string>
-    <string name="notification_action_settings">Settings</string>
+    <string name="build_official">Official</string>
+    <string name="build_custom">Custom</string>
+    <string name="project_page">Project page</string>
+    <string name="help_enable">In Android settings, turn on Hacker’s Keyboard, confirm the warning and return here.</string>
+    <string name="help_choose">Select Hacker’s Keyboard from the list.</string>
+    <string name="help_layouts">Choose your layouts. Swipe across the space bar to switch between them.</string>
+    <string name="help_dictionaries">Find free dictionaries for word suggestions on Google Play.</string>
+    <string name="rows_four">4 rows</string>
+    <string name="rows_five">5 rows</string>
+    <string name="summary_view">Theme, hints and text size</string>
+    <string name="summary_feedback">Sound, vibration and key preview</string>
+    <string name="summary_actions">Assign actions to swipes and hardware keys</string>
+    <string name="title_vertical_correction">Vertical touch correction</string>
+    <string name="title_touch_down">Touch-down mode</string>
+    <string name="title_replacement">Secondary character replacement</string>
 </resources>

@@ -27,8 +27,7 @@ public class AutoSummaryListPreference extends ListPreference {
             Log.i(TAG, "Malfunctioning ListPreference, can't get entry");
         }
         if (entry != null) {
-            //String percent = getResources().getString(R.string.percent);
-            String percent = "percent";
+            String percent = getContext().getString(R.string.percent);
             setSummary(entry.toString().replace("%", " " + percent));
         }
     }

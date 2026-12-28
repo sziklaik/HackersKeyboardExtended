@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Nastavenia</string>
+    <string name="main_setup_configure_imes">Povoliť klávesnicu</string>
+    <string name="main_setup_set_ime">Vybrať klávesnicu</string>
+    <string name="main_setup_get_dicts">Slovníky</string>
+    <string name="main_setup_test">Skúška</string>
+    <string name="title_version">Verzia</string>
+    <string name="build_official">Oficiálna zostava</string>
+    <string name="build_custom">Vlastná zostava</string>
+    <string name="project_page">Stránka projektu</string>
+    <string name="no_market_warning">Google Play sa nepodarilo otvoriť</string>
+    <string name="help_enable">V nastaveniach Androidu zapnite Hacker’s Keyboard, potvrďte upozornenie a vráťte sa sem.</string>
+    <string name="help_choose">V zozname vyberte Hacker’s Keyboard.</string>
+    <string name="help_layouts">Vyberte rozloženia. Prepínať medzi nimi môžete potiahnutím prsta po medzerníku.</string>
+    <string name="help_dictionaries">V službe Google Play nájdete bezplatné slovníky na navrhovanie slov.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Nastavenia</string>
+    <string name="title_keyboard_view_settings">Vzhľad klávesnice</string>
+    <string name="title_keyboard_height_portrait">Výška v režime na výšku</string>
+    <string name="title_keyboard_height_landscape">Výška v režime na šírku</string>
+    <string name="title_keyboard_mode_portrait">Rozloženie na výšku</string>
+    <string name="title_keyboard_mode_landscape">Rozloženie na šírku</string>
+    <string name="rows_four">4 riadky</string>
+    <string name="rows_five">5 riadkov</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 riadky)</item>
+        <item>5 riadkov · Kompaktné (iba americké QWERTY)</item>
+        <item>Úplné (5 riadkov)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Návrhy v režime na šírku</string>
+    <string name="summary_suggestions_in_landscape_true">Rovnako ako na výšku</string>
+    <string name="summary_suggestions_in_landscape_false">Skryť návrhy</string>
+    <string name="pref_screen_view_title">Motív a popisy</string>
+    <string name="summary_view">Motív, značky a veľkosť písma</string>
+    <string name="title_hint_mode">Ďalšie znaky na klávesoch</string>
+    <string-array name="hint_modes">
+        <item>Skryť všetky</item>
+        <item>Iba interpunkcia ASCII</item>
+        <item>Zobraziť všetky</item>
+    </string-array>
+    <string name="title_label_scale">Veľkosť popisov klávesov</string>
+    <string name="title_candidate_scale">Veľkosť písma návrhov</string>
+    <string name="title_top_row_scale">Výška horného riadka pri 5 riadkoch</string>
+    <string name="title_render_mode">Vykresľovanie</string>
+    <string name="render_mode_unavailable">Na tomto zariadení sa nedá zmeniť</string>
+    <string-array name="render_mode_entries">
+        <item>Priame (šetrí pamäť)</item>
+        <item>Softvérová vyrovnávacia pamäť (predvolené)</item>
+        <item>Hardvérová akcelerácia (experimentálna)</item>
+    </string-array>
+    <string name="title_key_layout_options">Rozloženie klávesov</string>
+    <string name="title_disable_web_tab">Vypnúť kláves Tab</string>
+    <string name="summary_disable_web_tab">Používať bežné štvorriadkové rozloženie aj v textových poliach na webe.</string>
+    <string name="title_key_behavior_settings">Správanie klávesov</string>
+    <string name="title_caps_lock">Dvojité klepnutie na Shift</string>
+    <string name="title_shift_lock_modifiers">Uzamknutie Shift aj pre modifikačné klávesy</string>
+    <string name="summary_shift_lock_modifiers_true">Vrátane šípok</string>
+    <string name="summary_shift_lock_modifiers_false">Iba bežné klávesy</string>
+    <string name="pref_screen_feedback_title">Odozva klávesov</string>
+    <string name="summary_feedback">Zvuk, vibrácie a ukážka klávesu</string>
+    <string name="pref_screen_actions_title">Gestá a tlačidlá</string>
+    <string name="summary_actions">Priradenie akcií gestám a fyzickým tlačidlám</string>
+    <string name="title_ctrl_a_override">Vybrať všetko (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Skratka Ctrl+A je vypnutá. Použite Ctrl+Alt+A alebo zmeňte nastavenia.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Vypnuté</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Kód klávesu (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ignorovať samostatné stlačenie</item>
+        <item>Ctrl (Ľavý)</item>
+        <item>Ctrl (Pravý)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Kód klávesu (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ignorovať samostatné stlačenie</item>
+        <item>Alt (Ľavý)</item>
+        <item>Alt (Pravý)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Kód klávesu (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ignorovať samostatné stlačenie</item>
+        <item>Meta (Ľavý)</item>
+        <item>Meta (Pravý)</item>
+    </string-array>
+    <string name="title_vertical_correction">Zvislá korekcia miesta dotyku</string>
+    <string name="title_touch_down">Písať už pri dotyku</string>
+    <string name="title_replacement">Nahradenie znaku alternatívou</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Odstrániť a zadať nový znak</item>
+        <item>Označiť a nahradiť</item>
+        <item>Nahradiť rozpísaný text</item>
+    </string-array>
+    <string name="title_slide_keys">Ťahanie po klávesoch</string>
+    <string-array name="slide_keys_entries">
+        <item>Pri ťahaní ignorovať klávesy</item>
+        <item>Prvý kláves</item>
+        <item>Posledný kláves</item>
+        <item>Prvý a posledný kláves</item>
+        <item>Všetky dotknuté klávesy</item>
+        <item>Potiahnutím k stredu zobraziť ďalšie znaky</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Dlhé stlačenie</string>
+    <string name="title_long_press_duration">Čas podržania</string>
+    <string name="title_suggested_punctuation">Navrhovaná interpunkcia</string>
+    <string name="title_popup_content">Znaky v kontextovej ponuke</string>
+    <string-array name="popup_content_entries">
+        <item>Bez ponuky</item>
+        <item>Namiesto ponuky automaticky opakovať</item>
+        <item>Iba ďalšie znaky  3 ⇒ ³, e ⇒ é</item>
+        <item>Pridať symboly dostupné cez Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Pridať aj veľké písmená  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Pridať aj pôvodný znak  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Nastavenia zadávania</string>
+    <string name="title_fullscreen_override">Editor na celú obrazovku v režime na šírku</string>
+    <string name="summary_fullscreen_override_true">Bežné zobrazenie</string>
+    <string name="summary_fullscreen_override_false">Na malých displejoch na celú obrazovku</string>
+    <string name="title_force_keyboard_on">Zobrazovať klávesnicu na obrazovke</string>
+    <string name="summary_force_keyboard_on_true">Vždy</string>
+    <string name="summary_force_keyboard_on_false">Iba bez fyzickej klávesnice</string>
+    <string name="title_keyboard_notification">Trvalé upozornenie</string>
+    <string name="summary_keyboard_notification_true">Klepnutím na upozornenie otvoríte klávesnicu</string>
+    <string name="summary_keyboard_notification_false">Bez upozornenia</string>
+    <string name="title_application_category">Nastavenia jednotlivých aplikácií</string>
+    <string name="summary_connectbot_tab_hack_true">Režim kompatibility</string>
+    <string name="summary_connectbot_tab_hack_false">Odoslať bežné stlačenie klávesu Tab</string>
+    <string name="title_debugging">Ladenie</string>
+    <string name="title_input_connection_details">Podrobnosti o pripojení k vstupnému poľu</string>
+    <string name="title_touch_pos">Miesto dotyku</string>
+    <string name="summary_touch_pos_true">Označiť dotyky na obrazovke</string>
+    <string name="title_vibrate_len">Trvanie vibrácie</string>
+    <string name="title_click_volume">Hlasitosť klávesov</string>
+    <string name="title_click_method">Ovládanie hlasitosti</string>
+    <string name="summary_touch_pos_false">Vypnuté</string>
+    <string-array name="click_method_entries">
+        <item>Podľa systému</item>
+        <item>Pevná hlasitosť</item>
+        <item>Podľa hlasitosti médií</item>
+        <item>Čím hlasnejšie médiá, tým tichšie klávesy</item>
+    </string-array>
+    <string name="percent">percent</string>
+    <string name="title_swipe_gestures">Gestá potiahnutím (experimentálne)</string>
+    <string name="title_hardware_key_actions">Fyzické tlačidlá</string>
+    <string name="title_swipe_up">Potiahnutie nahor</string>
+    <string name="title_swipe_down">Potiahnutie nadol</string>
+    <string name="title_swipe_left">Potiahnutie doľava</string>
+    <string name="title_swipe_right">Potiahnutie doprava</string>
+    <string name="title_vol_up">Zvýšenie hlasitosti</string>
+    <string name="title_vol_down">Zníženie hlasitosti</string>
+    <string-array name="swipe_action_entries">
+        <item>Bez akcie</item>
+        <item>Skryť klávesnicu</item>
+        <item>Zobraziť alebo skryť ďalší riadok</item>
+        <item>@string/main_setup_settings</item>
+        <item>Zobraziť alebo skryť návrhy</item>
+        <item>@string/voice_input</item>
+        <item>Prepnúť rozloženie</item>
+        <item>Zväčšiť výšku</item>
+        <item>Zmenšiť výšku</item>
+        <item>Predchádzajúci jazyk</item>
+        <item>Ďalší jazyk</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Svetlé značky)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Tmavé značky)</string>
+    <string name="layout_stone_bold">Stone (Tučné)</string>
+    <string name="layout_stone_normal">Stone (Normálne)</string>
+    <string name="layout_trans">Priehľadný</string>
+    <string name="layout_trans_neon">Priehľadný (Experimentálny)</string>
+    <string name="layout_high_contrast">Basic (Vysoký kontrast)</string>
+    <string name="voice_not_enabled_warning">V tejto verzii nie je dostupné hlasové zadávanie.</string>
+    <string name="recorrect_warning">Na úpravu predchádzajúcich slov je potrebný Android 2.3 alebo novší.</string>
+</resources>

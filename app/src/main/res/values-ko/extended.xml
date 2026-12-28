@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">설정</string>
+    <string name="main_setup_configure_imes">키보드 사용 설정</string>
+    <string name="main_setup_set_ime">키보드 선택</string>
+    <string name="main_setup_get_dicts">사전</string>
+    <string name="main_setup_test">입력 테스트</string>
+    <string name="title_version">버전</string>
+    <string name="build_official">공식 빌드</string>
+    <string name="build_custom">맞춤 빌드</string>
+    <string name="project_page">프로젝트 페이지</string>
+    <string name="no_market_warning">Google Play를 열 수 없습니다</string>
+    <string name="help_enable">Android 설정에서 Hacker’s Keyboard를 켜고 경고 메시지를 확인한 후 이 화면으로 돌아오세요.</string>
+    <string name="help_choose">목록에서 Hacker’s Keyboard를 선택하세요.</string>
+    <string name="help_layouts">사용할 자판 배열을 선택하세요. 스페이스바를 좌우로 밀면 배열을 전환할 수 있습니다.</string>
+    <string name="help_dictionaries">Google Play에서 단어 추천에 사용할 무료 사전을 찾아보세요.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – 설정</string>
+    <string name="title_keyboard_view_settings">키보드 모양</string>
+    <string name="title_keyboard_height_portrait">세로 모드 높이</string>
+    <string name="title_keyboard_height_landscape">가로 모드 높이</string>
+    <string name="title_keyboard_mode_portrait">세로 모드 자판 배열</string>
+    <string name="title_keyboard_mode_landscape">가로 모드 자판 배열</string>
+    <string name="rows_four">4행</string>
+    <string name="rows_five">5행</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4행)</item>
+        <item>5행 · 축소형(미국식 QWERTY만 지원)</item>
+        <item>전체형 (5행)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">가로 모드 단어 추천</string>
+    <string name="summary_suggestions_in_landscape_true">세로 모드와 동일</string>
+    <string name="summary_suggestions_in_landscape_false">추천 단어 숨기기</string>
+    <string name="pref_screen_view_title">테마 및 키 표시</string>
+    <string name="summary_view">테마, 보조 문자 및 글자 크기</string>
+    <string name="title_hint_mode">키에 표시할 보조 문자</string>
+    <string-array name="hint_modes">
+        <item>모두 숨기기</item>
+        <item>ASCII 문장 부호만 표시</item>
+        <item>모두 표시</item>
+    </string-array>
+    <string name="title_label_scale">키 글자 크기</string>
+    <string name="title_candidate_scale">추천 단어 글자 크기</string>
+    <string name="title_top_row_scale">맨 윗줄 높이(5행 배열)</string>
+    <string name="title_render_mode">렌더링 방식</string>
+    <string name="render_mode_unavailable">이 기기에서는 변경할 수 없음</string>
+    <string-array name="render_mode_entries">
+        <item>직접 그리기(메모리 절약)</item>
+        <item>소프트웨어 버퍼링(기본값)</item>
+        <item>하드웨어 가속(실험용)</item>
+    </string-array>
+    <string name="title_key_layout_options">키 배열 옵션</string>
+    <string name="title_disable_web_tab">Tab 키 사용 중지</string>
+    <string name="summary_disable_web_tab">웹 입력란에서도 일반 4행 배열을 사용합니다.</string>
+    <string name="title_key_behavior_settings">키 동작</string>
+    <string name="title_caps_lock">Shift 두 번 탭</string>
+    <string name="title_shift_lock_modifiers">보조 키에도 Shift 잠금 적용</string>
+    <string name="summary_shift_lock_modifiers_true">방향키 포함</string>
+    <string name="summary_shift_lock_modifiers_false">일반 키만 적용</string>
+    <string name="pref_screen_feedback_title">키 입력 피드백</string>
+    <string name="summary_feedback">소리, 진동 및 키 미리보기</string>
+    <string name="pref_screen_actions_title">동작 및 키</string>
+    <string name="summary_actions">스와이프와 기기의 물리 버튼에 기능 지정</string>
+    <string name="title_ctrl_a_override">전체 선택 (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A가 사용 중지되었습니다. Ctrl+Alt+A를 사용하거나 설정을 변경하세요.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>사용 안 함</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">키 코드 (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>단독으로 누르면 무시</item>
+        <item>Ctrl (왼쪽)</item>
+        <item>Ctrl (오른쪽)</item>
+    </string-array>
+    <string name="title_chording_alt_key">키 코드 (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>단독으로 누르면 무시</item>
+        <item>Alt (왼쪽)</item>
+        <item>Alt (오른쪽)</item>
+    </string-array>
+    <string name="title_chording_meta_key">키 코드 (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>단독으로 누르면 무시</item>
+        <item>Meta (왼쪽)</item>
+        <item>Meta (오른쪽)</item>
+    </string-array>
+    <string name="title_vertical_correction">터치 위치 상하 보정</string>
+    <string name="title_touch_down">키에 닿는 즉시 입력</string>
+    <string name="title_replacement">보조 문자로 바꾸는 방식</string>
+    <string-array name="popup_replace_method_entries">
+        <item>삭제 후 입력</item>
+        <item>선택 후 바꾸기</item>
+        <item>조합 중인 텍스트 바꾸기</item>
+    </string-array>
+    <string name="title_slide_keys">키 위로 손가락을 밀 때</string>
+    <string-array name="slide_keys_entries">
+        <item>지나가는 키 무시</item>
+        <item>첫 번째 키만 입력</item>
+        <item>마지막 키만 입력</item>
+        <item>첫 번째와 마지막 키 입력</item>
+        <item>터치한 키 모두 입력</item>
+        <item>가운데로 밀어 보조 문자 보기</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">길게 누르기</string>
+    <string name="title_long_press_duration">길게 누르기 대기 시간</string>
+    <string name="title_suggested_punctuation">추천 문장 부호</string>
+    <string name="title_popup_content">팝업에 표시할 문자</string>
+    <string-array name="popup_content_entries">
+        <item>팝업 없음</item>
+        <item>대신 자동 반복 입력</item>
+        <item>보조 문자만 표시  3 ⇒ ³, e ⇒ é</item>
+        <item>Shift로 입력하는 기호 포함  3 ⇒ #³, e ⇒ é</item>
+        <item>대문자도 포함  3 ⇒ #³, e ⇒ Eé</item>
+        <item>원래 키의 문자도 포함  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">입력 설정</string>
+    <string name="title_fullscreen_override">가로 모드 전체 화면 편집기</string>
+    <string name="summary_fullscreen_override_true">일반 화면 사용</string>
+    <string name="summary_fullscreen_override_false">작은 화면에서는 전체 화면 사용</string>
+    <string name="title_force_keyboard_on">화면 키보드 표시</string>
+    <string name="summary_force_keyboard_on_true">항상 표시</string>
+    <string name="summary_force_keyboard_on_false">물리 키보드가 없을 때만 표시</string>
+    <string name="title_keyboard_notification">알림 항상 표시</string>
+    <string name="summary_keyboard_notification_true">알림을 탭하면 키보드가 열립니다</string>
+    <string name="summary_keyboard_notification_false">알림 없음</string>
+    <string name="title_application_category">앱별 설정</string>
+    <string name="summary_connectbot_tab_hack_true">호환 모드</string>
+    <string name="summary_connectbot_tab_hack_false">일반 Tab 키 입력 전송</string>
+    <string name="title_debugging">디버깅</string>
+    <string name="title_input_connection_details">입력 연결 세부정보</string>
+    <string name="title_touch_pos">터치 위치</string>
+    <string name="summary_touch_pos_true">화면에 터치 지점 표시</string>
+    <string name="title_vibrate_len">진동 시간</string>
+    <string name="title_click_volume">키 입력음 크기</string>
+    <string name="title_click_method">음량 조절 방식</string>
+    <string name="summary_touch_pos_false">사용 안 함</string>
+    <string-array name="click_method_entries">
+        <item>시스템 기본값</item>
+        <item>고정 음량</item>
+        <item>미디어 음량에 맞춰 조절</item>
+        <item>미디어 음량과 반대로 조절</item>
+    </string-array>
+    <string name="percent">퍼센트</string>
+    <string name="title_swipe_gestures">스와이프 동작(실험용)</string>
+    <string name="title_hardware_key_actions">기기 버튼</string>
+    <string name="title_swipe_up">위로 스와이프</string>
+    <string name="title_swipe_down">아래로 스와이프</string>
+    <string name="title_swipe_left">왼쪽으로 스와이프</string>
+    <string name="title_swipe_right">오른쪽으로 스와이프</string>
+    <string name="title_vol_up">볼륨 높이기 버튼</string>
+    <string name="title_vol_down">볼륨 낮추기 버튼</string>
+    <string-array name="swipe_action_entries">
+        <item>동작 없음</item>
+        <item>키보드 숨기기</item>
+        <item>추가 키 행 표시 전환</item>
+        <item>@string/main_setup_settings</item>
+        <item>추천 단어 표시 전환</item>
+        <item>@string/voice_input</item>
+        <item>자판 배열 전환</item>
+        <item>키보드 높이 늘리기</item>
+        <item>키보드 높이 줄이기</item>
+        <item>이전 언어</item>
+        <item>다음 언어</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (밝은 보조 문자)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (어두운 보조 문자)</string>
+    <string name="layout_stone_bold">Stone (굵게)</string>
+    <string name="layout_stone_normal">Stone (보통)</string>
+    <string name="layout_trans">투명</string>
+    <string name="layout_trans_neon">투명 (실험용)</string>
+    <string name="layout_high_contrast">Basic (고대비)</string>
+    <string name="voice_not_enabled_warning">이 버전에서는 음성 입력을 사용할 수 없습니다.</string>
+    <string name="recorrect_warning">이미 입력한 단어를 수정하려면 Android 2.3 이상이 필요합니다.</string>
+</resources>

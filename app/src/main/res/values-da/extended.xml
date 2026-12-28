@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Indstillinger</string>
+    <string name="main_setup_configure_imes">Aktivér tastatur</string>
+    <string name="main_setup_set_ime">Vælg tastatur</string>
+    <string name="main_setup_get_dicts">Ordbøger</string>
+    <string name="main_setup_test">Test</string>
+    <string name="title_version">Version</string>
+    <string name="build_official">Officiel</string>
+    <string name="build_custom">Tilpasset</string>
+    <string name="project_page">Projektside</string>
+    <string name="no_market_warning">Google Play kan ikke åbnes.</string>
+    <string name="help_enable">Slå Hacker’s Keyboard til i Androids indstillinger, bekræft advarslen, og vend tilbage hertil.</string>
+    <string name="help_choose">Vælg Hacker’s Keyboard på listen.</string>
+    <string name="help_layouts">Vælg de tastaturlayout, du vil bruge. Stryg hen over mellemrumstasten for at skifte mellem dem.</string>
+    <string name="help_dictionaries">Find gratis ordbøger til ordforslag i Google Play.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Indstillinger</string>
+    <string name="title_keyboard_view_settings">Tastaturets udseende</string>
+    <string name="title_keyboard_height_portrait">Højde i stående format</string>
+    <string name="title_keyboard_height_landscape">Højde i liggende format</string>
+    <string name="title_keyboard_mode_portrait">Layout i stående format</string>
+    <string name="title_keyboard_mode_landscape">Layout i liggende format</string>
+    <string name="rows_four">4 rækker</string>
+    <string name="rows_five">5 rækker</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 rækker)</item>
+        <item>5 rækker · Kompakt (kun amerikansk QWERTY)</item>
+        <item>Fuldt layout (5 rækker)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Forslag i liggende format</string>
+    <string name="summary_suggestions_in_landscape_true">Som i stående format</string>
+    <string name="summary_suggestions_in_landscape_false">Skjul forslag</string>
+    <string name="pref_screen_view_title">Tema og tastetekst</string>
+    <string name="summary_view">Tema, ekstra tegn og tekststørrelse</string>
+    <string name="title_hint_mode">Ekstra tegn på tasterne</string>
+    <string-array name="hint_modes">
+        <item>Skjul alle</item>
+        <item>Kun ASCII-tegnsætning</item>
+        <item>Vis alle</item>
+    </string-array>
+    <string name="title_label_scale">Tekststørrelse på tasterne</string>
+    <string name="title_candidate_scale">Tekststørrelse i forslag</string>
+    <string name="title_top_row_scale">Højde på øverste række ved 5 rækker</string>
+    <string name="title_render_mode">Gengivelse</string>
+    <string name="render_mode_unavailable">Kan ikke ændres på denne enhed</string>
+    <string-array name="render_mode_entries">
+        <item>Direkte (sparer hukommelse)</item>
+        <item>Softwarebuffer (standard)</item>
+        <item>Hardwareacceleration (eksperimentel)</item>
+    </string-array>
+    <string name="title_key_layout_options">Tastelayout</string>
+    <string name="title_disable_web_tab">Deaktivér tabulatortasten</string>
+    <string name="summary_disable_web_tab">Brug også det almindelige layout med 4 rækker i tekstfelter på nettet.</string>
+    <string name="title_key_behavior_settings">Tasternes funktion</string>
+    <string name="title_caps_lock">Dobbelttryk på Skift</string>
+    <string name="title_shift_lock_modifiers">Skiftelås for kombinationstaster</string>
+    <string name="summary_shift_lock_modifiers_true">Også piletaster</string>
+    <string name="summary_shift_lock_modifiers_false">Kun almindelige taster</string>
+    <string name="pref_screen_feedback_title">Feedback ved tastetryk</string>
+    <string name="summary_feedback">Lyd, vibration og forhåndsvisning af taster</string>
+    <string name="pref_screen_actions_title">Bevægelser og knapper</string>
+    <string name="summary_actions">Vælg handlinger for strygebevægelser og fysiske knapper</string>
+    <string name="title_ctrl_a_override">Markér alt (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A er deaktiveret. Brug Ctrl+Alt+A, eller skift indstillinger.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Deaktiveret</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Tastekode (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ignorer, når tasten trykkes ned alene</item>
+        <item>Ctrl (Venstre)</item>
+        <item>Ctrl (Højre)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Tastekode (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ignorer, når tasten trykkes ned alene</item>
+        <item>Alt (Venstre)</item>
+        <item>Alt (Højre)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Tastekode (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ignorer, når tasten trykkes ned alene</item>
+        <item>Meta (Venstre)</item>
+        <item>Meta (Højre)</item>
+    </string-array>
+    <string name="title_vertical_correction">Lodret justering af berøringspunktet</string>
+    <string name="title_touch_down">Skriv ved første berøring</string>
+    <string name="title_replacement">Erstatning med et alternativt tegn</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Slet og skriv nyt tegn</item>
+        <item>Markér og erstat</item>
+        <item>Erstat tekst under indtastning</item>
+    </string-array>
+    <string name="title_slide_keys">Glid hen over taster</string>
+    <string-array name="slide_keys_entries">
+        <item>Ignorer taster, mens fingeren glider</item>
+        <item>Første tast</item>
+        <item>Sidste tast</item>
+        <item>Første og sidste tast</item>
+        <item>Alle berørte taster</item>
+        <item>Glid ind mod midten for at se flere tegn</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Langt tryk</string>
+    <string name="title_long_press_duration">Varighed af langt tryk</string>
+    <string name="title_suggested_punctuation">Foreslåede skilletegn</string>
+    <string name="title_popup_content">Tegn i pop op-menuen</string>
+    <string-array name="popup_content_entries">
+        <item>Ingen pop op-menu</item>
+        <item>Gentag automatisk i stedet</item>
+        <item>Kun alternative tegn  3 ⇒ ³, e ⇒ é</item>
+        <item>Medtag symboler fra Skift  3 ⇒ #³, e ⇒ é</item>
+        <item>Også store bogstaver  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Også tastens eget tegn  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Indstillinger for indtastning</string>
+    <string name="title_fullscreen_override">Redigering i fuld skærm i liggende format</string>
+    <string name="summary_fullscreen_override_true">Brug normal visning</string>
+    <string name="summary_fullscreen_override_false">Fuld skærm på små skærme</string>
+    <string name="title_force_keyboard_on">Vis skærmtastatur</string>
+    <string name="summary_force_keyboard_on_true">Altid</string>
+    <string name="summary_force_keyboard_on_false">Kun uden fysisk tastatur</string>
+    <string name="title_keyboard_notification">Fast notifikation</string>
+    <string name="summary_keyboard_notification_true">Tryk på notifikationen for at åbne tastaturet</string>
+    <string name="summary_keyboard_notification_false">Ingen notifikation</string>
+    <string name="title_application_category">Indstillinger for enkelte apps</string>
+    <string name="summary_connectbot_tab_hack_true">Kompatibilitetstilstand</string>
+    <string name="summary_connectbot_tab_hack_false">Send normalt tryk på Tab</string>
+    <string name="title_debugging">Fejlfinding</string>
+    <string name="title_input_connection_details">Oplysninger om inputforbindelsen</string>
+    <string name="title_touch_pos">Berøringspunkt</string>
+    <string name="summary_touch_pos_true">Markér berøringer på skærmen</string>
+    <string name="title_vibrate_len">Vibrationens varighed</string>
+    <string name="title_click_volume">Lydstyrke ved tastetryk</string>
+    <string name="title_click_method">Regulering af lydstyrke</string>
+    <string name="summary_touch_pos_false">Deaktiveret</string>
+    <string-array name="click_method_entries">
+        <item>Systemstandard</item>
+        <item>Fast lydstyrke</item>
+        <item>Følg medielydstyrken</item>
+        <item>Omvendt af medielydstyrken</item>
+    </string-array>
+    <string name="percent">procent</string>
+    <string name="title_swipe_gestures">Strygebevægelser (eksperimentelle)</string>
+    <string name="title_hardware_key_actions">Fysiske knapper</string>
+    <string name="title_swipe_up">Stryg op</string>
+    <string name="title_swipe_down">Stryg ned</string>
+    <string name="title_swipe_left">Stryg til venstre</string>
+    <string name="title_swipe_right">Stryg til højre</string>
+    <string name="title_vol_up">Skru op</string>
+    <string name="title_vol_down">Skru ned</string>
+    <string-array name="swipe_action_entries">
+        <item>Ingen handling</item>
+        <item>Skjul tastatur</item>
+        <item>Vis eller skjul ekstra række</item>
+        <item>@string/main_setup_settings</item>
+        <item>Vis eller skjul forslag</item>
+        <item>@string/voice_input</item>
+        <item>Skift layout</item>
+        <item>Øg højden</item>
+        <item>Reducer højden</item>
+        <item>Forrige sprog</item>
+        <item>Næste sprog</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Lyse ekstra tegn)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Mørke ekstra tegn)</string>
+    <string name="layout_stone_bold">Stone (Fed)</string>
+    <string name="layout_stone_normal">Stone (Normal)</string>
+    <string name="layout_trans">Gennemsigtig</string>
+    <string name="layout_trans_neon">Gennemsigtig (Eksperimentel)</string>
+    <string name="layout_high_contrast">Basic (Høj kontrast)</string>
+    <string name="voice_not_enabled_warning">Stemmeinput er ikke tilgængeligt i denne version.</string>
+    <string name="recorrect_warning">Redigering af tidligere ord kræver Android 2.3 eller nyere.</string>
+</resources>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Настройки</string>
+    <string name="main_setup_configure_imes">Активиране на клавиатурата</string>
+    <string name="main_setup_set_ime">Избор на клавиатура</string>
+    <string name="main_setup_get_dicts">Речници</string>
+    <string name="main_setup_test">Проба</string>
+    <string name="title_version">Версия</string>
+    <string name="build_official">Официална компилация</string>
+    <string name="build_custom">Персонализирана компилация</string>
+    <string name="project_page">Страница на проекта</string>
+    <string name="no_market_warning">Google Play не може да се отвори</string>
+    <string name="help_enable">Включете Hacker’s Keyboard в настройките на Android, потвърдете предупреждението и се върнете тук.</string>
+    <string name="help_choose">Изберете Hacker’s Keyboard от списъка.</string>
+    <string name="help_layouts">Изберете желаните подредби. За да ги сменяте, плъзнете пръст по клавиша за интервал.</string>
+    <string name="help_dictionaries">В Google Play ще намерите безплатни речници за предложения при писане.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Настройки</string>
+    <string name="title_keyboard_view_settings">Изглед на клавиатурата</string>
+    <string name="title_keyboard_height_portrait">Височина във вертикален режим</string>
+    <string name="title_keyboard_height_landscape">Височина в хоризонтален режим</string>
+    <string name="title_keyboard_mode_portrait">Подредба във вертикален режим</string>
+    <string name="title_keyboard_mode_landscape">Подредба в хоризонтален режим</string>
+    <string name="rows_four">4 реда</string>
+    <string name="rows_five">5 реда</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 реда)</item>
+        <item>5 реда · Компактна (само американска QWERTY)</item>
+        <item>Пълна (5 реда)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Предложения в хоризонтален режим</string>
+    <string name="summary_suggestions_in_landscape_true">Както във вертикален режим</string>
+    <string name="summary_suggestions_in_landscape_false">Скриване на предложенията</string>
+    <string name="pref_screen_view_title">Тема и надписи</string>
+    <string name="summary_view">Тема, означения и размер на текста</string>
+    <string name="title_hint_mode">Допълнителни знаци върху клавишите</string>
+    <string-array name="hint_modes">
+        <item>Скриване на всички</item>
+        <item>Само препинателни знаци от ASCII</item>
+        <item>Показване на всички</item>
+    </string-array>
+    <string name="title_label_scale">Размер на надписите върху клавишите</string>
+    <string name="title_candidate_scale">Размер на текста на предложенията</string>
+    <string name="title_top_row_scale">Височина на горния ред при 5 реда</string>
+    <string name="title_render_mode">Изчертаване</string>
+    <string name="render_mode_unavailable">Не може да се промени на това устройство</string>
+    <string-array name="render_mode_entries">
+        <item>Директно (пести памет)</item>
+        <item>Софтуерно буфериране (по подразбиране)</item>
+        <item>Хардуерно ускорение (експериментално)</item>
+    </string-array>
+    <string name="title_key_layout_options">Подредба на клавишите</string>
+    <string name="title_disable_web_tab">Изключване на клавиша Tab</string>
+    <string name="summary_disable_web_tab">Обичайната подредба с 4 реда се използва и в текстовите полета на уебсайтовете.</string>
+    <string name="title_key_behavior_settings">Действия на клавишите</string>
+    <string name="title_caps_lock">Двукратно докосване на Shift</string>
+    <string name="title_shift_lock_modifiers">Заключване на Shift и за модифициращите клавиши</string>
+    <string name="summary_shift_lock_modifiers_true">Включително клавишите със стрелки</string>
+    <string name="summary_shift_lock_modifiers_false">Само обикновените клавиши</string>
+    <string name="pref_screen_feedback_title">Обратна връзка при натискане</string>
+    <string name="summary_feedback">Звук, вибрация и визуализация на клавиша</string>
+    <string name="pref_screen_actions_title">Жестове и бутони</string>
+    <string name="summary_actions">Задаване на действия за плъзгане и физически бутони</string>
+    <string name="title_ctrl_a_override">Избиране на всичко (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Комбинацията Ctrl+A е изключена. Използвайте Ctrl+Alt+A или променете настройките.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Изключено</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Код на клавиша (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Без действие при самостоятелно натискане</item>
+        <item>Ctrl (Ляв)</item>
+        <item>Ctrl (Десен)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Код на клавиша (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Без действие при самостоятелно натискане</item>
+        <item>Alt (Ляв)</item>
+        <item>Alt (Десен)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Код на клавиша (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Без действие при самостоятелно натискане</item>
+        <item>Meta (Ляв)</item>
+        <item>Meta (Десен)</item>
+    </string-array>
+    <string name="title_vertical_correction">Вертикална корекция на точката на докосване</string>
+    <string name="title_touch_down">Въвеждане още при докосване</string>
+    <string name="title_replacement">Замяна с допълнителен знак</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Изтриване и въвеждане на нов знак</item>
+        <item>Избиране и замяна</item>
+        <item>Замяна на непотвърдения текст</item>
+    </string-array>
+    <string name="title_slide_keys">Плъзгане по клавишите</string>
+    <string-array name="slide_keys_entries">
+        <item>Пренебрегване на клавишите при плъзгане</item>
+        <item>Първи клавиш</item>
+        <item>Последен клавиш</item>
+        <item>Първи и последен клавиш</item>
+        <item>Всички докоснати клавиши</item>
+        <item>Плъзнете към центъра за избор на друг знак</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Продължително натискане</string>
+    <string name="title_long_press_duration">Време за задържане</string>
+    <string name="title_suggested_punctuation">Предлагани препинателни знаци</string>
+    <string name="title_popup_content">Знаци в изскачащото меню</string>
+    <string-array name="popup_content_entries">
+        <item>Без меню</item>
+        <item>Автоматично повторение вместо меню</item>
+        <item>Само допълнителни знаци  3 ⇒ ³, e ⇒ é</item>
+        <item>Добавяне на знаците с Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Добавяне и на главните букви  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Включване и на знака от клавиша  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Настройки за въвеждане</string>
+    <string name="title_fullscreen_override">Редактор на цял екран в хоризонтален режим</string>
+    <string name="summary_fullscreen_override_true">Стандартен изглед</string>
+    <string name="summary_fullscreen_override_false">На цял екран при малък дисплей</string>
+    <string name="title_force_keyboard_on">Показване на екранната клавиатура</string>
+    <string name="summary_force_keyboard_on_true">Винаги</string>
+    <string name="summary_force_keyboard_on_false">Само когато няма физическа клавиатура</string>
+    <string name="title_keyboard_notification">Постоянно известие</string>
+    <string name="summary_keyboard_notification_true">Докоснете известието, за да отворите клавиатурата</string>
+    <string name="summary_keyboard_notification_false">Без известие</string>
+    <string name="title_application_category">Настройки за отделни приложения</string>
+    <string name="summary_connectbot_tab_hack_true">Режим на съвместимост</string>
+    <string name="summary_connectbot_tab_hack_false">Изпращане на обикновено натискане на Tab</string>
+    <string name="title_debugging">Отстраняване на грешки</string>
+    <string name="title_input_connection_details">Данни за връзката с полето за въвеждане</string>
+    <string name="title_touch_pos">Място на докосване</string>
+    <string name="summary_touch_pos_true">Отбелязване на докосванията на екрана</string>
+    <string name="title_vibrate_len">Продължителност на вибрацията</string>
+    <string name="title_click_volume">Сила на звука на клавишите</string>
+    <string name="title_click_method">Регулиране на звука</string>
+    <string name="summary_touch_pos_false">Изключено</string>
+    <string-array name="click_method_entries">
+        <item>Според системните настройки</item>
+        <item>Постоянна сила на звука</item>
+        <item>Според силата на звука за мултимедия</item>
+        <item>Колкото по-силна е мултимедията, толкова по-тихи са клавишите</item>
+    </string-array>
+    <string name="percent">процента</string>
+    <string name="title_swipe_gestures">Жестове с плъзгане (експериментални)</string>
+    <string name="title_hardware_key_actions">Физически бутони</string>
+    <string name="title_swipe_up">Плъзгане нагоре</string>
+    <string name="title_swipe_down">Плъзгане надолу</string>
+    <string name="title_swipe_left">Плъзгане наляво</string>
+    <string name="title_swipe_right">Плъзгане надясно</string>
+    <string name="title_vol_up">Увеличаване на звука</string>
+    <string name="title_vol_down">Намаляване на звука</string>
+    <string-array name="swipe_action_entries">
+        <item>Без действие</item>
+        <item>Скриване на клавиатурата</item>
+        <item>Показване или скриване на допълнителния ред</item>
+        <item>@string/main_setup_settings</item>
+        <item>Показване или скриване на предложенията</item>
+        <item>@string/voice_input</item>
+        <item>Смяна на подредбата</item>
+        <item>Увеличаване на височината</item>
+        <item>Намаляване на височината</item>
+        <item>Предишен език</item>
+        <item>Следващ език</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Светли означения)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Тъмни означения)</string>
+    <string name="layout_stone_bold">Stone (Удебелен)</string>
+    <string name="layout_stone_normal">Stone (Обикновен)</string>
+    <string name="layout_trans">Прозрачна</string>
+    <string name="layout_trans_neon">Прозрачна (Експериментална)</string>
+    <string name="layout_high_contrast">Basic (Висок контраст)</string>
+    <string name="voice_not_enabled_warning">Гласовото въвеждане не е налично в тази версия.</string>
+    <string name="recorrect_warning">За поправка на предишни думи е необходим Android 2.3 или по-нова версия.</string>
+</resources>

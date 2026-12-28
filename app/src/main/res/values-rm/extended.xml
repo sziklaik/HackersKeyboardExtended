@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Parameters</string>
+    <string name="main_setup_configure_imes">Activar la tastatura</string>
+    <string name="main_setup_set_ime">Tscherner la tastatura</string>
+    <string name="main_setup_get_dicts">Dicziunaris</string>
+    <string name="main_setup_test">Prova</string>
+    <string name="title_version">Versiun</string>
+    <string name="build_official">Uffiziala</string>
+    <string name="build_custom">Adattada</string>
+    <string name="project_page">Pagina dal project</string>
+    <string name="no_market_warning">Impussibel d’avrir Google Play.</string>
+    <string name="help_enable">Activai Hacker’s Keyboard en ils parameters dad Android, confermai l’avertiment e turnai qua.</string>
+    <string name="help_choose">Tscherni Hacker’s Keyboard en la glista.</string>
+    <string name="help_layouts">Tscherni las disposiziuns da tastas. Stritgai cun il det sur la tasta da vid per midar dad ina a l’autra.</string>
+    <string name="help_dictionaries">Sin Google Play chattais Vus dicziunaris gratuits per las propostas da pleds.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Parameters</string>
+    <string name="title_keyboard_view_settings">Aspect da la tastatura</string>
+    <string name="title_keyboard_height_portrait">Autezza en format vertical</string>
+    <string name="title_keyboard_height_landscape">Autezza en format orizontal</string>
+    <string name="title_keyboard_mode_portrait">Disposiziun en format vertical</string>
+    <string name="title_keyboard_mode_landscape">Disposiziun en format orizontal</string>
+    <string name="rows_four">4 retschas</string>
+    <string name="rows_five">5 retschas</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 retschas)</item>
+        <item>5 retschas · Cumpacta (mo QWERTY american)</item>
+        <item>Cumpletta (5 retschas)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Propostas en format orizontal</string>
+    <string name="summary_suggestions_in_landscape_true">Sco en format vertical</string>
+    <string name="summary_suggestions_in_landscape_false">Zuppentar las propostas</string>
+    <string name="pref_screen_view_title">Design ed inscripziuns</string>
+    <string name="summary_view">Design, segns supplementars e grondezza dal text</string>
+    <string name="title_hint_mode">Segns supplementars sin las tastas</string>
+    <string-array name="hint_modes">
+        <item>Zuppentar tuts</item>
+        <item>Mo segns d’interpuncziun ASCII</item>
+        <item>Mussar tuts</item>
+    </string-array>
+    <string name="title_label_scale">Grondezza da la scrittira sin las tastas</string>
+    <string name="title_candidate_scale">Grondezza da la scrittira da las propostas</string>
+    <string name="title_top_row_scale">Autezza da la retscha sisum (5 retschas)</string>
+    <string name="title_render_mode">Represchentaziun</string>
+    <string name="render_mode_unavailable">Betg midabel sin quest apparat</string>
+    <string-array name="render_mode_entries">
+        <item>Directa (dovra main memoria)</item>
+        <item>Memoria intermediara per software (standard)</item>
+        <item>Acceleraziun cun hardware (experimentala)</item>
+    </string-array>
+    <string name="title_key_layout_options">Disposiziun da las tastas</string>
+    <string name="title_disable_web_tab">Deactivar la tasta Tab</string>
+    <string name="summary_disable_web_tab">Duvrar la disposiziun usitada cun 4 retschas era en champs da text sin paginas web.</string>
+    <string name="title_key_behavior_settings">Funcziun da las tastas</string>
+    <string name="title_caps_lock">Tutgar duas giadas Shift</string>
+    <string name="title_shift_lock_modifiers">Bloccar Shift era per las tastas modificaturas</string>
+    <string name="summary_shift_lock_modifiers_true">Inclus las tastas da frizza</string>
+    <string name="summary_shift_lock_modifiers_false">Mo tastas normalas</string>
+    <string name="pref_screen_feedback_title">Reacziun da las tastas</string>
+    <string name="summary_feedback">Tun, vibraziun e prevista da las tastas</string>
+    <string name="pref_screen_actions_title">Gests e buttuns</string>
+    <string name="summary_actions">Attribuir acziuns als gests ed als buttuns da l’apparat</string>
+    <string name="title_ctrl_a_override">Marcar tut (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A è deactivà. Duvrai Ctrl+Alt+A u midai ils parameters.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Deactivà</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Code da la tasta (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ignorar sche la tasta vegn smatgada suletta</item>
+        <item>Ctrl (Sanester)</item>
+        <item>Ctrl (Dretg)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Code da la tasta (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ignorar sche la tasta vegn smatgada suletta</item>
+        <item>Alt (Sanester)</item>
+        <item>Alt (Dretg)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Code da la tasta (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ignorar sche la tasta vegn smatgada suletta</item>
+        <item>Meta (Sanester)</item>
+        <item>Meta (Dretg)</item>
+    </string-array>
+    <string name="title_vertical_correction">Correcziun verticala dal punct da contact</string>
+    <string name="title_touch_down">Scriver gist cura ch’ins tutga la tasta</string>
+    <string name="title_replacement">Remplazzar cun in segn alternativ</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Stizzar e scriver</item>
+        <item>Marcar e remplazzar</item>
+        <item>Remplazzar il text anc betg confermà</item>
+    </string-array>
+    <string name="title_slide_keys">Glischnar sur las tastas</string>
+    <string-array name="slide_keys_entries">
+        <item>Ignorar las tastas durant il moviment</item>
+        <item>Emprima tasta</item>
+        <item>Ultima tasta</item>
+        <item>Emprima ed ultima tasta</item>
+        <item>Tut las tastas tutgadas</item>
+        <item>Glischnar vers il center per vesair auters segns</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Smatgar ditg</string>
+    <string name="title_long_press_duration">Durada per smatgar ditg</string>
+    <string name="title_suggested_punctuation">Segns d’interpuncziun proponids</string>
+    <string name="title_popup_content">Segns en il menu da selecziun</string>
+    <string-array name="popup_content_entries">
+        <item>Nagin menu</item>
+        <item>Repeter automaticamain enstagl d’avrir il menu</item>
+        <item>Mo variantas  3 ⇒ ³, e ⇒ é</item>
+        <item>Era ils simbols da Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Era las maiusclas  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Era il segn da la tasta sezza  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Parameters d’endataziun</string>
+    <string name="title_fullscreen_override">Editur sin l’entir visur en format orizontal</string>
+    <string name="summary_fullscreen_override_true">Vista normala</string>
+    <string name="summary_fullscreen_override_false">Vista cumpletta sin visurs pitschens</string>
+    <string name="title_force_keyboard_on">Mussar la tastatura sin il visur</string>
+    <string name="summary_force_keyboard_on_true">Adina</string>
+    <string name="summary_force_keyboard_on_false">Mo senza tastatura fisica</string>
+    <string name="title_keyboard_notification">Avis permanent</string>
+    <string name="summary_keyboard_notification_true">Tutgai l’avis per avrir la tastatura</string>
+    <string name="summary_keyboard_notification_false">Nagin avis</string>
+    <string name="title_application_category">Parameters per singulas apps</string>
+    <string name="summary_connectbot_tab_hack_true">Modus da cumpatibilitad</string>
+    <string name="summary_connectbot_tab_hack_false">Trametter in smatg normal sin Tab</string>
+    <string name="title_debugging">Tschertga d’errurs</string>
+    <string name="title_input_connection_details">Detagls da la connexiun d’endataziun</string>
+    <string name="title_touch_pos">Punct da contact</string>
+    <string name="summary_touch_pos_true">Marcar ils puncts da contact sin il visur</string>
+    <string name="title_vibrate_len">Durada da la vibraziun</string>
+    <string name="title_click_volume">Volumen dal tun da las tastas</string>
+    <string name="title_click_method">Regulaziun dal volumen</string>
+    <string name="summary_touch_pos_false">Deactivà</string>
+    <string-array name="click_method_entries">
+        <item>Standard dal sistem</item>
+        <item>Volumen fix</item>
+        <item>Seguir il volumen da las medias</item>
+        <item>En direcziun cuntraria al volumen da las medias</item>
+    </string-array>
+    <string name="percent">pertschient</string>
+    <string name="title_swipe_gestures">Gests cun il det (experimental)</string>
+    <string name="title_hardware_key_actions">Buttuns da l’apparat</string>
+    <string name="title_swipe_up">Stritgar ensi</string>
+    <string name="title_swipe_down">Stritgar engiu</string>
+    <string name="title_swipe_left">Stritgar a sanestra</string>
+    <string name="title_swipe_right">Stritgar a dretga</string>
+    <string name="title_vol_up">Augmentar il volumen</string>
+    <string name="title_vol_down">Reducir il volumen</string>
+    <string-array name="swipe_action_entries">
+        <item>Nagina acziun</item>
+        <item>Zuppentar la tastatura</item>
+        <item>Mussar u zuppentar la retscha supplementara</item>
+        <item>@string/main_setup_settings</item>
+        <item>Mussar u zuppentar las propostas</item>
+        <item>@string/voice_input</item>
+        <item>Midar la disposiziun</item>
+        <item>Augmentar l’autezza</item>
+        <item>Reducir l’autezza</item>
+        <item>Lingua precedenta</item>
+        <item>Proxima lingua</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Segns supplementars clers)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Segns supplementars stgirs)</string>
+    <string name="layout_stone_bold">Stone (Grass)</string>
+    <string name="layout_stone_normal">Stone (Normal)</string>
+    <string name="layout_trans">Transparent</string>
+    <string name="layout_trans_neon">Transparent (Experimental)</string>
+    <string name="layout_high_contrast">Basic (Contrast ferm)</string>
+    <string name="voice_not_enabled_warning">L’endataziun a bucca n’è betg disponibla en questa versiun.</string>
+    <string name="recorrect_warning">Per curreger pleds precedents dovri Android 2.3 u ina versiun pli nova.</string>
+</resources>

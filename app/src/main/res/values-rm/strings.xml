@@ -22,11 +22,9 @@
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- <string name="english_ime_name" msgid="7252517407088836577">"Tastatura Android"</string> -->
     <!-- <string name="english_ime_settings" msgid="6661589557206947774">"Parameters da la tastatura Android"</string> -->
-    <!-- no translation found for english_ime_input_options (3909945612939668554) -->
-    <skip />
     <string name="vibrate_on_keypress" msgid="5258079494276955460">"Vibrar cun smatgar in buttun"</string>
     <string name="sound_on_keypress" msgid="6093592297198243644">"Tun cun smatgar in buttun"</string>
-    <string name="popup_on_keypress" msgid="123894815723512944">"Pop-up cun smatgar ina tasta"</string>
+    <string name="popup_on_keypress">Previsualisaziun da la tasta smatgada</string>
     <string name="hit_correction" msgid="4855351009261318389">"Curreger sbagls d\'endataziun"</string>
     <string name="hit_correction_summary" msgid="8761701873008070796">"Activar la correctura da sbagls d\'endataziun"</string>
     <string name="hit_correction_land" msgid="2567691684825205448">"Sbagls d\'endataziun en il format orizontal"</string>
@@ -49,14 +47,6 @@
     <string name="show_suggestions_summary" msgid="1989672863935759654">"Mussar pleds proponids durant l\'endataziun"</string>
     <string name="auto_complete" msgid="1103196318775486023">"Cumplettaziun automatica"</string>
     <string name="auto_complete_summary" msgid="6113149638718274624">"Inserir auto. il pled marcà cun la tasta da vid/interpuncziun"</string>
-    <!-- no translation found for prefs_settings_key (4623341240804046498) -->
-    <skip />
-    <!-- no translation found for settings_key_mode_auto_name (2993460277873684680) -->
-    <skip />
-    <!-- no translation found for settings_key_mode_always_show_name (3047567041784760575) -->
-    <skip />
-    <!-- no translation found for settings_key_mode_always_hide_name (7833948046716923994) -->
-    <skip />
     <!-- no translation found for settings_key_modes:0 (8549888726962891527) -->
     <!-- no translation found for settings_key_modes:1 (881280041213210923) -->
     <!-- no translation found for settings_key_modes:2 (7317310620171067848) -->
@@ -108,7 +98,7 @@
     <string name="voice_punctuation_hint" msgid="1611389463237317754">"\""<b>"Commentari:"</b>" Empruvai la proxima giada d\'agiuntar segns d\'interpuncziun sco \"\"punct\"\", \"\"comma\"\" u \"\"segn da dumonda\"\" cun cumonds vocals.\""</string>
     <string name="cancel" msgid="6830980399865683324">"Interrumper"</string>
     <string name="ok" msgid="7898366843681727667">"OK"</string>
-    <string name="voice_input" msgid="2466640768843347841">"Cumonds vocals"</string>
+    <string name="voice_input">Endataziun a bucca</string>
   <string-array name="voice_input_modes">
     <item msgid="1349082139076086774">"Sin la tastatura principala"</item>
     <item msgid="8529385602829095903">"Sin la tastatura da simbols"</item>
@@ -130,19 +120,22 @@
     <string name="popular_domain_2" msgid="3036812463748402878">".org"</string>
     <string name="popular_domain_3" msgid="8718639560809452028">".gov"</string>
     <string name="popular_domain_4" msgid="35359437471311470">".edu"</string>
-    <!-- no translation found for selectInputMethod (315076553378705821) -->
-    <skip />
-    <string name="language_selection_title" msgid="1651299598555326750">"Linguas da cumonds vocals"</string>
+    <string name="language_selection_title">Linguas d’endataziun</string>
     <string name="language_selection_summary" msgid="187110938289512256">"Stritgar cun il det sur la tasta da vid per midar la lingua"</string>
     <!-- outdated translation 8058519710062071085 -->     <string name="hint_add_to_dictionary" msgid="9006292060636342317">"← Tippar danovamain per memorisar"</string>
     <string name="has_dictionary" msgid="6071847973466625007">"Dicziunari disponibel"</string>
     <string name="prefs_enable_log" msgid="6620424505072963557">"Activar il feedback da l\'utilisader"</string>
     <string name="prefs_description_log" msgid="5827825607258246003">"Gidai a meglierar quest editur da la metoda d\'endataziun cun trametter automaticamain datas statisticas davart l\'utilisaziun e rapports da collaps a Google."</string>
-    <!-- no translation found for prefs_enable_recorrection (4588408906649533582) -->
-    <skip />
-    <!-- no translation found for prefs_enable_recorrection_summary (1056068922330206170) -->
-    <skip />
     <string name="keyboard_layout" msgid="437433231038683666">"Design da la tastatura"</string>
     <string name="subtype_mode_keyboard" msgid="2242090416595003881">"tastatura"</string>
     <string name="subtype_mode_voice" msgid="4394113125441627771">"vusch"</string>
+
+    <string name="english_ime_input_options">Opziuns d’endataziun</string>
+    <string name="prefs_settings_key">Mussar la tasta da parameters</string>
+    <string name="prefs_enable_recorrection">Tutgar pleds per als curreger</string>
+    <string name="prefs_enable_recorrection_summary">Tutgai in pled gia endatà per al curreger</string>
+    <string name="settings_key_mode_always_show_name">Adina visibla</string>
+    <string name="settings_key_mode_always_hide_name">Adina zuppada</string>
+    <string name="settings_key_mode_auto_name">Automatic</string>
+    <string name="selectInputMethod">Tscherner la metoda d’endataziun</string>
 </resources>

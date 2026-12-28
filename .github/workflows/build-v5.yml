@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
+      - name: Check UI translations
+        run: python3 tools/verify_localizations.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -116,6 +118,8 @@ jobs:
           "$tools/zipalign" -c 4 "$apk"
       - name: Verify compiled Extended preference values
         run: python3 tools/verify_v1_preferences.py app/build/outputs/apk/release/app-release.apk 2
+      - name: Check packaged UI translations
+        run: python3 tools/verify_localizations.py app/build/outputs/apk/release/app-release.apk
       - name: Verify v4 themes and numeric popups
         run: python3 tools/verify_v4_resources.py app/build/outputs/apk/release/app-release.apk
       - name: Verify native libraries and APK metadata
@@ -127,10 +131,10 @@ jobs:
           done
           "$ANDROID_HOME/build-tools/28.0.3/aapt" dump badging "$apk" > "$RUNNER_TEMP/apk-badging.txt"
           head -n 8 "$RUNNER_TEMP/apk-badging.txt"
-          grep -F "package: name='org.pocketworkstation.pckeyboard' versionCode='1041007' versionName='v1.41.1-extended.5-beta.2'" "$RUNNER_TEMP/apk-badging.txt"
+          grep -F "package: name='org.pocketworkstation.pckeyboard' versionCode='1041008' versionName='v1.41.1-extended.5-beta.3'" "$RUNNER_TEMP/apk-badging.txt"
           sha256sum "$apk"
       - uses: actions/upload-artifact@v4
         with:
-          name: HackersKeyboardExtended-v5-beta.2
+          name: HackersKeyboardExtended-v5-beta.3
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error

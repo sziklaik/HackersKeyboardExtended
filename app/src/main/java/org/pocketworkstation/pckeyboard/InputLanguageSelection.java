@@ -111,12 +111,12 @@ public class InputLanguageSelection extends PreferenceActivity {
         } else if (lang.equals("sk") && country.equals("QY")) {
             return "Slovenčina (QWERTY)";
         } else if (lang.equals("ru") && country.equals("PH")) {
-            return "Русский (Phonetic)";
+            return "Русский (фонетическая)";
         } else if (lang.equals("bg")) {
             if (country.equals("ST")) {
-                return "български език (Standard)";
+                return "български език (стандартна)";
             } else {
-                return "български език (Phonetic)";
+                return "български език (фонетична)";
             }
         } else {
             return LanguageSwitcher.toTitleCase(l.getDisplayName(l));
@@ -188,8 +188,8 @@ public class InputLanguageSelection extends PreferenceActivity {
             boolean has4Row = arrayContains(KBD_4_ROW, fivecode) || arrayContains(KBD_4_ROW, language);
             boolean has5Row = arrayContains(KBD_5_ROW, fivecode) || arrayContains(KBD_5_ROW, language);
             List<String> summaries = new ArrayList<String>(3);
-            if (has5Row) summaries.add("5-row");           
-            if (has4Row) summaries.add("4-row");           
+            if (has5Row) summaries.add(getString(R.string.rows_five));
+            if (has4Row) summaries.add(getString(R.string.rows_four));
             if (hasDictionary(locale)) {
             	summaries.add(getResources().getString(R.string.has_dictionary));
             }

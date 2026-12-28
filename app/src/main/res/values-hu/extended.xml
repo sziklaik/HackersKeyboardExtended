@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Beállítások</string>
+    <string name="main_setup_configure_imes">Billentyűzet engedélyezése</string>
+    <string name="main_setup_set_ime">Billentyűzet kiválasztása</string>
+    <string name="main_setup_get_dicts">Szótárak</string>
+    <string name="main_setup_test">Próba</string>
+    <string name="title_version">Verzió</string>
+    <string name="build_official">Hivatalos kiadás</string>
+    <string name="build_custom">Egyedi kiadás</string>
+    <string name="project_page">A projekt oldala</string>
+    <string name="no_market_warning">Nem sikerült megnyitni a Play Áruházat.</string>
+    <string name="help_enable">Az Android beállításaiban kapcsold be a Hacker’s Keyboardot, fogadd el a figyelmeztetést, majd térj vissza ide.</string>
+    <string name="help_choose">Válaszd ki a listából a Hacker’s Keyboardot.</string>
+    <string name="help_layouts">Jelöld be a használni kívánt kiosztásokat. A szóközön jobbra vagy balra húzva az ujjad válthatsz közöttük.</string>
+    <string name="help_dictionaries">A Play Áruházból ingyenes szótárakat tölthetsz le a szójavaslatokhoz.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Beállítások</string>
+    <string name="title_keyboard_view_settings">A billentyűzet megjelenése</string>
+    <string name="title_keyboard_height_portrait">Magasság álló helyzetben</string>
+    <string name="title_keyboard_height_landscape">Magasság fekvő helyzetben</string>
+    <string name="title_keyboard_mode_portrait">Kiosztás álló helyzetben</string>
+    <string name="title_keyboard_mode_landscape">Kiosztás fekvő helyzetben</string>
+    <string name="rows_four">4 soros</string>
+    <string name="rows_five">5 soros</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 soros)</item>
+        <item>5 soros · Kompakt (csak amerikai QWERTY)</item>
+        <item>Teljes (5 soros)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Szójavaslatok fekvő helyzetben</string>
+    <string name="summary_suggestions_in_landscape_true">Az álló helyzet beállítása szerint</string>
+    <string name="summary_suggestions_in_landscape_false">Szójavaslatok elrejtése</string>
+    <string name="pref_screen_view_title">Téma és feliratok</string>
+    <string name="summary_view">Téma, másodlagos karakterek és betűméret</string>
+    <string name="title_hint_mode">Másodlagos karakterek jelzése</string>
+    <string-array name="hint_modes">
+        <item>Egyik sem</item>
+        <item>Csak ASCII írásjelek</item>
+        <item>Összes</item>
+    </string-array>
+    <string name="title_label_scale">A billentyűfeliratok mérete</string>
+    <string name="title_candidate_scale">A szójavaslatok betűmérete</string>
+    <string name="title_top_row_scale">A felső sor magassága 5 soros kiosztásnál</string>
+    <string name="title_render_mode">Kirajzolás módja</string>
+    <string name="render_mode_unavailable">Ezen az eszközön nem módosítható</string>
+    <string-array name="render_mode_entries">
+        <item>Közvetlen (kevesebb memóriát igényel)</item>
+        <item>Szoftveres pufferelés (alapértelmezett)</item>
+        <item>Hardveres gyorsítás (kísérleti)</item>
+    </string-array>
+    <string name="title_key_layout_options">Billentyűkiosztás</string>
+    <string name="title_key_behavior_settings">A billentyűk működése</string>
+    <string name="title_caps_lock">A Shift kétszeri megérintése</string>
+    <string name="title_shift_lock_modifiers">Shift Lock a módosítóbillentyűknél is</string>
+    <string name="summary_shift_lock_modifiers_true">A nyílbillentyűkre is érvényes</string>
+    <string name="summary_shift_lock_modifiers_false">Csak a normál billentyűkre érvényes</string>
+    <string name="pref_screen_feedback_title">Visszajelzés leütéskor</string>
+    <string name="summary_feedback">Hang, rezgés és billentyűelőnézet</string>
+    <string name="pref_screen_actions_title">Gesztusok és gombok</string>
+    <string name="summary_actions">Műveletek hozzárendelése ujjmozdulatokhoz és fizikai gombokhoz</string>
+    <string name="title_ctrl_a_override">Összes kijelölése (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">A Ctrl+A le van tiltva. Használd a Ctrl+Alt+A kombinációt, vagy engedélyezd a Ctrl+A-t a beállításokban.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Kikapcsolva</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Billentyűkód (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Önmagában lenyomva nincs hatása</item>
+        <item>Ctrl (Bal)</item>
+        <item>Ctrl (Jobb)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Billentyűkód (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Önmagában lenyomva nincs hatása</item>
+        <item>Alt (Bal)</item>
+        <item>Alt (Jobb)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Billentyűkód (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Önmagában lenyomva nincs hatása</item>
+        <item>Meta (Bal)</item>
+        <item>Meta (Jobb)</item>
+    </string-array>
+    <string name="title_vertical_correction">Érintési pont függőleges korrekciója</string>
+    <string name="title_touch_down">Bevitel már érintéskor</string>
+    <string name="title_replacement">Csere másodlagos karakterre</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Törlés, majd beírás</item>
+        <item>Kijelölés, majd csere</item>
+        <item>A szerkesztés alatt álló szöveg cseréje</item>
+    </string-array>
+    <string name="title_slide_keys">Ujjhúzás a billentyűkön</string>
+    <string-array name="slide_keys_entries">
+        <item>Áthúzáskor ne írjon be karaktert</item>
+        <item>Első billentyű</item>
+        <item>Utolsó billentyű</item>
+        <item>Első és utolsó billentyű</item>
+        <item>Minden érintett billentyű</item>
+        <item>Középre húzva megnyílik a karakterválasztó</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Hosszú lenyomás</string>
+    <string name="title_long_press_duration">Hosszú lenyomás időtartama</string>
+    <string name="title_suggested_punctuation">Felajánlott írásjelek</string>
+    <string name="title_popup_content">A karakterválasztó tartalma</string>
+    <string-array name="popup_content_entries">
+        <item>Nincs karakterválasztó</item>
+        <item>Automatikus ismétlés a karakterválasztó helyett</item>
+        <item>Csak az eltérő karakterek  3 ⇒ ³, e ⇒ é</item>
+        <item>A Shifttel elérhető jelek is  3 ⇒ #³, e ⇒ é</item>
+        <item>A nagybetűk is  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Az eredeti karakter is  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Beviteli beállítások</string>
+    <string name="title_fullscreen_override">Teljes képernyős szerkesztő fekvő helyzetben</string>
+    <string name="summary_fullscreen_override_true">Normál nézet</string>
+    <string name="summary_fullscreen_override_false">Kis kijelzőn teljes képernyő</string>
+    <string name="title_force_keyboard_on">Képernyő-billentyűzet megjelenítése</string>
+    <string name="summary_force_keyboard_on_true">Mindig</string>
+    <string name="summary_force_keyboard_on_false">Csak fizikai billentyűzet hiányában</string>
+    <string name="title_keyboard_notification">Állandó értesítés</string>
+    <string name="summary_keyboard_notification_true">Az értesítést megérintve megnyílik a billentyűzet</string>
+    <string name="summary_keyboard_notification_false">Nincs értesítés</string>
+    <string name="title_application_category">Alkalmazásonkénti beállítások</string>
+    <string name="summary_connectbot_tab_hack_true">Kompatibilitási mód</string>
+    <string name="summary_connectbot_tab_hack_false">Normál Tab leütés küldése</string>
+    <string name="title_debugging">Hibakeresés</string>
+    <string name="title_input_connection_details">A beviteli kapcsolat adatai</string>
+    <string name="title_touch_pos">Érintés helye</string>
+    <string name="summary_touch_pos_true">Érintési pontok jelzése a képernyőn</string>
+    <string name="title_vibrate_len">Rezgés időtartama</string>
+    <string name="title_click_volume">Billentyűhang erőssége</string>
+    <string name="title_click_method">Hangerő-szabályozás módja</string>
+    <string name="summary_touch_pos_false">Kikapcsolva</string>
+    <string-array name="click_method_entries">
+        <item>Rendszerbeállítás</item>
+        <item>Rögzített hangerő</item>
+        <item>A média hangerejével együtt változik</item>
+        <item>A média hangerejével ellentétesen változik</item>
+    </string-array>
+    <string name="percent">százalék</string>
+    <string name="title_swipe_gestures">Ujjmozdulatok (kísérleti)</string>
+    <string name="title_hardware_key_actions">Fizikai gombok</string>
+    <string name="title_swipe_up">Húzás felfelé</string>
+    <string name="title_swipe_down">Húzás lefelé</string>
+    <string name="title_swipe_left">Húzás balra</string>
+    <string name="title_swipe_right">Húzás jobbra</string>
+    <string name="title_vol_up">Hangerő növelése</string>
+    <string name="title_vol_down">Hangerő csökkentése</string>
+    <string-array name="swipe_action_entries">
+        <item>Nincs művelet</item>
+        <item>Billentyűzet elrejtése</item>
+        <item>Kiegészítő sor be- és kikapcsolása</item>
+        <item>@string/main_setup_settings</item>
+        <item>Szójavaslatok be- és kikapcsolása</item>
+        <item>@string/voice_input</item>
+        <item>Kiosztásváltás</item>
+        <item>Magasság növelése</item>
+        <item>Magasság csökkentése</item>
+        <item>Előző nyelv</item>
+        <item>Következő nyelv</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Világos jelölések)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Sötét jelölések)</string>
+    <string name="layout_stone_bold">Stone (Félkövér)</string>
+    <string name="layout_stone_normal">Stone (Normál)</string>
+    <string name="layout_trans">Átlátszó</string>
+    <string name="layout_trans_neon">Átlátszó (Kísérleti)</string>
+    <string name="layout_high_contrast">Basic (Erős kontraszt)</string>
+    <string name="voice_not_enabled_warning">Ebben a verzióban nincs hangbevitel.</string>
+    <string name="recorrect_warning">A korábbi szavak javításához legalább Android 2.3 szükséges.</string>
+</resources>

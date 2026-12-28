@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">การตั้งค่า</string>
+    <string name="main_setup_configure_imes">เปิดใช้แป้นพิมพ์</string>
+    <string name="main_setup_set_ime">เลือกแป้นพิมพ์</string>
+    <string name="main_setup_get_dicts">พจนานุกรม</string>
+    <string name="main_setup_test">ลองพิมพ์</string>
+    <string name="title_version">เวอร์ชัน</string>
+    <string name="build_official">รุ่นทางการ</string>
+    <string name="build_custom">รุ่นปรับแต่ง</string>
+    <string name="project_page">หน้าโครงการ</string>
+    <string name="no_market_warning">เปิด Google Play ไม่ได้</string>
+    <string name="help_enable">เปิดใช้ Hacker’s Keyboard ในการตั้งค่า Android อ่านและยืนยันข้อความเตือน แล้วกลับมาที่หน้านี้</string>
+    <string name="help_choose">เลือก Hacker’s Keyboard จากรายการ</string>
+    <string name="help_layouts">เลือกผังแป้นพิมพ์ที่ต้องการ ปัดไปทางซ้ายหรือขวาบนแป้นเว้นวรรคเพื่อสลับผัง</string>
+    <string name="help_dictionaries">ค้นหาพจนานุกรมฟรีใน Google Play เพื่อใช้แนะนำคำขณะพิมพ์</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – การตั้งค่า</string>
+    <string name="title_keyboard_view_settings">รูปลักษณ์ของแป้นพิมพ์</string>
+    <string name="title_keyboard_height_portrait">ความสูงในแนวตั้ง</string>
+    <string name="title_keyboard_height_landscape">ความสูงในแนวนอน</string>
+    <string name="title_keyboard_mode_portrait">ผังแป้นพิมพ์แนวตั้ง</string>
+    <string name="title_keyboard_mode_landscape">ผังแป้นพิมพ์แนวนอน</string>
+    <string name="rows_four">4 แถว</string>
+    <string name="rows_five">5 แถว</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 แถว)</item>
+        <item>5 แถว · แบบกะทัดรัด (เฉพาะ QWERTY แบบสหรัฐฯ)</item>
+        <item>แบบเต็ม (5 แถว)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">คำแนะนำในแนวนอน</string>
+    <string name="summary_suggestions_in_landscape_true">เหมือนแนวตั้ง</string>
+    <string name="summary_suggestions_in_landscape_false">ซ่อนคำแนะนำ</string>
+    <string name="pref_screen_view_title">ธีมและข้อความบนแป้น</string>
+    <string name="summary_view">ธีม อักขระกำกับแป้น และขนาดตัวอักษร</string>
+    <string name="title_hint_mode">อักขระทางเลือกบนแป้น</string>
+    <string-array name="hint_modes">
+        <item>ซ่อนทั้งหมด</item>
+        <item>เฉพาะเครื่องหมายวรรคตอน ASCII</item>
+        <item>แสดงทั้งหมด</item>
+    </string-array>
+    <string name="title_label_scale">ขนาดตัวอักษรบนแป้น</string>
+    <string name="title_candidate_scale">ขนาดตัวอักษรของคำแนะนำ</string>
+    <string name="title_top_row_scale">ความสูงแถวบนสุด (ผัง 5 แถว)</string>
+    <string name="title_render_mode">วิธีแสดงผล</string>
+    <string name="render_mode_unavailable">เปลี่ยนไม่ได้ในอุปกรณ์นี้</string>
+    <string-array name="render_mode_entries">
+        <item>วาดโดยตรง (ใช้หน่วยความจำน้อยลง)</item>
+        <item>ใช้บัฟเฟอร์ซอฟต์แวร์ (ค่าเริ่มต้น)</item>
+        <item>เร่งด้วยฮาร์ดแวร์ (ทดลอง)</item>
+    </string-array>
+    <string name="title_key_layout_options">ตัวเลือกผังแป้นพิมพ์</string>
+    <string name="title_disable_web_tab">ปิดใช้แป้น Tab</string>
+    <string name="summary_disable_web_tab">ใช้ผังแบบ 4 แถวปกติในช่องข้อความบนเว็บด้วย</string>
+    <string name="title_key_behavior_settings">การทำงานของแป้น</string>
+    <string name="title_caps_lock">แตะ Shift สองครั้ง</string>
+    <string name="title_shift_lock_modifiers">ใช้การล็อก Shift กับแป้นปรับเปลี่ยน</string>
+    <string name="summary_shift_lock_modifiers_true">รวมแป้นลูกศรด้วย</string>
+    <string name="summary_shift_lock_modifiers_false">เฉพาะแป้นทั่วไป</string>
+    <string name="pref_screen_feedback_title">การตอบสนองเมื่อกดแป้น</string>
+    <string name="summary_feedback">เสียง การสั่น และการแสดงตัวอย่างแป้น</string>
+    <string name="pref_screen_actions_title">ท่าทางและปุ่ม</string>
+    <string name="summary_actions">กำหนดการทำงานให้กับการปัดและปุ่มบนตัวเครื่อง</string>
+    <string name="title_ctrl_a_override">เลือกทั้งหมด (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">ปิดใช้ Ctrl+A อยู่ โปรดใช้ Ctrl+Alt+A หรือเปลี่ยนการตั้งค่า</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>ปิดอยู่</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">รหัสแป้น (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>ไม่ทำงานเมื่อกดเพียงแป้นเดียว</item>
+        <item>Ctrl (ซ้าย)</item>
+        <item>Ctrl (ขวา)</item>
+    </string-array>
+    <string name="title_chording_alt_key">รหัสแป้น (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>ไม่ทำงานเมื่อกดเพียงแป้นเดียว</item>
+        <item>Alt (ซ้าย)</item>
+        <item>Alt (ขวา)</item>
+    </string-array>
+    <string name="title_chording_meta_key">รหัสแป้น (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>ไม่ทำงานเมื่อกดเพียงแป้นเดียว</item>
+        <item>Meta (ซ้าย)</item>
+        <item>Meta (ขวา)</item>
+    </string-array>
+    <string name="title_vertical_correction">ปรับตำแหน่งสัมผัสในแนวตั้ง</string>
+    <string name="title_touch_down">พิมพ์ทันทีที่แตะแป้น</string>
+    <string name="title_replacement">วิธีแทนที่ด้วยอักขระทางเลือก</string>
+    <string-array name="popup_replace_method_entries">
+        <item>ลบแล้วพิมพ์</item>
+        <item>เลือกแล้วแทนที่</item>
+        <item>แทนที่ข้อความที่กำลังพิมพ์</item>
+    </string-array>
+    <string name="title_slide_keys">เมื่อลากนิ้วผ่านแป้น</string>
+    <string-array name="slide_keys_entries">
+        <item>ไม่พิมพ์แป้นที่ลากผ่าน</item>
+        <item>แป้นแรก</item>
+        <item>แป้นสุดท้าย</item>
+        <item>แป้นแรกและแป้นสุดท้าย</item>
+        <item>ทุกแป้นที่แตะ</item>
+        <item>ลากเข้าหากึ่งกลางเพื่อดูอักขระทางเลือก</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">กดค้าง</string>
+    <string name="title_long_press_duration">ระยะเวลากดค้าง</string>
+    <string name="title_suggested_punctuation">เครื่องหมายวรรคตอนที่แนะนำ</string>
+    <string name="title_popup_content">อักขระในป๊อปอัป</string>
+    <string-array name="popup_content_entries">
+        <item>ไม่แสดงป๊อปอัป</item>
+        <item>พิมพ์ซ้ำอัตโนมัติแทน</item>
+        <item>เฉพาะอักขระทางเลือก  3 ⇒ ³, e ⇒ é</item>
+        <item>รวมสัญลักษณ์ที่ใช้ Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>รวมตัวพิมพ์ใหญ่ด้วย  3 ⇒ #³, e ⇒ Eé</item>
+        <item>รวมอักขระเดิมบนแป้นด้วย  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">การตั้งค่าการป้อนข้อมูล</string>
+    <string name="title_fullscreen_override">ตัวแก้ไขแบบเต็มจอในแนวนอน</string>
+    <string name="summary_fullscreen_override_true">ใช้มุมมองปกติ</string>
+    <string name="summary_fullscreen_override_false">ใช้แบบเต็มจอบนหน้าจอขนาดเล็ก</string>
+    <string name="title_force_keyboard_on">แสดงแป้นพิมพ์บนหน้าจอ</string>
+    <string name="summary_force_keyboard_on_true">เสมอ</string>
+    <string name="summary_force_keyboard_on_false">เฉพาะเมื่อไม่ได้เชื่อมต่อแป้นพิมพ์จริง</string>
+    <string name="title_keyboard_notification">การแจ้งเตือนแบบถาวร</string>
+    <string name="summary_keyboard_notification_true">แตะการแจ้งเตือนเพื่อเปิดแป้นพิมพ์</string>
+    <string name="summary_keyboard_notification_false">ไม่มีการแจ้งเตือน</string>
+    <string name="title_application_category">การตั้งค่าเฉพาะแอป</string>
+    <string name="summary_connectbot_tab_hack_true">โหมดความเข้ากันได้</string>
+    <string name="summary_connectbot_tab_hack_false">ส่งการกดแป้น Tab ตามปกติ</string>
+    <string name="title_debugging">การแก้ไขข้อบกพร่อง</string>
+    <string name="title_input_connection_details">รายละเอียดการเชื่อมต่อกับช่องป้อนข้อมูล</string>
+    <string name="title_touch_pos">ตำแหน่งสัมผัส</string>
+    <string name="summary_touch_pos_true">แสดงจุดสัมผัสบนหน้าจอ</string>
+    <string name="title_vibrate_len">ระยะเวลาการสั่น</string>
+    <string name="title_click_volume">ระดับเสียงกดแป้น</string>
+    <string name="title_click_method">การปรับระดับเสียง</string>
+    <string name="summary_touch_pos_false">ปิดอยู่</string>
+    <string-array name="click_method_entries">
+        <item>ค่าเริ่มต้นของระบบ</item>
+        <item>ระดับเสียงคงที่</item>
+        <item>ปรับตามระดับเสียงสื่อ</item>
+        <item>ปรับสวนทางกับระดับเสียงสื่อ</item>
+    </string-array>
+    <string name="percent">เปอร์เซ็นต์</string>
+    <string name="title_swipe_gestures">การปัดนิ้ว (ทดลอง)</string>
+    <string name="title_hardware_key_actions">ปุ่มบนตัวเครื่อง</string>
+    <string name="title_swipe_up">ปัดขึ้น</string>
+    <string name="title_swipe_down">ปัดลง</string>
+    <string name="title_swipe_left">ปัดไปทางซ้าย</string>
+    <string name="title_swipe_right">ปัดไปทางขวา</string>
+    <string name="title_vol_up">ปุ่มเพิ่มเสียง</string>
+    <string name="title_vol_down">ปุ่มลดเสียง</string>
+    <string-array name="swipe_action_entries">
+        <item>ไม่ทำอะไร</item>
+        <item>ซ่อนแป้นพิมพ์</item>
+        <item>แสดงหรือซ่อนแถวเสริม</item>
+        <item>@string/main_setup_settings</item>
+        <item>แสดงหรือซ่อนคำแนะนำ</item>
+        <item>@string/voice_input</item>
+        <item>สลับผังแป้นพิมพ์</item>
+        <item>เพิ่มความสูง</item>
+        <item>ลดความสูง</item>
+        <item>ภาษาก่อนหน้า</item>
+        <item>ภาษาถัดไป</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (อักขระกำกับสีอ่อน)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (อักขระกำกับสีเข้ม)</string>
+    <string name="layout_stone_bold">Stone (ตัวหนา)</string>
+    <string name="layout_stone_normal">Stone (ตัวปกติ)</string>
+    <string name="layout_trans">โปร่งใส</string>
+    <string name="layout_trans_neon">โปร่งใส (ทดลอง)</string>
+    <string name="layout_high_contrast">Basic (คอนทราสต์สูง)</string>
+    <string name="voice_not_enabled_warning">เวอร์ชันนี้ไม่รองรับการป้อนข้อมูลด้วยเสียง</string>
+    <string name="recorrect_warning">การแก้ไขคำที่พิมพ์ไปแล้วต้องใช้ Android 2.3 ขึ้นไป</string>
+</resources>

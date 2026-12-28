@@ -24,6 +24,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.text.Html;
 import android.text.Spanned;
+import android.text.TextUtils;
 import android.text.method.LinkMovementMethod;
 import android.view.View;
 import android.view.inputmethod.InputMethodManager;
@@ -40,9 +41,13 @@ public class Main extends Activity {
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.main);
-        String html = getString(R.string.main_body);
-        html += "<p><i>Version: " + getString(R.string.auto_version) + "</i></p>";
-        Spanned content = Html.fromHtml(html);
+        Spanned content = Html.fromHtml(getString(R.string.main_body,
+                htmlText(R.string.main_setup_configure_imes), htmlText(R.string.help_enable),
+                htmlText(R.string.main_setup_set_ime), htmlText(R.string.help_choose),
+                htmlText(R.string.language_selection_title), htmlText(R.string.help_layouts),
+                htmlText(R.string.main_setup_get_dicts), htmlText(R.string.help_dictionaries),
+                htmlText(R.string.project_page), htmlText(R.string.title_version),
+                TextUtils.htmlEncode(BuildConfig.VERSION_NAME)));
         TextView description = (TextView) findViewById(R.id.main_description);
         description.setMovementMethod(LinkMovementMethod.getInstance());
         description.setText(content, BufferType.SPANNABLE);
@@ -94,6 +99,10 @@ public class Main extends Activity {
                 startActivityForResult(new Intent(that, LatinIMESettings.class), 0);
             }
         });
-    }    
+    }
+
+    private String htmlText(int id) {
+        return TextUtils.htmlEncode(getString(id));
+    }
 }
 

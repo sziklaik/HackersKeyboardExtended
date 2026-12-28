@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">تنظیمات</string>
+    <string name="main_setup_configure_imes">فعال کردن صفحه‌کلید</string>
+    <string name="main_setup_set_ime">انتخاب صفحه‌کلید</string>
+    <string name="main_setup_get_dicts">واژه‌نامه‌ها</string>
+    <string name="main_setup_test">آزمایش تایپ</string>
+    <string name="title_version">نسخه</string>
+    <string name="build_official">رسمی</string>
+    <string name="build_custom">سفارشی</string>
+    <string name="project_page">صفحهٔ پروژه</string>
+    <string name="no_market_warning">باز کردن Google Play ممکن نیست</string>
+    <string name="help_enable">در تنظیمات Android، صفحه‌کلید Hacker’s Keyboard را فعال کنید، پیام هشدار را تأیید کنید و به این صفحه برگردید.</string>
+    <string name="help_choose">از فهرست، Hacker’s Keyboard را انتخاب کنید.</string>
+    <string name="help_layouts">چیدمان‌های دلخواه را انتخاب کنید. برای جابه‌جایی بین آن‌ها، انگشتتان را روی کلید فاصله به چپ یا راست بکشید.</string>
+    <string name="help_dictionaries">در Google Play واژه‌نامه‌های رایگان برای پیشنهاد کلمه پیدا کنید.</string>
+    <string name="english_ime_settings">‎Hacker’s Keyboard‎ – تنظیمات</string>
+    <string name="title_keyboard_view_settings">ظاهر صفحه‌کلید</string>
+    <string name="title_keyboard_height_portrait">ارتفاع در حالت عمودی</string>
+    <string name="title_keyboard_height_landscape">ارتفاع در حالت افقی</string>
+    <string name="title_keyboard_mode_portrait">چیدمان عمودی</string>
+    <string name="title_keyboard_mode_landscape">چیدمان افقی</string>
+    <string name="rows_four">۴ ردیف</string>
+    <string name="rows_five">۵ ردیف</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (۴ ردیف)</item>
+        <item>۵ ردیف · فشرده (فقط QWERTY آمریکایی)</item>
+        <item>کامل (۵ ردیف)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">پیشنهادها در حالت افقی</string>
+    <string name="summary_suggestions_in_landscape_true">مانند حالت عمودی</string>
+    <string name="summary_suggestions_in_landscape_false">پنهان کردن پیشنهادها</string>
+    <string name="pref_screen_view_title">طرح زمینه و نوشته‌های کلیدها</string>
+    <string name="summary_view">طرح زمینه، نشانه‌های راهنما و اندازهٔ متن</string>
+    <string name="title_hint_mode">نویسه‌های جایگزین روی کلیدها</string>
+    <string-array name="hint_modes">
+        <item>پنهان کردن همه</item>
+        <item>فقط علائم نگارشی ASCII</item>
+        <item>نمایش همه</item>
+    </string-array>
+    <string name="title_label_scale">اندازهٔ نوشته‌های کلیدها</string>
+    <string name="title_candidate_scale">اندازهٔ متن پیشنهادها</string>
+    <string name="title_top_row_scale">ارتفاع ردیف بالا در چیدمان ۵ ردیفی</string>
+    <string name="title_render_mode">روش ترسیم</string>
+    <string name="render_mode_unavailable">در این دستگاه قابل تغییر نیست</string>
+    <string-array name="render_mode_entries">
+        <item>ترسیم مستقیم (مصرف حافظهٔ کمتر)</item>
+        <item>بافر نرم‌افزاری (پیش‌فرض)</item>
+        <item>شتاب‌دهی سخت‌افزاری (آزمایشی)</item>
+    </string-array>
+    <string name="title_key_layout_options">گزینه‌های چیدمان کلیدها</string>
+    <string name="title_disable_web_tab">غیرفعال کردن کلید Tab</string>
+    <string name="summary_disable_web_tab">در کادرهای متنی وب هم از چیدمان معمولی ۴ ردیفی استفاده شود.</string>
+    <string name="title_key_behavior_settings">عملکرد کلیدها</string>
+    <string name="title_caps_lock">دو بار ضربه روی Shift</string>
+    <string name="title_shift_lock_modifiers">اعمال قفل Shift روی کلیدهای تغییردهنده</string>
+    <string name="summary_shift_lock_modifiers_true">شامل کلیدهای جهت‌نما</string>
+    <string name="summary_shift_lock_modifiers_false">فقط کلیدهای عادی</string>
+    <string name="pref_screen_feedback_title">بازخورد کلیدها</string>
+    <string name="summary_feedback">صدا، لرزش و پیش‌نمایش کلید</string>
+    <string name="pref_screen_actions_title">حرکت‌ها و کلیدها</string>
+    <string name="summary_actions">تعیین عملکرد برای حرکات کشیدن انگشت و دکمه‌های دستگاه</string>
+    <string name="title_ctrl_a_override">انتخاب همه (‎Ctrl+A‎)</string>
+    <string name="toast_ctrl_a_override_info">میان‌بر Ctrl+A غیرفعال است. از Ctrl+Alt+A استفاده کنید یا تنظیمات را تغییر دهید.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>‎Ctrl+Alt+A‎</item>
+        <item>غیرفعال</item>
+        <item>‎Ctrl+A‎</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">کد کلید (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>اگر به‌تنهایی فشرده شد نادیده گرفته شود</item>
+        <item>Ctrl (چپ)</item>
+        <item>Ctrl (راست)</item>
+    </string-array>
+    <string name="title_chording_alt_key">کد کلید (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>اگر به‌تنهایی فشرده شد نادیده گرفته شود</item>
+        <item>Alt (چپ)</item>
+        <item>Alt (راست)</item>
+    </string-array>
+    <string name="title_chording_meta_key">کد کلید (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>اگر به‌تنهایی فشرده شد نادیده گرفته شود</item>
+        <item>Meta (چپ)</item>
+        <item>Meta (راست)</item>
+    </string-array>
+    <string name="title_vertical_correction">اصلاح عمودی محل لمس</string>
+    <string name="title_touch_down">تایپ به‌محض لمس کلید</string>
+    <string name="title_replacement">روش جایگزینی با نویسهٔ دیگر</string>
+    <string-array name="popup_replace_method_entries">
+        <item>حذف و سپس تایپ</item>
+        <item>انتخاب و سپس جایگزینی</item>
+        <item>جایگزینی متن در حال تایپ</item>
+    </string-array>
+    <string name="title_slide_keys">کشیدن انگشت روی کلیدها</string>
+    <string-array name="slide_keys_entries">
+        <item>نادیده گرفتن کلیدها هنگام کشیدن انگشت</item>
+        <item>اولین کلید</item>
+        <item>آخرین کلید</item>
+        <item>اولین و آخرین کلید</item>
+        <item>همهٔ کلیدهای لمس‌شده</item>
+        <item>کشیدن به‌طرف مرکز برای نمایش نویسه‌های جایگزین</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">لمس طولانی</string>
+    <string name="title_long_press_duration">مدت لازم برای لمس طولانی</string>
+    <string name="title_suggested_punctuation">علائم نگارشی پیشنهادی</string>
+    <string name="title_popup_content">نویسه‌های پنجرهٔ بازشو</string>
+    <string-array name="popup_content_entries">
+        <item>بدون پنجرهٔ بازشو</item>
+        <item>تکرار خودکار به‌جای پنجرهٔ بازشو</item>
+        <item>فقط نویسه‌های جایگزین  ‎3 ⇒ ³, e ⇒ é‎</item>
+        <item>افزودن نمادهای Shift  ‎3 ⇒ #³, e ⇒ é‎</item>
+        <item>همراه با حروف بزرگ  ‎3 ⇒ #³, e ⇒ Eé‎</item>
+        <item>همراه با نویسهٔ اصلی کلید  ‎3 ⇒ 3#³, e ⇒ eEé‎</item>
+    </string-array>
+    <string name="title_input_mode_settings">تنظیمات ورودی</string>
+    <string name="title_fullscreen_override">ویرایشگر تمام‌صفحه در حالت افقی</string>
+    <string name="summary_fullscreen_override_true">استفاده از نمای معمولی</string>
+    <string name="summary_fullscreen_override_false">نمای تمام‌صفحه در نمایشگرهای کوچک</string>
+    <string name="title_force_keyboard_on">نمایش صفحه‌کلید روی صفحه</string>
+    <string name="summary_force_keyboard_on_true">همیشه</string>
+    <string name="summary_force_keyboard_on_false">فقط در نبود صفحه‌کلید فیزیکی</string>
+    <string name="title_keyboard_notification">اعلان دائمی</string>
+    <string name="summary_keyboard_notification_true">برای باز کردن صفحه‌کلید روی اعلان ضربه بزنید</string>
+    <string name="summary_keyboard_notification_false">بدون اعلان</string>
+    <string name="title_application_category">تنظیمات ویژهٔ هر برنامه</string>
+    <string name="summary_connectbot_tab_hack_true">حالت سازگاری</string>
+    <string name="summary_connectbot_tab_hack_false">ارسال فرمان عادی Tab</string>
+    <string name="title_debugging">اشکال‌زدایی</string>
+    <string name="title_input_connection_details">جزئیات اتصال ورودی</string>
+    <string name="title_touch_pos">محل لمس</string>
+    <string name="summary_touch_pos_true">مشخص کردن نقاط لمس روی صفحه</string>
+    <string name="title_vibrate_len">مدت لرزش</string>
+    <string name="title_click_volume">بلندی صدای کلیدها</string>
+    <string name="title_click_method">تنظیم صدا</string>
+    <string name="summary_touch_pos_false">غیرفعال</string>
+    <string-array name="click_method_entries">
+        <item>پیش‌فرض سیستم</item>
+        <item>بلندی صدای ثابت</item>
+        <item>هماهنگ با صدای رسانه</item>
+        <item>معکوس صدای رسانه</item>
+    </string-array>
+    <string name="percent">درصد</string>
+    <string name="title_swipe_gestures">حرکات کشیدن انگشت (آزمایشی)</string>
+    <string name="title_hardware_key_actions">دکمه‌های دستگاه</string>
+    <string name="title_swipe_up">کشیدن به بالا</string>
+    <string name="title_swipe_down">کشیدن به پایین</string>
+    <string name="title_swipe_left">کشیدن به چپ</string>
+    <string name="title_swipe_right">کشیدن به راست</string>
+    <string name="title_vol_up">دکمهٔ افزایش صدا</string>
+    <string name="title_vol_down">دکمهٔ کاهش صدا</string>
+    <string-array name="swipe_action_entries">
+        <item>بدون عملکرد</item>
+        <item>پنهان کردن صفحه‌کلید</item>
+        <item>نمایش یا پنهان کردن ردیف اضافه</item>
+        <item>@string/main_setup_settings</item>
+        <item>نمایش یا پنهان کردن پیشنهادها</item>
+        <item>@string/voice_input</item>
+        <item>تغییر چیدمان</item>
+        <item>افزایش ارتفاع</item>
+        <item>کاهش ارتفاع</item>
+        <item>زبان قبلی</item>
+        <item>زبان بعدی</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (نشانه‌های روشن)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (نشانه‌های تیره)</string>
+    <string name="layout_stone_bold">Stone (پررنگ)</string>
+    <string name="layout_stone_normal">Stone (عادی)</string>
+    <string name="layout_trans">شفاف</string>
+    <string name="layout_trans_neon">شفاف (آزمایشی)</string>
+    <string name="layout_high_contrast">Basic (کنتراست زیاد)</string>
+    <string name="voice_not_enabled_warning">ورودی صوتی در این نسخه در دسترس نیست.</string>
+    <string name="recorrect_warning">ویرایش کلمه‌های قبلی به Android 2.3 یا بالاتر نیاز دارد.</string>
+</resources>

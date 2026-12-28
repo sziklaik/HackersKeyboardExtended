@@ -133,7 +133,7 @@ public class LatinIMESettings extends PreferenceActivity
                 }
                 //version += " [" + Integer.toHexString(out) + "]";
             }
-            version += isOfficial ? " official" : " custom";
+            version += " (" + getString(isOfficial ? R.string.build_official : R.string.build_custom) + ")";
         } catch (PackageManager.NameNotFoundException e) {
             Log.e(TAG, "Could not find version info.");
         }

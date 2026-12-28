@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">設定</string>
+    <string name="main_setup_configure_imes">キーボードを有効にする</string>
+    <string name="main_setup_set_ime">キーボードを選択</string>
+    <string name="main_setup_get_dicts">辞書</string>
+    <string name="main_setup_test">試し打ち</string>
+    <string name="title_version">バージョン</string>
+    <string name="build_official">公式版</string>
+    <string name="build_custom">カスタム版</string>
+    <string name="project_page">プロジェクトのページ</string>
+    <string name="no_market_warning">Google Play を開けません</string>
+    <string name="help_enable">Android の設定で Hacker’s Keyboard をオンにし、警告の内容を確認してからこの画面に戻ります。</string>
+    <string name="help_choose">一覧から Hacker’s Keyboard を選択します。</string>
+    <string name="help_layouts">使いたい配列を選択します。スペースキーを左右にスワイプすると配列を切り替えられます。</string>
+    <string name="help_dictionaries">入力候補の表示に使える無料の辞書を Google Play で探せます。</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – 設定</string>
+    <string name="title_keyboard_view_settings">キーボードの外観</string>
+    <string name="title_keyboard_height_portrait">高さ（縦向き）</string>
+    <string name="title_keyboard_height_landscape">高さ（横向き）</string>
+    <string name="title_keyboard_mode_portrait">キー配列（縦向き）</string>
+    <string name="title_keyboard_mode_landscape">キー配列（横向き）</string>
+    <string name="rows_four">4 段</string>
+    <string name="rows_five">5 段</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread（4 段）</item>
+        <item>5 段 · コンパクト（米国式 QWERTY のみ）</item>
+        <item>フル（5 段）</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">横向き時の入力候補</string>
+    <string name="summary_suggestions_in_landscape_true">縦向きと同じ</string>
+    <string name="summary_suggestions_in_landscape_false">候補を表示しない</string>
+    <string name="pref_screen_view_title">テーマとキーの表示</string>
+    <string name="summary_view">テーマ、補助文字、文字サイズ</string>
+    <string name="title_hint_mode">キーに表示する補助文字</string>
+    <string-array name="hint_modes">
+        <item>すべて非表示</item>
+        <item>ASCII の句読点と記号のみ</item>
+        <item>すべて表示</item>
+    </string-array>
+    <string name="title_label_scale">キーの文字サイズ</string>
+    <string name="title_candidate_scale">入力候補の文字サイズ</string>
+    <string name="title_top_row_scale">最上段の高さ（5 段配列）</string>
+    <string name="title_render_mode">描画方式</string>
+    <string name="render_mode_unavailable">この端末では変更できません</string>
+    <string-array name="render_mode_entries">
+        <item>直接描画（メモリを節約）</item>
+        <item>ソフトウェアバッファ（デフォルト）</item>
+        <item>ハードウェア アクセラレーション（試験運用中）</item>
+    </string-array>
+    <string name="title_key_layout_options">キー配列のオプション</string>
+    <string name="title_disable_web_tab">Tab キーを無効にする</string>
+    <string name="summary_disable_web_tab">ウェブの入力欄でも通常の 4 段配列を使用します。</string>
+    <string name="title_key_behavior_settings">キーの動作</string>
+    <string name="title_caps_lock">Shift をダブルタップしたとき</string>
+    <string name="title_shift_lock_modifiers">修飾キーにも Shift ロックを適用</string>
+    <string name="summary_shift_lock_modifiers_true">矢印キーを含む</string>
+    <string name="summary_shift_lock_modifiers_false">通常のキーのみ</string>
+    <string name="pref_screen_feedback_title">キー入力時の反応</string>
+    <string name="summary_feedback">打鍵音、振動、キープレビュー</string>
+    <string name="pref_screen_actions_title">ジェスチャーとキー</string>
+    <string name="summary_actions">スワイプや端末の物理キーに操作を割り当てます</string>
+    <string name="title_ctrl_a_override">すべて選択（Ctrl+A）</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A は無効です。Ctrl+Alt+A を使うか、設定を変更してください。</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>無効</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">キーコード（Ctrl）</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>単独で押した場合は無視</item>
+        <item>Ctrl（左）</item>
+        <item>Ctrl（右）</item>
+    </string-array>
+    <string name="title_chording_alt_key">キーコード（Alt）</string>
+    <string-array name="chording_alt_key_entries">
+        <item>単独で押した場合は無視</item>
+        <item>Alt（左）</item>
+        <item>Alt（右）</item>
+    </string-array>
+    <string name="title_chording_meta_key">キーコード（Meta）</string>
+    <string-array name="chording_meta_key_entries">
+        <item>単独で押した場合は無視</item>
+        <item>Meta（左）</item>
+        <item>Meta（右）</item>
+    </string-array>
+    <string name="title_vertical_correction">タッチ位置の上下補正</string>
+    <string name="title_touch_down">キーに触れた瞬間に入力</string>
+    <string name="title_replacement">別の文字への置き換え方法</string>
+    <string-array name="popup_replace_method_entries">
+        <item>削除してから入力</item>
+        <item>選択してから置き換え</item>
+        <item>未確定の文字列を置き換え</item>
+    </string-array>
+    <string name="title_slide_keys">キーの上で指を滑らせたとき</string>
+    <string-array name="slide_keys_entries">
+        <item>通過したキーを無視</item>
+        <item>最初のキーのみ</item>
+        <item>最後のキーのみ</item>
+        <item>最初と最後のキー</item>
+        <item>触れたすべてのキー</item>
+        <item>中央に向かって滑らせると別の文字を表示</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">長押し</string>
+    <string name="title_long_press_duration">長押しの判定時間</string>
+    <string name="title_suggested_punctuation">候補に表示する句読点と記号</string>
+    <string name="title_popup_content">ポップアップに表示する文字</string>
+    <string-array name="popup_content_entries">
+        <item>ポップアップなし</item>
+        <item>代わりに連続入力</item>
+        <item>別の文字のみ  3 ⇒ ³, e ⇒ é</item>
+        <item>Shift で入力する記号を追加  3 ⇒ #³, e ⇒ é</item>
+        <item>さらに大文字を追加  3 ⇒ #³, e ⇒ Eé</item>
+        <item>さらに元のキーの文字を追加  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">入力設定</string>
+    <string name="title_fullscreen_override">横向き時の全画面エディタ</string>
+    <string name="summary_fullscreen_override_true">通常表示を使用</string>
+    <string name="summary_fullscreen_override_false">小さな画面では全画面表示</string>
+    <string name="title_force_keyboard_on">画面キーボードを表示</string>
+    <string name="summary_force_keyboard_on_true">常に表示</string>
+    <string name="summary_force_keyboard_on_false">物理キーボードがない場合のみ</string>
+    <string name="title_keyboard_notification">通知を常に表示</string>
+    <string name="summary_keyboard_notification_true">通知をタップするとキーボードが開きます</string>
+    <string name="summary_keyboard_notification_false">通知なし</string>
+    <string name="title_application_category">アプリ別の設定</string>
+    <string name="summary_connectbot_tab_hack_true">互換モード</string>
+    <string name="summary_connectbot_tab_hack_false">通常の Tab キー操作を送信</string>
+    <string name="title_debugging">デバッグ</string>
+    <string name="title_input_connection_details">入力接続の詳細</string>
+    <string name="title_touch_pos">タッチ位置</string>
+    <string name="summary_touch_pos_true">画面上にタッチ位置を表示</string>
+    <string name="title_vibrate_len">振動の長さ</string>
+    <string name="title_click_volume">打鍵音の音量</string>
+    <string name="title_click_method">音量の調整方法</string>
+    <string name="summary_touch_pos_false">無効</string>
+    <string-array name="click_method_entries">
+        <item>システムのデフォルト</item>
+        <item>固定音量</item>
+        <item>メディアの音量に連動</item>
+        <item>メディアの音量と逆に連動</item>
+    </string-array>
+    <string name="percent">パーセント</string>
+    <string name="title_swipe_gestures">スワイプ操作（試験運用中）</string>
+    <string name="title_hardware_key_actions">物理キー</string>
+    <string name="title_swipe_up">上にスワイプ</string>
+    <string name="title_swipe_down">下にスワイプ</string>
+    <string name="title_swipe_left">左にスワイプ</string>
+    <string name="title_swipe_right">右にスワイプ</string>
+    <string name="title_vol_up">音量大キー</string>
+    <string name="title_vol_down">音量小キー</string>
+    <string-array name="swipe_action_entries">
+        <item>何もしない</item>
+        <item>キーボードを隠す</item>
+        <item>拡張キー行の表示切り替え</item>
+        <item>@string/main_setup_settings</item>
+        <item>入力候補の表示切り替え</item>
+        <item>@string/voice_input</item>
+        <item>キー配列を切り替え</item>
+        <item>キーボードを高くする</item>
+        <item>キーボードを低くする</item>
+        <item>前の言語</item>
+        <item>次の言語</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich（明るい色の補助文字）</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich（暗い色の補助文字）</string>
+    <string name="layout_stone_bold">Stone（太字）</string>
+    <string name="layout_stone_normal">Stone（標準）</string>
+    <string name="layout_trans">透明</string>
+    <string name="layout_trans_neon">透明（試験運用中）</string>
+    <string name="layout_high_contrast">Basic（ハイコントラスト）</string>
+    <string name="voice_not_enabled_warning">このバージョンでは音声入力を使用できません。</string>
+    <string name="recorrect_warning">入力済みの単語を修正するには Android 2.3 以降が必要です。</string>
+</resources>

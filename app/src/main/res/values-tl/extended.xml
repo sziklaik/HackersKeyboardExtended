@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Mga setting</string>
+    <string name="main_setup_configure_imes">I-enable ang keyboard</string>
+    <string name="main_setup_set_ime">Pumili ng keyboard</string>
+    <string name="main_setup_get_dicts">Mga diksyunaryo</string>
+    <string name="main_setup_test">Subukang mag-type</string>
+    <string name="title_version">Bersyon</string>
+    <string name="build_official">Opisyal</string>
+    <string name="build_custom">Pasadya</string>
+    <string name="project_page">Pahina ng proyekto</string>
+    <string name="no_market_warning">Hindi mabuksan ang Google Play</string>
+    <string name="help_enable">Sa mga setting ng Android, i-on ang Hacker’s Keyboard, basahin at kumpirmahin ang babala, at bumalik dito.</string>
+    <string name="help_choose">Piliin ang Hacker’s Keyboard sa listahan.</string>
+    <string name="help_layouts">Piliin ang mga layout na gusto mo. Mag-swipe pakaliwa o pakanan sa space bar para magpalit ng layout.</string>
+    <string name="help_dictionaries">Maghanap sa Google Play ng mga libreng diksyunaryo para sa mga suhestiyon ng salita.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Mga setting</string>
+    <string name="title_keyboard_view_settings">Hitsura ng keyboard</string>
+    <string name="title_keyboard_height_portrait">Taas (patayo)</string>
+    <string name="title_keyboard_height_landscape">Taas (pahalang)</string>
+    <string name="title_keyboard_mode_portrait">Layout (patayo)</string>
+    <string name="title_keyboard_mode_landscape">Layout (pahalang)</string>
+    <string name="rows_four">4 na hanay</string>
+    <string name="rows_five">5 hanay</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 na hanay)</item>
+        <item>5 hanay · Compact (US QWERTY lang)</item>
+        <item>Kumpleto (5 hanay)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Mga suhestiyon kapag pahalang</string>
+    <string name="summary_suggestions_in_landscape_true">Gaya ng kapag patayo</string>
+    <string name="summary_suggestions_in_landscape_false">Itago ang mga suhestiyon</string>
+    <string name="pref_screen_view_title">Tema at mga label</string>
+    <string name="summary_view">Tema, mga pahiwatig, at laki ng teksto</string>
+    <string name="title_hint_mode">Mga alternatibong character sa mga key</string>
+    <string-array name="hint_modes">
+        <item>Itago lahat</item>
+        <item>Mga bantas na ASCII lang</item>
+        <item>Ipakita lahat</item>
+    </string-array>
+    <string name="title_label_scale">Laki ng mga label sa key</string>
+    <string name="title_candidate_scale">Laki ng teksto ng mga suhestiyon</string>
+    <string name="title_top_row_scale">Taas ng pinakataas na hanay (5 hanay)</string>
+    <string name="title_render_mode">Paraan ng pag-render</string>
+    <string name="render_mode_unavailable">Hindi mababago sa device na ito</string>
+    <string-array name="render_mode_entries">
+        <item>Direktang pagguhit (tipid sa memory)</item>
+        <item>Software buffer (default)</item>
+        <item>Hardware acceleration (eksperimental)</item>
+    </string-array>
+    <string name="title_key_layout_options">Mga opsyon sa layout ng mga key</string>
+    <string name="title_disable_web_tab">I-disable ang Tab key</string>
+    <string name="summary_disable_web_tab">Gamitin din ang karaniwang layout na may 4 na hanay sa mga field ng teksto sa web.</string>
+    <string name="title_key_behavior_settings">Pagkilos ng mga key</string>
+    <string name="title_caps_lock">Kapag dalawang beses na tinap ang Shift</string>
+    <string name="title_shift_lock_modifiers">Gamitin ang Shift Lock sa mga modifier key</string>
+    <string name="summary_shift_lock_modifiers_true">Kasama ang mga arrow key</string>
+    <string name="summary_shift_lock_modifiers_false">Mga karaniwang key lang</string>
+    <string name="pref_screen_feedback_title">Feedback sa pagpindot</string>
+    <string name="summary_feedback">Tunog, pag-vibrate, at preview ng key</string>
+    <string name="pref_screen_actions_title">Mga galaw at key</string>
+    <string name="summary_actions">Magtakda ng mga aksyon para sa pag-swipe at mga pisikal na button</string>
+    <string name="title_ctrl_a_override">Piliin lahat (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Naka-disable ang Ctrl+A. Gamitin ang Ctrl+Alt+A o baguhin ang mga setting.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Naka-disable</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Code ng key (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Balewalain kapag mag-isang pinindot</item>
+        <item>Ctrl (Kaliwa)</item>
+        <item>Ctrl (Kanan)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Code ng key (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Balewalain kapag mag-isang pinindot</item>
+        <item>Alt (Kaliwa)</item>
+        <item>Alt (Kanan)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Code ng key (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Balewalain kapag mag-isang pinindot</item>
+        <item>Meta (Kaliwa)</item>
+        <item>Meta (Kanan)</item>
+    </string-array>
+    <string name="title_vertical_correction">Pagwawasto ng posisyon ng pagpindot (pataas o pababa)</string>
+    <string name="title_touch_down">Mag-type sa mismong pagdampi sa key</string>
+    <string name="title_replacement">Paano ipapalit ang alternatibong character</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Burahin at i-type</item>
+        <item>Piliin at palitan</item>
+        <item>Palitan ang tekstong binubuo</item>
+    </string-array>
+    <string name="title_slide_keys">Pag-slide sa mga key</string>
+    <string-array name="slide_keys_entries">
+        <item>Balewalain ang mga key habang nag-i-slide</item>
+        <item>Unang key</item>
+        <item>Huling key</item>
+        <item>Una at huling key</item>
+        <item>Lahat ng nadaanang key</item>
+        <item>I-slide patungo sa gitna para makita ang mga alternatibo</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Matagal na pagpindot</string>
+    <string name="title_long_press_duration">Tagal bago makilala ang long press</string>
+    <string name="title_suggested_punctuation">Mga iminumungkahing bantas</string>
+    <string name="title_popup_content">Mga character sa pop-up</string>
+    <string-array name="popup_content_entries">
+        <item>Walang pop-up</item>
+        <item>Awtomatikong ulitin sa halip na magpakita ng pop-up</item>
+        <item>Mga alternatibo lang  3 ⇒ ³, e ⇒ é</item>
+        <item>Isama ang mga simbolo ng Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Isama rin ang malalaking titik  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Isama rin ang mismong character ng key  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Mga setting ng pag-input</string>
+    <string name="title_fullscreen_override">Full-screen na editor kapag pahalang</string>
+    <string name="summary_fullscreen_override_true">Gamitin ang karaniwang view</string>
+    <string name="summary_fullscreen_override_false">Buong screen sa maliliit na display</string>
+    <string name="title_force_keyboard_on">Ipakita ang on-screen na keyboard</string>
+    <string name="summary_force_keyboard_on_true">Palagi</string>
+    <string name="summary_force_keyboard_on_false">Kung walang nakakabit na pisikal na keyboard</string>
+    <string name="title_keyboard_notification">Permanenteng notification</string>
+    <string name="summary_keyboard_notification_true">I-tap ang notification para buksan ang keyboard</string>
+    <string name="summary_keyboard_notification_false">Walang notification</string>
+    <string name="title_application_category">Mga setting para sa bawat app</string>
+    <string name="summary_connectbot_tab_hack_true">Compatibility mode</string>
+    <string name="summary_connectbot_tab_hack_false">Ipadala ang karaniwang pagpindot sa Tab</string>
+    <string name="title_debugging">Pag-debug</string>
+    <string name="title_input_connection_details">Mga detalye ng koneksyon sa input</string>
+    <string name="title_touch_pos">Posisyon ng pagpindot</string>
+    <string name="summary_touch_pos_true">Markahan ang mga pinindot sa screen</string>
+    <string name="title_vibrate_len">Tagal ng pag-vibrate</string>
+    <string name="title_click_volume">Lakas ng tunog ng mga key</string>
+    <string name="title_click_method">Pagkontrol sa volume</string>
+    <string name="summary_touch_pos_false">Naka-disable</string>
+    <string-array name="click_method_entries">
+        <item>Default ng system</item>
+        <item>Nakapirming volume</item>
+        <item>Sabay sa volume ng media</item>
+        <item>Kabaligtaran ng volume ng media</item>
+    </string-array>
+    <string name="percent">porsyento</string>
+    <string name="title_swipe_gestures">Mga galaw sa pag-swipe (eksperimental)</string>
+    <string name="title_hardware_key_actions">Mga pisikal na button</string>
+    <string name="title_swipe_up">Mag-swipe pataas</string>
+    <string name="title_swipe_down">Mag-swipe pababa</string>
+    <string name="title_swipe_left">Mag-swipe pakaliwa</string>
+    <string name="title_swipe_right">Mag-swipe pakanan</string>
+    <string name="title_vol_up">Button na pampalakas ng tunog</string>
+    <string name="title_vol_down">Button na pampahina ng tunog</string>
+    <string-array name="swipe_action_entries">
+        <item>Walang aksyon</item>
+        <item>Itago ang keyboard</item>
+        <item>Ipakita o itago ang dagdag na hanay</item>
+        <item>@string/main_setup_settings</item>
+        <item>Ipakita o itago ang mga suhestiyon</item>
+        <item>@string/voice_input</item>
+        <item>Magpalit ng layout</item>
+        <item>Taasan ang keyboard</item>
+        <item>Babaan ang keyboard</item>
+        <item>Nakaraang wika</item>
+        <item>Susunod na wika</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Mapusyaw na mga pahiwatig)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Madidilim na pahiwatig)</string>
+    <string name="layout_stone_bold">Stone (Bold)</string>
+    <string name="layout_stone_normal">Stone (Normal)</string>
+    <string name="layout_trans">Transparent</string>
+    <string name="layout_trans_neon">Transparent (Eksperimental)</string>
+    <string name="layout_high_contrast">Basic (Mataas na contrast)</string>
+    <string name="voice_not_enabled_warning">Hindi available ang voice input sa bersyong ito.</string>
+    <string name="recorrect_warning">Kailangan ang Android 2.3 o mas bago para ma-edit ang mga naunang salita.</string>
+</resources>

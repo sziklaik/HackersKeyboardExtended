@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Nustatymai</string>
+    <string name="main_setup_configure_imes">Įjungti klaviatūrą</string>
+    <string name="main_setup_set_ime">Pasirinkti klaviatūrą</string>
+    <string name="main_setup_get_dicts">Žodynai</string>
+    <string name="main_setup_test">Išbandyti</string>
+    <string name="title_version">Versija</string>
+    <string name="build_official">Oficiali versija</string>
+    <string name="build_custom">Modifikuota versija</string>
+    <string name="project_page">Projekto puslapis</string>
+    <string name="no_market_warning">Nepavyko atidaryti „Google Play“</string>
+    <string name="help_enable">„Android“ nustatymuose įjunkite „Hacker’s Keyboard“, patvirtinkite pasirinkimą įspėjimo lange ir grįžkite čia.</string>
+    <string name="help_choose">Sąraše pasirinkite „Hacker’s Keyboard“.</string>
+    <string name="help_layouts">Pasirinkite klaviatūros išdėstymus. Norėdami juos perjungti, perbraukite pirštu per tarpo klavišą.</string>
+    <string name="help_dictionaries">„Google Play“ rasite nemokamų žodynų žodžių siūlymo funkcijai.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Nustatymai</string>
+    <string name="title_keyboard_view_settings">Klaviatūros išvaizda</string>
+    <string name="title_keyboard_height_portrait">Aukštis laikant vertikaliai</string>
+    <string name="title_keyboard_height_landscape">Aukštis laikant horizontaliai</string>
+    <string name="title_keyboard_mode_portrait">Išdėstymas laikant vertikaliai</string>
+    <string name="title_keyboard_mode_landscape">Išdėstymas laikant horizontaliai</string>
+    <string name="rows_four">4 eilutės</string>
+    <string name="rows_five">5 eilutės</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 eilutės)</item>
+        <item>5 eilutės · Glaustas (tik JAV QWERTY)</item>
+        <item>Visas (5 eilutės)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Pasiūlymai laikant horizontaliai</string>
+    <string name="summary_suggestions_in_landscape_true">Kaip ir laikant vertikaliai</string>
+    <string name="summary_suggestions_in_landscape_false">Slėpti pasiūlymus</string>
+    <string name="pref_screen_view_title">Tema ir užrašai</string>
+    <string name="summary_view">Tema, žymos ir teksto dydis</string>
+    <string name="title_hint_mode">Papildomi ženklai ant klavišų</string>
+    <string-array name="hint_modes">
+        <item>Slėpti visus</item>
+        <item>Tik ASCII skyrybos ženklai</item>
+        <item>Rodyti visus</item>
+    </string-array>
+    <string name="title_label_scale">Klavišų užrašų dydis</string>
+    <string name="title_candidate_scale">Siūlomų žodžių teksto dydis</string>
+    <string name="title_top_row_scale">Viršutinės eilutės aukštis (5 eilutės)</string>
+    <string name="title_render_mode">Atvaizdavimas</string>
+    <string name="render_mode_unavailable">Šiame įrenginyje keisti negalima</string>
+    <string-array name="render_mode_entries">
+        <item>Tiesioginis (taupo atmintį)</item>
+        <item>Programinis buferis (numatyta)</item>
+        <item>Aparatinis spartinimas (bandomasis)</item>
+    </string-array>
+    <string name="title_key_layout_options">Klavišų išdėstymas</string>
+    <string name="title_disable_web_tab">Išjungti klavišą Tab</string>
+    <string name="summary_disable_web_tab">Svetainių teksto laukuose taip pat naudoti įprastą 4 eilučių išdėstymą.</string>
+    <string name="title_key_behavior_settings">Klavišų veikimas</string>
+    <string name="title_caps_lock">Dukart paliestas Shift</string>
+    <string name="title_shift_lock_modifiers">Fiksuoti Shift ir modifikavimo klavišams</string>
+    <string name="summary_shift_lock_modifiers_true">Įtraukti rodyklių klavišus</string>
+    <string name="summary_shift_lock_modifiers_false">Tik įprasti klavišai</string>
+    <string name="pref_screen_feedback_title">Klavišų atsakas</string>
+    <string name="summary_feedback">Garsas, vibravimas ir klavišo peržiūra</string>
+    <string name="pref_screen_actions_title">Gestai ir mygtukai</string>
+    <string name="summary_actions">Priskirkite veiksmus perbraukimo gestams ir fiziniams mygtukams</string>
+    <string name="title_ctrl_a_override">Pasirinkti viską (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Derinys Ctrl+A išjungtas. Naudokite Ctrl+Alt+A arba pakeiskite nustatymus.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Išjungta</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Klavišo kodas (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Nepaisyti paspausto atskirai</item>
+        <item>Ctrl (Kairysis)</item>
+        <item>Ctrl (Dešinysis)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Klavišo kodas (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Nepaisyti paspausto atskirai</item>
+        <item>Alt (Kairysis)</item>
+        <item>Alt (Dešinysis)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Klavišo kodas (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Nepaisyti paspausto atskirai</item>
+        <item>Meta (Kairysis)</item>
+        <item>Meta (Dešinysis)</item>
+    </string-array>
+    <string name="title_vertical_correction">Vertikalioji lietimo taško pataisa</string>
+    <string name="title_touch_down">Įvesti vos palietus</string>
+    <string name="title_replacement">Keitimas papildomu ženklu</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Ištrinti ir įvesti naują ženklą</item>
+        <item>Pažymėti ir pakeisti</item>
+        <item>Pakeisti dar nepatvirtintą tekstą</item>
+    </string-array>
+    <string name="title_slide_keys">Slydimas pirštu per klavišus</string>
+    <string-array name="slide_keys_entries">
+        <item>Slystant nepaisyti klavišų</item>
+        <item>Pirmas klavišas</item>
+        <item>Paskutinis klavišas</item>
+        <item>Pirmas ir paskutinis klavišai</item>
+        <item>Visi paliesti klavišai</item>
+        <item>Braukite centro link, kad pasirinktumėte kitą ženklą</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Ilgas paspaudimas</string>
+    <string name="title_long_press_duration">Laikymo trukmė</string>
+    <string name="title_suggested_punctuation">Siūlomi skyrybos ženklai</string>
+    <string name="title_popup_content">Ženklai iškylančiajame meniu</string>
+    <string-array name="popup_content_entries">
+        <item>Be meniu</item>
+        <item>Vietoj meniu automatiškai kartoti</item>
+        <item>Tik papildomi ženklai  3 ⇒ ³, e ⇒ é</item>
+        <item>Pridėti ženklus, įvedamus su Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Pridėti ir didžiąsias raides  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Pridėti ir pagrindinį klavišo ženklą  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Įvesties nustatymai</string>
+    <string name="title_fullscreen_override">Viso ekrano rengyklė laikant horizontaliai</string>
+    <string name="summary_fullscreen_override_true">Įprastas rodinys</string>
+    <string name="summary_fullscreen_override_false">Mažuose ekranuose rodyti per visą ekraną</string>
+    <string name="title_force_keyboard_on">Rodyti ekraninę klaviatūrą</string>
+    <string name="summary_force_keyboard_on_true">Visada</string>
+    <string name="summary_force_keyboard_on_false">Tik kai nėra fizinės klaviatūros</string>
+    <string name="title_keyboard_notification">Nuolatinis pranešimas</string>
+    <string name="summary_keyboard_notification_true">Palieskite pranešimą, kad atvertumėte klaviatūrą</string>
+    <string name="summary_keyboard_notification_false">Be pranešimo</string>
+    <string name="title_application_category">Atskirų programų nustatymai</string>
+    <string name="summary_connectbot_tab_hack_true">Suderinamumo režimas</string>
+    <string name="summary_connectbot_tab_hack_false">Siųsti įprastą Tab paspaudimą</string>
+    <string name="title_debugging">Derinimas</string>
+    <string name="title_input_connection_details">Išsami ryšio su įvesties lauku informacija</string>
+    <string name="title_touch_pos">Lietimo vieta</string>
+    <string name="summary_touch_pos_true">Žymėti prisilietimus ekrane</string>
+    <string name="title_vibrate_len">Vibravimo trukmė</string>
+    <string name="title_click_volume">Klavišų garso stiprumas</string>
+    <string name="title_click_method">Garsumo valdymas</string>
+    <string name="summary_touch_pos_false">Išjungta</string>
+    <string-array name="click_method_entries">
+        <item>Kaip nustatyta sistemoje</item>
+        <item>Pastovus garsumas</item>
+        <item>Pagal medijos garsumą</item>
+        <item>Kuo garsesnė medija, tuo tylesni klavišai</item>
+    </string-array>
+    <string name="percent">proc.</string>
+    <string name="title_swipe_gestures">Perbraukimo gestai (bandomieji)</string>
+    <string name="title_hardware_key_actions">Fiziniai mygtukai</string>
+    <string name="title_swipe_up">Perbraukimas aukštyn</string>
+    <string name="title_swipe_down">Perbraukimas žemyn</string>
+    <string name="title_swipe_left">Perbraukimas kairėn</string>
+    <string name="title_swipe_right">Perbraukimas dešinėn</string>
+    <string name="title_vol_up">Garsinimas</string>
+    <string name="title_vol_down">Tildymas</string>
+    <string-array name="swipe_action_entries">
+        <item>Jokio veiksmo</item>
+        <item>Slėpti klaviatūrą</item>
+        <item>Rodyti arba slėpti papildomą eilutę</item>
+        <item>@string/main_setup_settings</item>
+        <item>Rodyti arba slėpti pasiūlymus</item>
+        <item>@string/voice_input</item>
+        <item>Perjungti išdėstymą</item>
+        <item>Padidinti aukštį</item>
+        <item>Sumažinti aukštį</item>
+        <item>Ankstesnė kalba</item>
+        <item>Kita kalba</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Šviesios žymos)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Tamsios žymos)</string>
+    <string name="layout_stone_bold">Stone (Pusjuodis)</string>
+    <string name="layout_stone_normal">Stone (Įprastas)</string>
+    <string name="layout_trans">Permatoma</string>
+    <string name="layout_trans_neon">Permatoma (Bandomoji)</string>
+    <string name="layout_high_contrast">Basic (Didelis kontrastas)</string>
+    <string name="voice_not_enabled_warning">Šioje versijoje įvestis balsu negalima.</string>
+    <string name="recorrect_warning">Anksčiau įvestiems žodžiams taisyti reikia „Android 2.3“ arba naujesnės versijos.</string>
+</resources>

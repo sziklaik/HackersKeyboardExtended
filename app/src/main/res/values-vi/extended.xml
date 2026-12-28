@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Cài đặt</string>
+    <string name="main_setup_configure_imes">Bật bàn phím</string>
+    <string name="main_setup_set_ime">Chọn bàn phím</string>
+    <string name="main_setup_get_dicts">Từ điển</string>
+    <string name="main_setup_test">Gõ thử</string>
+    <string name="title_version">Phiên bản</string>
+    <string name="build_official">Chính thức</string>
+    <string name="build_custom">Tùy chỉnh</string>
+    <string name="project_page">Trang dự án</string>
+    <string name="no_market_warning">Không mở được Google Play</string>
+    <string name="help_enable">Trong phần cài đặt của Android, hãy bật Hacker’s Keyboard, đọc và xác nhận cảnh báo rồi quay lại đây.</string>
+    <string name="help_choose">Chọn Hacker’s Keyboard trong danh sách.</string>
+    <string name="help_layouts">Chọn các bố cục bàn phím bạn muốn dùng. Vuốt ngang trên phím cách để chuyển đổi giữa các bố cục.</string>
+    <string name="help_dictionaries">Tìm từ điển miễn phí trên Google Play để nhận đề xuất từ khi gõ.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Cài đặt</string>
+    <string name="title_keyboard_view_settings">Giao diện bàn phím</string>
+    <string name="title_keyboard_height_portrait">Chiều cao khi xoay dọc</string>
+    <string name="title_keyboard_height_landscape">Chiều cao khi xoay ngang</string>
+    <string name="title_keyboard_mode_portrait">Bố cục khi xoay dọc</string>
+    <string name="title_keyboard_mode_landscape">Bố cục khi xoay ngang</string>
+    <string name="rows_four">4 hàng</string>
+    <string name="rows_five">5 hàng</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 hàng)</item>
+        <item>5 hàng · Thu gọn (chỉ dành cho QWERTY Mỹ)</item>
+        <item>Đầy đủ (5 hàng)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Đề xuất khi xoay ngang</string>
+    <string name="summary_suggestions_in_landscape_true">Giống khi xoay dọc</string>
+    <string name="summary_suggestions_in_landscape_false">Ẩn đề xuất</string>
+    <string name="pref_screen_view_title">Chủ đề và nhãn phím</string>
+    <string name="summary_view">Chủ đề, ký tự gợi ý và cỡ chữ</string>
+    <string name="title_hint_mode">Ký tự thay thế trên phím</string>
+    <string-array name="hint_modes">
+        <item>Ẩn tất cả</item>
+        <item>Chỉ dấu câu ASCII</item>
+        <item>Hiện tất cả</item>
+    </string-array>
+    <string name="title_label_scale">Cỡ chữ trên phím</string>
+    <string name="title_candidate_scale">Cỡ chữ của từ đề xuất</string>
+    <string name="title_top_row_scale">Chiều cao hàng trên cùng (bố cục 5 hàng)</string>
+    <string name="title_render_mode">Phương thức kết xuất</string>
+    <string name="render_mode_unavailable">Không thay đổi được trên thiết bị này</string>
+    <string-array name="render_mode_entries">
+        <item>Vẽ trực tiếp (tiết kiệm bộ nhớ)</item>
+        <item>Dùng bộ đệm phần mềm (mặc định)</item>
+        <item>Tăng tốc phần cứng (thử nghiệm)</item>
+    </string-array>
+    <string name="title_key_layout_options">Tùy chọn bố cục phím</string>
+    <string name="title_disable_web_tab">Tắt phím Tab</string>
+    <string name="summary_disable_web_tab">Dùng bố cục 4 hàng thông thường cả trong ô nhập văn bản trên web.</string>
+    <string name="title_key_behavior_settings">Hoạt động của phím</string>
+    <string name="title_caps_lock">Khi nhấn đúp vào Shift</string>
+    <string name="title_shift_lock_modifiers">Áp dụng khóa Shift cho các phím bổ trợ</string>
+    <string name="summary_shift_lock_modifiers_true">Bao gồm cả phím mũi tên</string>
+    <string name="summary_shift_lock_modifiers_false">Chỉ áp dụng cho phím thường</string>
+    <string name="pref_screen_feedback_title">Phản hồi khi nhấn phím</string>
+    <string name="summary_feedback">Âm thanh, rung và xem trước phím</string>
+    <string name="pref_screen_actions_title">Cử chỉ và phím</string>
+    <string name="summary_actions">Gán thao tác cho cử chỉ vuốt và phím vật lý</string>
+    <string name="title_ctrl_a_override">Chọn tất cả (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A đã bị tắt. Hãy dùng Ctrl+Alt+A hoặc thay đổi cài đặt.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Đã tắt</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Mã phím (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Bỏ qua khi nhấn riêng</item>
+        <item>Ctrl (Trái)</item>
+        <item>Ctrl (Phải)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Mã phím (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Bỏ qua khi nhấn riêng</item>
+        <item>Alt (Trái)</item>
+        <item>Alt (Phải)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Mã phím (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Bỏ qua khi nhấn riêng</item>
+        <item>Meta (Trái)</item>
+        <item>Meta (Phải)</item>
+    </string-array>
+    <string name="title_vertical_correction">Hiệu chỉnh điểm chạm theo chiều dọc</string>
+    <string name="title_touch_down">Nhập ngay khi chạm phím</string>
+    <string name="title_replacement">Cách thay ký tự gốc bằng ký tự khác</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Xóa rồi nhập</item>
+        <item>Chọn rồi thay thế</item>
+        <item>Thay thế văn bản đang soạn</item>
+    </string-array>
+    <string name="title_slide_keys">Khi trượt ngón tay qua các phím</string>
+    <string-array name="slide_keys_entries">
+        <item>Bỏ qua các phím khi trượt</item>
+        <item>Phím đầu tiên</item>
+        <item>Phím cuối cùng</item>
+        <item>Phím đầu và phím cuối</item>
+        <item>Tất cả các phím đã chạm</item>
+        <item>Trượt về giữa để xem các ký tự thay thế</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Nhấn giữ</string>
+    <string name="title_long_press_duration">Thời gian nhấn giữ</string>
+    <string name="title_suggested_punctuation">Dấu câu đề xuất</string>
+    <string name="title_popup_content">Ký tự trong cửa sổ bật lên</string>
+    <string-array name="popup_content_entries">
+        <item>Không bật cửa sổ</item>
+        <item>Tự động lặp lại thay vì bật cửa sổ</item>
+        <item>Chỉ ký tự thay thế  3 ⇒ ³, e ⇒ é</item>
+        <item>Thêm ký hiệu gõ bằng Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Thêm cả chữ hoa  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Thêm cả ký tự gốc của phím  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Cài đặt nhập liệu</string>
+    <string name="title_fullscreen_override">Soạn thảo toàn màn hình khi xoay ngang</string>
+    <string name="summary_fullscreen_override_true">Dùng chế độ xem thông thường</string>
+    <string name="summary_fullscreen_override_false">Hiển thị toàn màn hình trên thiết bị có màn hình nhỏ</string>
+    <string name="title_force_keyboard_on">Hiện bàn phím ảo</string>
+    <string name="summary_force_keyboard_on_true">Luôn hiện</string>
+    <string name="summary_force_keyboard_on_false">Chỉ khi không có bàn phím vật lý</string>
+    <string name="title_keyboard_notification">Thông báo thường trực</string>
+    <string name="summary_keyboard_notification_true">Nhấn vào thông báo để mở bàn phím</string>
+    <string name="summary_keyboard_notification_false">Không có thông báo</string>
+    <string name="title_application_category">Cài đặt riêng cho từng ứng dụng</string>
+    <string name="summary_connectbot_tab_hack_true">Chế độ tương thích</string>
+    <string name="summary_connectbot_tab_hack_false">Gửi tín hiệu nhấn phím Tab thông thường</string>
+    <string name="title_debugging">Gỡ lỗi</string>
+    <string name="title_input_connection_details">Chi tiết kết nối nhập liệu</string>
+    <string name="title_touch_pos">Vị trí chạm</string>
+    <string name="summary_touch_pos_true">Đánh dấu điểm chạm trên màn hình</string>
+    <string name="title_vibrate_len">Thời gian rung</string>
+    <string name="title_click_volume">Âm lượng khi nhấn phím</string>
+    <string name="title_click_method">Cách điều chỉnh âm lượng</string>
+    <string name="summary_touch_pos_false">Đã tắt</string>
+    <string-array name="click_method_entries">
+        <item>Mặc định của hệ thống</item>
+        <item>Âm lượng cố định</item>
+        <item>Theo âm lượng nội dung nghe nhìn</item>
+        <item>Điều chỉnh ngược với âm lượng nội dung nghe nhìn</item>
+    </string-array>
+    <string name="percent">phần trăm</string>
+    <string name="title_swipe_gestures">Cử chỉ vuốt (thử nghiệm)</string>
+    <string name="title_hardware_key_actions">Phím vật lý</string>
+    <string name="title_swipe_up">Vuốt lên</string>
+    <string name="title_swipe_down">Vuốt xuống</string>
+    <string name="title_swipe_left">Vuốt sang trái</string>
+    <string name="title_swipe_right">Vuốt sang phải</string>
+    <string name="title_vol_up">Phím tăng âm lượng</string>
+    <string name="title_vol_down">Phím giảm âm lượng</string>
+    <string-array name="swipe_action_entries">
+        <item>Không làm gì</item>
+        <item>Ẩn bàn phím</item>
+        <item>Hiện hoặc ẩn hàng phím bổ sung</item>
+        <item>@string/main_setup_settings</item>
+        <item>Hiện hoặc ẩn đề xuất</item>
+        <item>@string/voice_input</item>
+        <item>Chuyển bố cục</item>
+        <item>Tăng chiều cao</item>
+        <item>Giảm chiều cao</item>
+        <item>Ngôn ngữ trước</item>
+        <item>Ngôn ngữ tiếp theo</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Ký tự gợi ý màu sáng)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Ký tự gợi ý màu tối)</string>
+    <string name="layout_stone_bold">Stone (Đậm)</string>
+    <string name="layout_stone_normal">Stone (Thường)</string>
+    <string name="layout_trans">Trong suốt</string>
+    <string name="layout_trans_neon">Trong suốt (Thử nghiệm)</string>
+    <string name="layout_high_contrast">Basic (Độ tương phản cao)</string>
+    <string name="voice_not_enabled_warning">Phiên bản này không hỗ trợ nhập liệu bằng giọng nói.</string>
+    <string name="recorrect_warning">Cần có Android 2.3 trở lên để chỉnh sửa các từ đã nhập.</string>
+</resources>

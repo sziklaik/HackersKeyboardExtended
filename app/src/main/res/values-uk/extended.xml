@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Налаштування</string>
+    <string name="main_setup_configure_imes">Увімкнути клавіатуру</string>
+    <string name="main_setup_set_ime">Вибрати клавіатуру</string>
+    <string name="main_setup_get_dicts">Словники</string>
+    <string name="main_setup_test">Перевірка</string>
+    <string name="title_version">Версія</string>
+    <string name="build_official">Офіційна збірка</string>
+    <string name="build_custom">Власна збірка</string>
+    <string name="project_page">Сторінка проєкту</string>
+    <string name="no_market_warning">Не вдалося відкрити Google Play</string>
+    <string name="help_enable">Увімкніть Hacker’s Keyboard у налаштуваннях Android, підтвердьте вибір у вікні попередження й поверніться сюди.</string>
+    <string name="help_choose">Виберіть Hacker’s Keyboard зі списку.</string>
+    <string name="help_layouts">Позначте потрібні розкладки. Щоб перемикатися між ними, проведіть пальцем по клавіші пробілу.</string>
+    <string name="help_dictionaries">У Google Play можна завантажити безкоштовні словники для підказок під час введення.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Налаштування</string>
+    <string name="title_keyboard_view_settings">Вигляд клавіатури</string>
+    <string name="title_keyboard_height_portrait">Висота в книжковій орієнтації</string>
+    <string name="title_keyboard_height_landscape">Висота в альбомній орієнтації</string>
+    <string name="title_keyboard_mode_portrait">Розкладка в книжковій орієнтації</string>
+    <string name="title_keyboard_mode_landscape">Розкладка в альбомній орієнтації</string>
+    <string name="rows_four">4 ряди</string>
+    <string name="rows_five">5 рядів</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 ряди)</item>
+        <item>5 рядів · Компактна (лише QWERTY США)</item>
+        <item>Повна (5 рядів)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Підказки в альбомній орієнтації</string>
+    <string name="summary_suggestions_in_landscape_true">Як у книжковій орієнтації</string>
+    <string name="summary_suggestions_in_landscape_false">Сховати підказки</string>
+    <string name="pref_screen_view_title">Тема й написи</string>
+    <string name="summary_view">Тема, позначки та розмір тексту</string>
+    <string name="title_hint_mode">Додаткові символи на клавішах</string>
+    <string-array name="hint_modes">
+        <item>Сховати всі</item>
+        <item>Лише розділові знаки ASCII</item>
+        <item>Показати всі</item>
+    </string-array>
+    <string name="title_label_scale">Розмір написів на клавішах</string>
+    <string name="title_candidate_scale">Розмір тексту підказок</string>
+    <string name="title_top_row_scale">Висота верхнього ряду в розкладці на 5 рядів</string>
+    <string name="title_render_mode">Відтворення</string>
+    <string name="render_mode_unavailable">На цьому пристрої змінити не можна</string>
+    <string-array name="render_mode_entries">
+        <item>Безпосереднє (заощаджує пам’ять)</item>
+        <item>Програмна буферизація (за замовчуванням)</item>
+        <item>Апаратне прискорення (експериментальне)</item>
+    </string-array>
+    <string name="title_key_layout_options">Налаштування розкладки</string>
+    <string name="title_disable_web_tab">Вимкнути клавішу Tab</string>
+    <string name="summary_disable_web_tab">Використовувати звичайну чотирирядну розкладку також у полях введення на сайтах.</string>
+    <string name="title_key_behavior_settings">Дії клавіш</string>
+    <string name="title_caps_lock">Подвійне натискання Shift</string>
+    <string name="title_shift_lock_modifiers">Фіксація Shift для клавіш-модифікаторів</string>
+    <string name="summary_shift_lock_modifiers_true">Включно з клавішами зі стрілками</string>
+    <string name="summary_shift_lock_modifiers_false">Лише звичайні клавіші</string>
+    <string name="pref_screen_feedback_title">Відгук клавіш</string>
+    <string name="summary_feedback">Звук, вібрація та показ натиснутої клавіші</string>
+    <string name="pref_screen_actions_title">Жести й кнопки</string>
+    <string name="summary_actions">Призначення дій жестам і фізичним кнопкам</string>
+    <string name="title_ctrl_a_override">Вибрати все (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Комбінацію Ctrl+A вимкнено. Натисніть Ctrl+Alt+A або змініть налаштування.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Вимкнено</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Код клавіші (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ігнорувати натискання без інших клавіш</item>
+        <item>Ctrl (Лівий)</item>
+        <item>Ctrl (Правий)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Код клавіші (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ігнорувати натискання без інших клавіш</item>
+        <item>Alt (Лівий)</item>
+        <item>Alt (Правий)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Код клавіші (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ігнорувати натискання без інших клавіш</item>
+        <item>Meta (Лівий)</item>
+        <item>Meta (Правий)</item>
+    </string-array>
+    <string name="title_vertical_correction">Корекція точки дотику по вертикалі</string>
+    <string name="title_touch_down">Введення в момент дотику</string>
+    <string name="title_replacement">Заміна на додатковий символ</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Видалити й ввести заново</item>
+        <item>Виділити й замінити</item>
+        <item>Замінити ще не підтверджений текст</item>
+    </string-array>
+    <string name="title_slide_keys">Ковзання по клавішах</string>
+    <string-array name="slide_keys_entries">
+        <item>Ігнорувати клавіші під час ковзання</item>
+        <item>Перша клавіша</item>
+        <item>Остання клавіша</item>
+        <item>Перша й остання клавіші</item>
+        <item>Усі клавіші, яких торкнулися</item>
+        <item>Провести до центру, щоб вибрати символ</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Тривале натискання</string>
+    <string name="title_long_press_duration">Тривалість утримання</string>
+    <string name="title_suggested_punctuation">Пропоновані розділові знаки</string>
+    <string name="title_popup_content">Символи у спливному вікні</string>
+    <string-array name="popup_content_entries">
+        <item>Без спливного вікна</item>
+        <item>Автоповтор замість вікна</item>
+        <item>Лише додаткові символи  3 ⇒ ³, e ⇒ é</item>
+        <item>Додати символи з Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Додати також великі літери  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Додати й сам символ клавіші  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Налаштування введення</string>
+    <string name="title_fullscreen_override">Повноекранний редактор в альбомній орієнтації</string>
+    <string name="summary_fullscreen_override_true">Звичайний вигляд</string>
+    <string name="summary_fullscreen_override_false">На весь екран на малих пристроях</string>
+    <string name="title_force_keyboard_on">Показувати екранну клавіатуру</string>
+    <string name="summary_force_keyboard_on_true">Завжди</string>
+    <string name="summary_force_keyboard_on_false">Лише за відсутності фізичної клавіатури</string>
+    <string name="title_keyboard_notification">Постійне сповіщення</string>
+    <string name="summary_keyboard_notification_true">Торкніться сповіщення, щоб відкрити клавіатуру</string>
+    <string name="summary_keyboard_notification_false">Без сповіщення</string>
+    <string name="title_application_category">Налаштування окремих додатків</string>
+    <string name="summary_connectbot_tab_hack_true">Режим сумісності</string>
+    <string name="summary_connectbot_tab_hack_false">Надсилати звичайне натискання Tab</string>
+    <string name="title_debugging">Налагодження</string>
+    <string name="title_input_connection_details">Дані про підключення до поля введення</string>
+    <string name="title_touch_pos">Координати дотику</string>
+    <string name="summary_touch_pos_true">Позначати дотики на екрані</string>
+    <string name="title_vibrate_len">Тривалість вібрації</string>
+    <string name="title_click_volume">Гучність звуку клавіш</string>
+    <string name="title_click_method">Керування гучністю</string>
+    <string name="summary_touch_pos_false">Вимкнено</string>
+    <string-array name="click_method_entries">
+        <item>Як у системі</item>
+        <item>Стала гучність</item>
+        <item>Разом із гучністю медіа</item>
+        <item>Що гучніше медіа, то тихіші клавіші</item>
+    </string-array>
+    <string name="percent">відсотків</string>
+    <string name="title_swipe_gestures">Жести проведення (експериментальні)</string>
+    <string name="title_hardware_key_actions">Фізичні кнопки</string>
+    <string name="title_swipe_up">Проведення вгору</string>
+    <string name="title_swipe_down">Проведення вниз</string>
+    <string name="title_swipe_left">Проведення ліворуч</string>
+    <string name="title_swipe_right">Проведення праворуч</string>
+    <string name="title_vol_up">Збільшення гучності</string>
+    <string name="title_vol_down">Зменшення гучності</string>
+    <string-array name="swipe_action_entries">
+        <item>Без дії</item>
+        <item>Сховати клавіатуру</item>
+        <item>Показати або сховати додатковий ряд</item>
+        <item>@string/main_setup_settings</item>
+        <item>Показати або сховати підказки</item>
+        <item>@string/voice_input</item>
+        <item>Змінити розкладку</item>
+        <item>Збільшити висоту</item>
+        <item>Зменшити висоту</item>
+        <item>Попередня мова</item>
+        <item>Наступна мова</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Світлі позначки)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Темні позначки)</string>
+    <string name="layout_stone_bold">Stone (Напівжирний)</string>
+    <string name="layout_stone_normal">Stone (Звичайний)</string>
+    <string name="layout_trans">Прозора</string>
+    <string name="layout_trans_neon">Прозора (Експериментальна)</string>
+    <string name="layout_high_contrast">Basic (Висока контрастність)</string>
+    <string name="voice_not_enabled_warning">У цій версії голосове введення недоступне.</string>
+    <string name="recorrect_warning">Для виправлення попередніх слів потрібен Android 2.3 або новіший.</string>
+</resources>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">הגדרות</string>
+    <string name="main_setup_configure_imes">הפעלת המקלדת</string>
+    <string name="main_setup_set_ime">בחירת מקלדת</string>
+    <string name="main_setup_get_dicts">מילונים</string>
+    <string name="main_setup_test">ניסיון הקלדה</string>
+    <string name="title_version">גרסה</string>
+    <string name="build_official">רשמית</string>
+    <string name="build_custom">מותאמת אישית</string>
+    <string name="project_page">דף הפרויקט</string>
+    <string name="no_market_warning">לא ניתן לפתוח את Google Play</string>
+    <string name="help_enable">בהגדרות Android יש להפעיל את Hacker’s Keyboard, לאשר את הודעת האזהרה ולחזור לכאן.</string>
+    <string name="help_choose">יש לבחור את Hacker’s Keyboard מהרשימה.</string>
+    <string name="help_layouts">כאן בוחרים את פריסות המקלדת. כדי לעבור ביניהן, מחליקים ימינה או שמאלה על מקש הרווח.</string>
+    <string name="help_dictionaries">ב‑Google Play אפשר למצוא מילונים בחינם להצעת מילים בזמן ההקלדה.</string>
+    <string name="english_ime_settings">‎Hacker’s Keyboard‎ – הגדרות</string>
+    <string name="title_keyboard_view_settings">מראה המקלדת</string>
+    <string name="title_keyboard_height_portrait">גובה בתצוגה לאורך</string>
+    <string name="title_keyboard_height_landscape">גובה בתצוגה לרוחב</string>
+    <string name="title_keyboard_mode_portrait">פריסה בתצוגה לאורך</string>
+    <string name="title_keyboard_mode_landscape">פריסה בתצוגה לרוחב</string>
+    <string name="rows_four">4 שורות</string>
+    <string name="rows_five">5 שורות</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 שורות)</item>
+        <item>5 שורות · קומפקטית (רק לפריסת QWERTY אמריקאית)</item>
+        <item>מלאה (5 שורות)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">הצעות בתצוגה לרוחב</string>
+    <string name="summary_suggestions_in_landscape_true">כמו בתצוגה לאורך</string>
+    <string name="summary_suggestions_in_landscape_false">הסתרת הצעות</string>
+    <string name="pref_screen_view_title">עיצוב וכיתוב על המקשים</string>
+    <string name="summary_view">ערכת נושא, תווי עזר וגודל טקסט</string>
+    <string name="title_hint_mode">תווים חלופיים על המקשים</string>
+    <string-array name="hint_modes">
+        <item>הסתרת הכול</item>
+        <item>סימני פיסוק של ASCII בלבד</item>
+        <item>הצגת הכול</item>
+    </string-array>
+    <string name="title_label_scale">גודל הכיתוב על המקשים</string>
+    <string name="title_candidate_scale">גודל הטקסט בהצעות</string>
+    <string name="title_top_row_scale">גובה השורה העליונה בפריסה של 5 שורות</string>
+    <string name="title_render_mode">שיטת העיבוד הגרפי</string>
+    <string name="render_mode_unavailable">אין אפשרות לשנות במכשיר הזה</string>
+    <string-array name="render_mode_entries">
+        <item>ציור ישיר (חוסך בזיכרון)</item>
+        <item>אגירה בתוכנה (ברירת מחדל)</item>
+        <item>האצת חומרה (ניסיוני)</item>
+    </string-array>
+    <string name="title_key_layout_options">אפשרויות פריסת המקשים</string>
+    <string name="title_disable_web_tab">השבתת מקש Tab</string>
+    <string name="summary_disable_web_tab">שימוש בפריסה הרגילה של 4 שורות גם בשדות טקסט בדפי אינטרנט.</string>
+    <string name="title_key_behavior_settings">פעולת המקשים</string>
+    <string name="title_caps_lock">הקשה כפולה על Shift</string>
+    <string name="title_shift_lock_modifiers">החלת נעילת Shift על מקשי צירוף</string>
+    <string name="summary_shift_lock_modifiers_true">כולל מקשי החיצים</string>
+    <string name="summary_shift_lock_modifiers_false">מקשים רגילים בלבד</string>
+    <string name="pref_screen_feedback_title">משוב בהקלדה</string>
+    <string name="summary_feedback">צליל, רטט ותצוגה מקדימה של המקש</string>
+    <string name="pref_screen_actions_title">תנועות ומקשים</string>
+    <string name="summary_actions">הקצאת פעולות לתנועות החלקה וללחצנים במכשיר</string>
+    <string name="title_ctrl_a_override">בחירת הכול (‎Ctrl+A‎)</string>
+    <string name="toast_ctrl_a_override_info">קיצור המקשים Ctrl+A מושבת. אפשר להשתמש ב‑Ctrl+Alt+A או לשנות את ההגדרות.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>‎Ctrl+Alt+A‎</item>
+        <item>מושבת</item>
+        <item>‎Ctrl+A‎</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">קוד מקש (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>התעלמות מלחיצה על המקש לבדו</item>
+        <item>Ctrl (שמאלי)</item>
+        <item>Ctrl (ימני)</item>
+    </string-array>
+    <string name="title_chording_alt_key">קוד מקש (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>התעלמות מלחיצה על המקש לבדו</item>
+        <item>Alt (שמאלי)</item>
+        <item>Alt (ימני)</item>
+    </string-array>
+    <string name="title_chording_meta_key">קוד מקש (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>התעלמות מלחיצה על המקש לבדו</item>
+        <item>Meta (שמאלי)</item>
+        <item>Meta (ימני)</item>
+    </string-array>
+    <string name="title_vertical_correction">תיקון אנכי של מיקום המגע</string>
+    <string name="title_touch_down">הקלדה מיד עם הנגיעה במקש</string>
+    <string name="title_replacement">שיטת החלפה בתו חלופי</string>
+    <string-array name="popup_replace_method_entries">
+        <item>מחיקה ואז הקלדה</item>
+        <item>בחירה ואז החלפה</item>
+        <item>החלפת הטקסט שעדיין בעריכה</item>
+    </string-array>
+    <string name="title_slide_keys">החלקה על פני מקשים</string>
+    <string-array name="slide_keys_entries">
+        <item>התעלמות ממקשים בזמן ההחלקה</item>
+        <item>המקש הראשון</item>
+        <item>המקש האחרון</item>
+        <item>המקש הראשון והאחרון</item>
+        <item>כל המקשים שנגעת בהם</item>
+        <item>החלקה לכיוון המרכז להצגת תווים חלופיים</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">לחיצה ארוכה</string>
+    <string name="title_long_press_duration">משך הלחיצה הנדרש</string>
+    <string name="title_suggested_punctuation">סימני פיסוק מוצעים</string>
+    <string name="title_popup_content">תווים בחלון הקופץ</string>
+    <string-array name="popup_content_entries">
+        <item>ללא חלון קופץ</item>
+        <item>חזרה אוטומטית במקום חלון קופץ</item>
+        <item>תווים חלופיים בלבד  ‎3 ⇒ ³, e ⇒ é‎</item>
+        <item>כולל סימנים שמקלידים עם Shift  ‎3 ⇒ #³, e ⇒ é‎</item>
+        <item>כולל גם אותיות רישיות  ‎3 ⇒ #³, e ⇒ Eé‎</item>
+        <item>כולל גם את התו שעל המקש  ‎3 ⇒ 3#³, e ⇒ eEé‎</item>
+    </string-array>
+    <string name="title_input_mode_settings">הגדרות קלט</string>
+    <string name="title_fullscreen_override">עורך במסך מלא בתצוגה לרוחב</string>
+    <string name="summary_fullscreen_override_true">תצוגה רגילה</string>
+    <string name="summary_fullscreen_override_false">מסך מלא במסכים קטנים</string>
+    <string name="title_force_keyboard_on">הצגת מקלדת במסך</string>
+    <string name="summary_force_keyboard_on_true">תמיד</string>
+    <string name="summary_force_keyboard_on_false">רק כשלא מחוברת מקלדת פיזית</string>
+    <string name="title_keyboard_notification">התראה קבועה</string>
+    <string name="summary_keyboard_notification_true">הקשה על ההתראה תפתח את המקלדת</string>
+    <string name="summary_keyboard_notification_false">ללא התראה</string>
+    <string name="title_application_category">הגדרות לפי אפליקציה</string>
+    <string name="summary_connectbot_tab_hack_true">מצב תאימות</string>
+    <string name="summary_connectbot_tab_hack_false">שליחת הקשה רגילה על Tab</string>
+    <string name="title_debugging">ניפוי באגים</string>
+    <string name="title_input_connection_details">פרטי חיבור הקלט</string>
+    <string name="title_touch_pos">מיקום המגע</string>
+    <string name="summary_touch_pos_true">סימון נקודות המגע במסך</string>
+    <string name="title_vibrate_len">משך הרטט</string>
+    <string name="title_click_volume">עוצמת צליל המקשים</string>
+    <string name="title_click_method">בקרת עוצמת הקול</string>
+    <string name="summary_touch_pos_false">מושבת</string>
+    <string-array name="click_method_entries">
+        <item>ברירת המחדל של המערכת</item>
+        <item>עוצמה קבועה</item>
+        <item>בהתאם לעוצמת המדיה</item>
+        <item>ביחס הפוך לעוצמת המדיה</item>
+    </string-array>
+    <string name="percent">אחוזים</string>
+    <string name="title_swipe_gestures">תנועות החלקה (ניסיוני)</string>
+    <string name="title_hardware_key_actions">לחצני המכשיר</string>
+    <string name="title_swipe_up">החלקה למעלה</string>
+    <string name="title_swipe_down">החלקה למטה</string>
+    <string name="title_swipe_left">החלקה שמאלה</string>
+    <string name="title_swipe_right">החלקה ימינה</string>
+    <string name="title_vol_up">לחצן הגברת עוצמת הקול</string>
+    <string name="title_vol_down">לחצן החלשת עוצמת הקול</string>
+    <string-array name="swipe_action_entries">
+        <item>ללא פעולה</item>
+        <item>הסתרת המקלדת</item>
+        <item>הצגה או הסתרה של שורה נוספת</item>
+        <item>@string/main_setup_settings</item>
+        <item>הצגה או הסתרה של הצעות</item>
+        <item>@string/voice_input</item>
+        <item>החלפת פריסה</item>
+        <item>הגדלת גובה המקלדת</item>
+        <item>הקטנת גובה המקלדת</item>
+        <item>השפה הקודמת</item>
+        <item>השפה הבאה</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (תווי עזר בהירים)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (תווי עזר כהים)</string>
+    <string name="layout_stone_bold">Stone (מודגש)</string>
+    <string name="layout_stone_normal">Stone (רגיל)</string>
+    <string name="layout_trans">שקוף</string>
+    <string name="layout_trans_neon">שקוף (ניסיוני)</string>
+    <string name="layout_high_contrast">Basic (ניגודיות גבוהה)</string>
+    <string name="voice_not_enabled_warning">קלט קולי אינו זמין בגרסה הזו.</string>
+    <string name="recorrect_warning">לעריכת מילים קודמות נדרשת מערכת Android 2.3 ומעלה.</string>
+</resources>

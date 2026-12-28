@@ -59,7 +59,7 @@
         </activity>
             
         <activity android:name="PrefScreenView" android:theme="@android:style/Theme.Holo"
-                android:label="@string/pref_screen_actions_title">
+                android:label="@string/pref_screen_view_title">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <action android:name="org.pocketworkstation.pckeyboard.PREFS_VIEW"/>

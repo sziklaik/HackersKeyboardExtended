@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Inställningar</string>
+    <string name="main_setup_configure_imes">Aktivera tangentbord</string>
+    <string name="main_setup_set_ime">Välj tangentbord</string>
+    <string name="main_setup_get_dicts">Ordlistor</string>
+    <string name="main_setup_test">Test</string>
+    <string name="title_version">Version</string>
+    <string name="build_official">Officiell</string>
+    <string name="build_custom">Anpassad</string>
+    <string name="project_page">Projektsida</string>
+    <string name="no_market_warning">Det gick inte att öppna Google Play.</string>
+    <string name="help_enable">Aktivera Hacker’s Keyboard i Androids inställningar, bekräfta varningen och återvänd hit.</string>
+    <string name="help_choose">Välj Hacker’s Keyboard i listan.</string>
+    <string name="help_layouts">Välj de layouter du vill använda. Svep över mellanslagstangenten för att växla mellan dem.</string>
+    <string name="help_dictionaries">På Google Play hittar du kostnadsfria ordlistor för ordförslag.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Inställningar</string>
+    <string name="title_keyboard_view_settings">Tangentbordets utseende</string>
+    <string name="title_keyboard_height_portrait">Höjd i stående läge</string>
+    <string name="title_keyboard_height_landscape">Höjd i liggande läge</string>
+    <string name="title_keyboard_mode_portrait">Layout i stående läge</string>
+    <string name="title_keyboard_mode_landscape">Layout i liggande läge</string>
+    <string name="rows_four">4 rader</string>
+    <string name="rows_five">5 rader</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 rader)</item>
+        <item>5 rader · Kompakt (endast US-QWERTY)</item>
+        <item>Fullständig (5 rader)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Förslag i liggande läge</string>
+    <string name="summary_suggestions_in_landscape_true">Som i stående läge</string>
+    <string name="summary_suggestions_in_landscape_false">Dölj förslag</string>
+    <string name="pref_screen_view_title">Tema och tangenttext</string>
+    <string name="summary_view">Tema, extratecken och textstorlek</string>
+    <string name="title_hint_mode">Extratecken på tangenterna</string>
+    <string-array name="hint_modes">
+        <item>Dölj alla</item>
+        <item>Endast ASCII-skiljetecken</item>
+        <item>Visa alla</item>
+    </string-array>
+    <string name="title_label_scale">Textstorlek på tangenterna</string>
+    <string name="title_candidate_scale">Textstorlek för förslag</string>
+    <string name="title_top_row_scale">Översta radens höjd vid 5 rader</string>
+    <string name="title_render_mode">Ritmetod</string>
+    <string name="render_mode_unavailable">Kan inte ändras på den här enheten</string>
+    <string-array name="render_mode_entries">
+        <item>Direkt (sparar minne)</item>
+        <item>Programvarubuffert (standard)</item>
+        <item>Maskinvaruacceleration (experimentell)</item>
+    </string-array>
+    <string name="title_key_layout_options">Tangentlayout</string>
+    <string name="title_disable_web_tab">Inaktivera tabbtangenten</string>
+    <string name="summary_disable_web_tab">Använd den vanliga layouten med 4 rader även i textfält på webben.</string>
+    <string name="title_key_behavior_settings">Tangentfunktioner</string>
+    <string name="title_caps_lock">Dubbeltryck på Skift</string>
+    <string name="title_shift_lock_modifiers">Skiftlås för specialtangenter</string>
+    <string name="summary_shift_lock_modifiers_true">Även piltangenter</string>
+    <string name="summary_shift_lock_modifiers_false">Endast vanliga tangenter</string>
+    <string name="pref_screen_feedback_title">Återkoppling vid tangenttryck</string>
+    <string name="summary_feedback">Ljud, vibration och förhandsvisning av tangenter</string>
+    <string name="pref_screen_actions_title">Gester och knappar</string>
+    <string name="summary_actions">Välj åtgärder för svep och fysiska knappar</string>
+    <string name="title_ctrl_a_override">Markera allt (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A är inaktiverat. Använd Ctrl+Alt+A eller ändra inställningarna.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Av</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Tangentkod (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ignorera när tangenten trycks ned ensam</item>
+        <item>Ctrl (Vänster)</item>
+        <item>Ctrl (Höger)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Tangentkod (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ignorera när tangenten trycks ned ensam</item>
+        <item>Alt (Vänster)</item>
+        <item>Alt (Höger)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Tangentkod (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ignorera när tangenten trycks ned ensam</item>
+        <item>Meta (Vänster)</item>
+        <item>Meta (Höger)</item>
+    </string-array>
+    <string name="title_vertical_correction">Justera tryckpunkten i höjdled</string>
+    <string name="title_touch_down">Skriv direkt vid beröring</string>
+    <string name="title_replacement">Ersätt med alternativt tecken</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Radera och skriv nytt tecken</item>
+        <item>Markera och ersätt</item>
+        <item>Ersätt text som ännu inte bekräftats</item>
+    </string-array>
+    <string name="title_slide_keys">Dra över tangenterna</string>
+    <string-array name="slide_keys_entries">
+        <item>Ignorera tangenter medan fingret glider</item>
+        <item>Första tangenten</item>
+        <item>Sista tangenten</item>
+        <item>Första och sista tangenten</item>
+        <item>Alla berörda tangenter</item>
+        <item>Dra mot mitten för att visa fler tecken</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Långt tryck</string>
+    <string name="title_long_press_duration">Tid för långt tryck</string>
+    <string name="title_suggested_punctuation">Föreslagna skiljetecken</string>
+    <string name="title_popup_content">Tecken i popupmenyn</string>
+    <string-array name="popup_content_entries">
+        <item>Ingen popupmeny</item>
+        <item>Upprepa automatiskt i stället</item>
+        <item>Endast alternativa tecken  3 ⇒ ³, e ⇒ é</item>
+        <item>Ta med symboler som nås med Skift  3 ⇒ #³, e ⇒ é</item>
+        <item>Även versaler  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Även tangentens eget tecken  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Inmatningsinställningar</string>
+    <string name="title_fullscreen_override">Helskärmsredigering i liggande läge</string>
+    <string name="summary_fullscreen_override_true">Använd normal vy</string>
+    <string name="summary_fullscreen_override_false">Helskärmsläge på små skärmar</string>
+    <string name="title_force_keyboard_on">Visa skärmtangentbord</string>
+    <string name="summary_force_keyboard_on_true">Alltid</string>
+    <string name="summary_force_keyboard_on_false">Endast utan fysiskt tangentbord</string>
+    <string name="title_keyboard_notification">Fast avisering</string>
+    <string name="summary_keyboard_notification_true">Tryck på aviseringen för att öppna tangentbordet</string>
+    <string name="summary_keyboard_notification_false">Ingen avisering</string>
+    <string name="title_application_category">Inställningar för enskilda appar</string>
+    <string name="summary_connectbot_tab_hack_true">Kompatibilitetsläge</string>
+    <string name="summary_connectbot_tab_hack_false">Skicka ett vanligt tryck på Tab</string>
+    <string name="title_debugging">Felsökning</string>
+    <string name="title_input_connection_details">Information om inmatningsanslutningen</string>
+    <string name="title_touch_pos">Tryckpunkt</string>
+    <string name="summary_touch_pos_true">Markera tryck på skärmen</string>
+    <string name="title_vibrate_len">Vibrationslängd</string>
+    <string name="title_click_volume">Volym för tangentljud</string>
+    <string name="title_click_method">Volymkontroll</string>
+    <string name="summary_touch_pos_false">Av</string>
+    <string-array name="click_method_entries">
+        <item>Systemstandard</item>
+        <item>Fast volym</item>
+        <item>Följ medievolymen</item>
+        <item>Omvänt mot medievolymen</item>
+    </string-array>
+    <string name="percent">procent</string>
+    <string name="title_swipe_gestures">Svepgester (experimentella)</string>
+    <string name="title_hardware_key_actions">Fysiska knappar</string>
+    <string name="title_swipe_up">Svep uppåt</string>
+    <string name="title_swipe_down">Svep nedåt</string>
+    <string name="title_swipe_left">Svep åt vänster</string>
+    <string name="title_swipe_right">Svep åt höger</string>
+    <string name="title_vol_up">Höj volymen</string>
+    <string name="title_vol_down">Sänk volymen</string>
+    <string-array name="swipe_action_entries">
+        <item>Ingen åtgärd</item>
+        <item>Dölj tangentbordet</item>
+        <item>Visa eller dölj extra rad</item>
+        <item>@string/main_setup_settings</item>
+        <item>Visa eller dölj förslag</item>
+        <item>@string/voice_input</item>
+        <item>Byt layout</item>
+        <item>Öka höjden</item>
+        <item>Minska höjden</item>
+        <item>Föregående språk</item>
+        <item>Nästa språk</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Ljusa extratecken)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Mörka extratecken)</string>
+    <string name="layout_stone_bold">Stone (Fet)</string>
+    <string name="layout_stone_normal">Stone (Normal)</string>
+    <string name="layout_trans">Genomskinlig</string>
+    <string name="layout_trans_neon">Genomskinlig (Experimentell)</string>
+    <string name="layout_high_contrast">Basic (Hög kontrast)</string>
+    <string name="voice_not_enabled_warning">Röstinmatning är inte tillgänglig i den här versionen.</string>
+    <string name="recorrect_warning">För att redigera tidigare ord krävs Android 2.3 eller senare.</string>
+</resources>

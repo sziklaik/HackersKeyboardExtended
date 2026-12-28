@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">设置</string>
+    <string name="main_setup_configure_imes">启用键盘</string>
+    <string name="main_setup_set_ime">选择键盘</string>
+    <string name="main_setup_get_dicts">词典</string>
+    <string name="main_setup_test">试用</string>
+    <string name="title_version">版本</string>
+    <string name="build_official">官方版</string>
+    <string name="build_custom">自定义版</string>
+    <string name="project_page">项目主页</string>
+    <string name="no_market_warning">无法打开 Google Play</string>
+    <string name="help_enable">在 Android 设置中启用 Hacker’s Keyboard，阅读并确认警告后返回此处。</string>
+    <string name="help_choose">从列表中选择 Hacker’s Keyboard。</string>
+    <string name="help_layouts">选择要使用的键盘布局。在空格键上左右滑动即可切换布局。</string>
+    <string name="help_dictionaries">在 Google Play 中查找免费词典，以获取输入建议。</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – 设置</string>
+    <string name="title_keyboard_view_settings">键盘外观</string>
+    <string name="title_keyboard_height_portrait">竖屏高度</string>
+    <string name="title_keyboard_height_landscape">横屏高度</string>
+    <string name="title_keyboard_mode_portrait">竖屏布局</string>
+    <string name="title_keyboard_mode_landscape">横屏布局</string>
+    <string name="rows_four">4 行</string>
+    <string name="rows_five">5 行</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread（4 行）</item>
+        <item>5 行 · 紧凑型（仅限美式 QWERTY）</item>
+        <item>完整型（5 行）</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">横屏时的候选词</string>
+    <string name="summary_suggestions_in_landscape_true">与竖屏相同</string>
+    <string name="summary_suggestions_in_landscape_false">隐藏候选词</string>
+    <string name="pref_screen_view_title">主题和键面文字</string>
+    <string name="summary_view">主题、字符提示和字号</string>
+    <string name="title_hint_mode">键面上的备选字符</string>
+    <string-array name="hint_modes">
+        <item>全部隐藏</item>
+        <item>仅显示 ASCII 标点</item>
+        <item>全部显示</item>
+    </string-array>
+    <string name="title_label_scale">按键字号</string>
+    <string name="title_candidate_scale">候选词字号</string>
+    <string name="title_top_row_scale">首行高度（5 行布局）</string>
+    <string name="title_render_mode">绘制方式</string>
+    <string name="render_mode_unavailable">此设备不支持更改</string>
+    <string-array name="render_mode_entries">
+        <item>直接绘制（节省内存）</item>
+        <item>软件缓冲（默认）</item>
+        <item>硬件加速（实验性）</item>
+    </string-array>
+    <string name="title_key_layout_options">按键布局选项</string>
+    <string name="title_disable_web_tab">停用 Tab 键</string>
+    <string name="summary_disable_web_tab">网页输入框也使用常规的 4 行布局。</string>
+    <string name="title_key_behavior_settings">按键行为</string>
+    <string name="title_caps_lock">双击 Shift 键</string>
+    <string name="title_shift_lock_modifiers">将 Shift 锁定应用于修饰键</string>
+    <string name="summary_shift_lock_modifiers_true">包括方向键</string>
+    <string name="summary_shift_lock_modifiers_false">仅限普通按键</string>
+    <string name="pref_screen_feedback_title">按键反馈</string>
+    <string name="summary_feedback">声音、振动和按键预览</string>
+    <string name="pref_screen_actions_title">手势和按键</string>
+    <string name="summary_actions">为滑动手势和实体按键分配操作</string>
+    <string name="title_ctrl_a_override">全选（Ctrl+A）</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A 已停用。请使用 Ctrl+Alt+A 或更改设置。</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>已停用</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">键码（Ctrl）</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>单独按下时忽略</item>
+        <item>Ctrl（左侧）</item>
+        <item>Ctrl（右侧）</item>
+    </string-array>
+    <string name="title_chording_alt_key">键码（Alt）</string>
+    <string-array name="chording_alt_key_entries">
+        <item>单独按下时忽略</item>
+        <item>Alt（左侧）</item>
+        <item>Alt（右侧）</item>
+    </string-array>
+    <string name="title_chording_meta_key">键码（Meta）</string>
+    <string-array name="chording_meta_key_entries">
+        <item>单独按下时忽略</item>
+        <item>Meta（左侧）</item>
+        <item>Meta（右侧）</item>
+    </string-array>
+    <string name="title_vertical_correction">触点垂直校正</string>
+    <string name="title_touch_down">触碰按键时立即输入</string>
+    <string name="title_replacement">备选字符替换方式</string>
+    <string-array name="popup_replace_method_entries">
+        <item>先删除再输入</item>
+        <item>先选中再替换</item>
+        <item>替换尚未提交的文字</item>
+    </string-array>
+    <string name="title_slide_keys">手指滑过按键时</string>
+    <string-array name="slide_keys_entries">
+        <item>忽略滑过的按键</item>
+        <item>仅输入第一个键</item>
+        <item>仅输入最后一个键</item>
+        <item>输入首尾两个键</item>
+        <item>输入所有触及的键</item>
+        <item>向键盘中间滑动以显示备选字符</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">长按</string>
+    <string name="title_long_press_duration">长按时长</string>
+    <string name="title_suggested_punctuation">建议的标点符号</string>
+    <string name="title_popup_content">弹窗中的字符</string>
+    <string-array name="popup_content_entries">
+        <item>不显示弹窗</item>
+        <item>改为自动重复输入</item>
+        <item>仅显示备选字符  3 ⇒ ³, e ⇒ é</item>
+        <item>包含按住 Shift 时可输入的符号  3 ⇒ #³, e ⇒ é</item>
+        <item>再加上大写字母  3 ⇒ #³, e ⇒ Eé</item>
+        <item>再加上按键本身的字符  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">输入设置</string>
+    <string name="title_fullscreen_override">横屏全屏编辑</string>
+    <string name="summary_fullscreen_override_true">使用普通视图</string>
+    <string name="summary_fullscreen_override_false">在小屏幕上全屏显示</string>
+    <string name="title_force_keyboard_on">显示屏幕键盘</string>
+    <string name="summary_force_keyboard_on_true">始终显示</string>
+    <string name="summary_force_keyboard_on_false">仅在未连接实体键盘时显示</string>
+    <string name="title_keyboard_notification">常驻通知</string>
+    <string name="summary_keyboard_notification_true">点按通知即可打开键盘</string>
+    <string name="summary_keyboard_notification_false">不显示通知</string>
+    <string name="title_application_category">特定应用设置</string>
+    <string name="summary_connectbot_tab_hack_true">兼容模式</string>
+    <string name="summary_connectbot_tab_hack_false">发送标准 Tab 键事件</string>
+    <string name="title_debugging">调试</string>
+    <string name="title_input_connection_details">输入连接详情</string>
+    <string name="title_touch_pos">触点位置</string>
+    <string name="summary_touch_pos_true">在屏幕上标记触点</string>
+    <string name="title_vibrate_len">振动时长</string>
+    <string name="title_click_volume">按键音量</string>
+    <string name="title_click_method">音量控制方式</string>
+    <string name="summary_touch_pos_false">已停用</string>
+    <string-array name="click_method_entries">
+        <item>系统默认</item>
+        <item>固定音量</item>
+        <item>跟随媒体音量</item>
+        <item>与媒体音量反向调节</item>
+    </string-array>
+    <string name="percent">百分比</string>
+    <string name="title_swipe_gestures">滑动手势（实验性）</string>
+    <string name="title_hardware_key_actions">实体按键</string>
+    <string name="title_swipe_up">上滑</string>
+    <string name="title_swipe_down">下滑</string>
+    <string name="title_swipe_left">左滑</string>
+    <string name="title_swipe_right">右滑</string>
+    <string name="title_vol_up">音量加键</string>
+    <string name="title_vol_down">音量减键</string>
+    <string-array name="swipe_action_entries">
+        <item>无操作</item>
+        <item>隐藏键盘</item>
+        <item>显示或隐藏扩展行</item>
+        <item>@string/main_setup_settings</item>
+        <item>显示或隐藏候选词</item>
+        <item>@string/voice_input</item>
+        <item>切换键盘布局</item>
+        <item>增大键盘高度</item>
+        <item>减小键盘高度</item>
+        <item>上一种语言</item>
+        <item>下一种语言</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich（浅色提示）</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich（深色提示）</string>
+    <string name="layout_stone_bold">Stone（粗体）</string>
+    <string name="layout_stone_normal">Stone（常规）</string>
+    <string name="layout_trans">透明</string>
+    <string name="layout_trans_neon">透明（实验性）</string>
+    <string name="layout_high_contrast">Basic（高对比度）</string>
+    <string name="voice_not_enabled_warning">此版本不支持语音输入。</string>
+    <string name="recorrect_warning">修改之前输入的词需要 Android 2.3 或更高版本。</string>
+</resources>

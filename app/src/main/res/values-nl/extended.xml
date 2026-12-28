@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Instellingen</string>
+    <string name="main_setup_configure_imes">Toetsenbord inschakelen</string>
+    <string name="main_setup_set_ime">Toetsenbord kiezen</string>
+    <string name="main_setup_get_dicts">Woordenboeken</string>
+    <string name="main_setup_test">Test</string>
+    <string name="title_version">Versie</string>
+    <string name="build_official">Officieel</string>
+    <string name="build_custom">Aangepast</string>
+    <string name="project_page">Projectpagina</string>
+    <string name="no_market_warning">Kan Google Play niet openen.</string>
+    <string name="help_enable">Schakel Hacker’s Keyboard in de Android-instellingen in, bevestig de waarschuwing en ga terug naar dit scherm.</string>
+    <string name="help_choose">Kies Hacker’s Keyboard in de lijst.</string>
+    <string name="help_layouts">Kies je toetsenbordindelingen. Veeg over de spatiebalk om van indeling te wisselen.</string>
+    <string name="help_dictionaries">Op Google Play vind je gratis woordenboeken voor woordsuggesties.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Instellingen</string>
+    <string name="title_keyboard_view_settings">Uiterlijk van het toetsenbord</string>
+    <string name="title_keyboard_height_portrait">Hoogte in staande stand</string>
+    <string name="title_keyboard_height_landscape">Hoogte in liggende stand</string>
+    <string name="title_keyboard_mode_portrait">Indeling in staande stand</string>
+    <string name="title_keyboard_mode_landscape">Indeling in liggende stand</string>
+    <string name="rows_four">4 rijen</string>
+    <string name="rows_five">5 rijen</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 rijen)</item>
+        <item>5 rijen · Compact (alleen VS-QWERTY)</item>
+        <item>Volledig (5 rijen)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Suggesties in liggende stand</string>
+    <string name="summary_suggestions_in_landscape_true">Zoals in staande stand</string>
+    <string name="summary_suggestions_in_landscape_false">Suggesties verbergen</string>
+    <string name="pref_screen_view_title">Thema en toetslabels</string>
+    <string name="summary_view">Thema, extra tekens en tekstgrootte</string>
+    <string name="title_hint_mode">Extra tekens op de toetsen</string>
+    <string-array name="hint_modes">
+        <item>Alles verbergen</item>
+        <item>Alleen ASCII-leestekens</item>
+        <item>Alles tonen</item>
+    </string-array>
+    <string name="title_label_scale">Tekstgrootte op toetsen</string>
+    <string name="title_candidate_scale">Tekstgrootte van suggesties</string>
+    <string name="title_top_row_scale">Hoogte van de bovenste rij bij 5 rijen</string>
+    <string name="title_render_mode">Weergavemethode</string>
+    <string name="render_mode_unavailable">Niet aan te passen op dit apparaat</string>
+    <string-array name="render_mode_entries">
+        <item>Direct (bespaart geheugen)</item>
+        <item>Softwarebuffer (standaard)</item>
+        <item>Hardwareversnelling (experimenteel)</item>
+    </string-array>
+    <string name="title_key_layout_options">Toetsindeling</string>
+    <string name="title_disable_web_tab">Tab-toets uitschakelen</string>
+    <string name="summary_disable_web_tab">Gebruik ook in tekstvelden op websites de gewone indeling met 4 rijen.</string>
+    <string name="title_key_behavior_settings">Toetsgedrag</string>
+    <string name="title_caps_lock">Twee keer op Shift tikken</string>
+    <string name="title_shift_lock_modifiers">Shift Lock voor combinatietoetsen</string>
+    <string name="summary_shift_lock_modifiers_true">Ook voor pijltoetsen</string>
+    <string name="summary_shift_lock_modifiers_false">Alleen voor gewone toetsen</string>
+    <string name="pref_screen_feedback_title">Feedback bij toetsaanslagen</string>
+    <string name="summary_feedback">Geluid, trillen en toetsvoorbeeld</string>
+    <string name="pref_screen_actions_title">Gebaren en knoppen</string>
+    <string name="summary_actions">Acties toewijzen aan veegbewegingen en fysieke knoppen</string>
+    <string name="title_ctrl_a_override">Alles selecteren (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A is uitgeschakeld. Gebruik Ctrl+Alt+A of pas de instellingen aan.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Uitgeschakeld</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Toetscode (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Negeren als je alleen deze toets indrukt</item>
+        <item>Ctrl (Links)</item>
+        <item>Ctrl (Rechts)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Toetscode (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Negeren als je alleen deze toets indrukt</item>
+        <item>Alt (Links)</item>
+        <item>Alt (Rechts)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Toetscode (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Negeren als je alleen deze toets indrukt</item>
+        <item>Meta (Links)</item>
+        <item>Meta (Rechts)</item>
+    </string-array>
+    <string name="title_vertical_correction">Verticale correctie van het aanraakpunt</string>
+    <string name="title_touch_down">Invoeren zodra je de toets aanraakt</string>
+    <string name="title_replacement">Vervanging door een alternatief teken</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Wissen en dan typen</item>
+        <item>Selecteren en dan vervangen</item>
+        <item>Nog niet bevestigde tekst vervangen</item>
+    </string-array>
+    <string name="title_slide_keys">Over toetsen glijden</string>
+    <string-array name="slide_keys_entries">
+        <item>Toetsen negeren tijdens het glijden</item>
+        <item>Eerste toets</item>
+        <item>Laatste toets</item>
+        <item>Eerste en laatste toets</item>
+        <item>Alle aangeraakte toetsen</item>
+        <item>Schuif naar het midden voor extra tekens</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Lang indrukken</string>
+    <string name="title_long_press_duration">Wachttijd bij lang indrukken</string>
+    <string name="title_suggested_punctuation">Voorgestelde leestekens</string>
+    <string name="title_popup_content">Tekens in het keuzemenu</string>
+    <string-array name="popup_content_entries">
+        <item>Geen keuzemenu</item>
+        <item>In plaats daarvan automatisch herhalen</item>
+        <item>Alleen alternatieve tekens  3 ⇒ ³, e ⇒ é</item>
+        <item>Ook symbolen met Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Ook hoofdletters  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Ook het teken op de toets zelf  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Invoerinstellingen</string>
+    <string name="title_fullscreen_override">Tekstbewerking op volledig scherm in liggende stand</string>
+    <string name="summary_fullscreen_override_true">Normale weergave</string>
+    <string name="summary_fullscreen_override_false">Volledig scherm op kleine schermen</string>
+    <string name="title_force_keyboard_on">Schermtoetsenbord tonen</string>
+    <string name="summary_force_keyboard_on_true">Altijd</string>
+    <string name="summary_force_keyboard_on_false">Alleen zonder fysiek toetsenbord</string>
+    <string name="title_keyboard_notification">Blijvende melding</string>
+    <string name="summary_keyboard_notification_true">Tik op de melding om het toetsenbord te openen</string>
+    <string name="summary_keyboard_notification_false">Geen melding</string>
+    <string name="title_application_category">Instellingen per app</string>
+    <string name="summary_connectbot_tab_hack_true">Compatibiliteitsmodus</string>
+    <string name="summary_connectbot_tab_hack_false">Gewone Tab-aanslag verzenden</string>
+    <string name="title_debugging">Foutopsporing</string>
+    <string name="title_input_connection_details">Details van de invoerverbinding</string>
+    <string name="title_touch_pos">Aanraakpunt</string>
+    <string name="summary_touch_pos_true">Aanrakingen op het scherm markeren</string>
+    <string name="title_vibrate_len">Trilduur</string>
+    <string name="title_click_volume">Volume van toetsaanslagen</string>
+    <string name="title_click_method">Volumeregeling</string>
+    <string name="summary_touch_pos_false">Uitgeschakeld</string>
+    <string-array name="click_method_entries">
+        <item>Systeemstandaard</item>
+        <item>Vast volume</item>
+        <item>Mediavolume volgen</item>
+        <item>Omgekeerd aan het mediavolume</item>
+    </string-array>
+    <string name="percent">procent</string>
+    <string name="title_swipe_gestures">Veegbewegingen (experimenteel)</string>
+    <string name="title_hardware_key_actions">Fysieke knoppen</string>
+    <string name="title_swipe_up">Omhoog vegen</string>
+    <string name="title_swipe_down">Omlaag vegen</string>
+    <string name="title_swipe_left">Naar links vegen</string>
+    <string name="title_swipe_right">Naar rechts vegen</string>
+    <string name="title_vol_up">Volume hoger</string>
+    <string name="title_vol_down">Volume lager</string>
+    <string-array name="swipe_action_entries">
+        <item>Geen actie</item>
+        <item>Toetsenbord verbergen</item>
+        <item>Extra rij tonen of verbergen</item>
+        <item>@string/main_setup_settings</item>
+        <item>Suggesties tonen of verbergen</item>
+        <item>@string/voice_input</item>
+        <item>Van indeling wisselen</item>
+        <item>Hoogte vergroten</item>
+        <item>Hoogte verkleinen</item>
+        <item>Vorige taal</item>
+        <item>Volgende taal</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Lichte extra tekens)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Donkere extra tekens)</string>
+    <string name="layout_stone_bold">Stone (Vet)</string>
+    <string name="layout_stone_normal">Stone (Normaal)</string>
+    <string name="layout_trans">Doorzichtig</string>
+    <string name="layout_trans_neon">Doorzichtig (Experimenteel)</string>
+    <string name="layout_high_contrast">Basic (Hoog contrast)</string>
+    <string name="voice_not_enabled_warning">Spraakinvoer is niet beschikbaar in deze versie.</string>
+    <string name="recorrect_warning">Om eerdere woorden te bewerken heb je Android 2.3 of hoger nodig.</string>
+</resources>

@@ -72,3 +72,9 @@ This beta uses `v1.41.1-extended.5-beta.1` (1041006) and keeps the v4 package ID
 Enable **Settings → Key layout options → Disable Tab key** to use the normal 4-row layout in web text fields. The option defaults to off. Web-specific autocorrection rules are unchanged. Tab remains available on the second symbols page and the 5-row layouts.
 
 Version `v1.41.1-extended.5-beta.2` (1041007) retains the beta 1 popup fixes, package ID, signing and build settings.
+
+## Extended v5 beta 3
+
+The setup screen, keyboard preferences, option lists, help, notifications and feedback messages use Android resources across the existing 46 locale variants. The setup page scrolls to accommodate longer translations. Switching layouts does not change the interface language. The theme preferences now use their own screen title.
+
+Version `v1.41.1-extended.5-beta.3` (1041008) keeps the existing preference keys, values, defaults, keyboard layouts, application ID and signing configuration. CI checks the language resources and looks for representative translations in the APK. These checks do not assess writing quality or on-device layout.

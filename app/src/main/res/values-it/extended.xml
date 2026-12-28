@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Impostazioni</string>
+    <string name="main_setup_configure_imes">Attiva tastiera</string>
+    <string name="main_setup_set_ime">Scegli tastiera</string>
+    <string name="main_setup_get_dicts">Dizionari</string>
+    <string name="main_setup_test">Prova</string>
+    <string name="title_version">Versione</string>
+    <string name="build_official">Ufficiale</string>
+    <string name="build_custom">Personalizzata</string>
+    <string name="project_page">Pagina del progetto</string>
+    <string name="no_market_warning">Impossibile aprire Google Play.</string>
+    <string name="help_enable">Attiva Hacker’s Keyboard nelle impostazioni di Android, conferma l’avviso e torna qui.</string>
+    <string name="help_choose">Seleziona Hacker’s Keyboard dall’elenco.</string>
+    <string name="help_layouts">Scegli i layout da usare. Scorri sulla barra spaziatrice per passare da un layout all’altro.</string>
+    <string name="help_dictionaries">Su Google Play trovi dizionari gratuiti per i suggerimenti di parole.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Impostazioni</string>
+    <string name="title_keyboard_view_settings">Aspetto della tastiera</string>
+    <string name="title_keyboard_height_portrait">Altezza in verticale</string>
+    <string name="title_keyboard_height_landscape">Altezza in orizzontale</string>
+    <string name="title_keyboard_mode_portrait">Layout in verticale</string>
+    <string name="title_keyboard_mode_landscape">Layout in orizzontale</string>
+    <string name="rows_four">4 righe</string>
+    <string name="rows_five">5 righe</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 righe)</item>
+        <item>5 righe · Compatto (solo QWERTY USA)</item>
+        <item>Completo (5 righe)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Suggerimenti in orizzontale</string>
+    <string name="summary_suggestions_in_landscape_true">Come in verticale</string>
+    <string name="summary_suggestions_in_landscape_false">Nascondi suggerimenti</string>
+    <string name="pref_screen_view_title">Tema ed etichette</string>
+    <string name="summary_view">Tema, caratteri secondari e dimensioni del testo</string>
+    <string name="title_hint_mode">Caratteri secondari sui tasti</string>
+    <string-array name="hint_modes">
+        <item>Nascondi tutti</item>
+        <item>Solo punteggiatura ASCII</item>
+        <item>Mostra tutti</item>
+    </string-array>
+    <string name="title_label_scale">Dimensioni del testo sui tasti</string>
+    <string name="title_candidate_scale">Dimensioni del testo dei suggerimenti</string>
+    <string name="title_top_row_scale">Altezza della riga superiore (5 righe)</string>
+    <string name="title_render_mode">Metodo di rendering</string>
+    <string name="render_mode_unavailable">Non modificabile su questo dispositivo</string>
+    <string-array name="render_mode_entries">
+        <item>Diretto (usa meno memoria)</item>
+        <item>Buffer software (predefinito)</item>
+        <item>Accelerazione hardware (sperimentale)</item>
+    </string-array>
+    <string name="title_key_layout_options">Disposizione dei tasti</string>
+    <string name="title_disable_web_tab">Disattiva il tasto Tab</string>
+    <string name="summary_disable_web_tab">Usa il normale layout a 4 righe anche nei campi di testo delle pagine web.</string>
+    <string name="title_key_behavior_settings">Comportamento dei tasti</string>
+    <string name="title_caps_lock">Doppio tocco su Maiusc</string>
+    <string name="title_shift_lock_modifiers">Blocco Maiusc per i tasti modificatori</string>
+    <string name="summary_shift_lock_modifiers_true">Incluse le frecce</string>
+    <string name="summary_shift_lock_modifiers_false">Solo tasti normali</string>
+    <string name="pref_screen_feedback_title">Feedback alla pressione</string>
+    <string name="summary_feedback">Suono, vibrazione e anteprima dei tasti</string>
+    <string name="pref_screen_actions_title">Gesti e tasti</string>
+    <string name="summary_actions">Assegna azioni ai gesti di scorrimento e ai tasti fisici</string>
+    <string name="title_ctrl_a_override">Seleziona tutto (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A è disattivato. Usa Ctrl+Alt+A o modifica le impostazioni.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Disattivato</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Codice tasto (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ignora se premuto da solo</item>
+        <item>Ctrl (Sinistro)</item>
+        <item>Ctrl (Destro)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Codice tasto (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ignora se premuto da solo</item>
+        <item>Alt (Sinistro)</item>
+        <item>Alt (Destro)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Codice tasto (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ignora se premuto da solo</item>
+        <item>Meta (Sinistro)</item>
+        <item>Meta (Destro)</item>
+    </string-array>
+    <string name="title_vertical_correction">Correzione verticale del punto di contatto</string>
+    <string name="title_touch_down">Digita al primo contatto</string>
+    <string name="title_replacement">Sostituzione con un carattere secondario</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Elimina e digita</item>
+        <item>Seleziona e sostituisci</item>
+        <item>Sostituisci il testo in composizione</item>
+    </string-array>
+    <string name="title_slide_keys">Scorrimento sui tasti</string>
+    <string-array name="slide_keys_entries">
+        <item>Ignora i tasti durante lo scorrimento</item>
+        <item>Primo tasto</item>
+        <item>Ultimo tasto</item>
+        <item>Primo e ultimo tasto</item>
+        <item>Tutti i tasti toccati</item>
+        <item>Scorri verso il centro per vedere altri caratteri</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Pressione prolungata</string>
+    <string name="title_long_press_duration">Durata della pressione prolungata</string>
+    <string name="title_suggested_punctuation">Punteggiatura suggerita</string>
+    <string name="title_popup_content">Caratteri nel menu a comparsa</string>
+    <string-array name="popup_content_entries">
+        <item>Nessun menu</item>
+        <item>Ripetizione automatica al posto del menu</item>
+        <item>Solo varianti  3 ⇒ ³, e ⇒ é</item>
+        <item>Includi i simboli accessibili con Maiusc  3 ⇒ #³, e ⇒ é</item>
+        <item>Includi anche le maiuscole  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Includi anche il carattere del tasto  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Impostazioni di digitazione</string>
+    <string name="title_fullscreen_override">Editor a schermo intero in orizzontale</string>
+    <string name="summary_fullscreen_override_true">Usa la vista normale</string>
+    <string name="summary_fullscreen_override_false">Schermo intero su display piccoli</string>
+    <string name="title_force_keyboard_on">Mostra tastiera sullo schermo</string>
+    <string name="summary_force_keyboard_on_true">Sempre</string>
+    <string name="summary_force_keyboard_on_false">Solo senza tastiera fisica</string>
+    <string name="title_keyboard_notification">Notifica permanente</string>
+    <string name="summary_keyboard_notification_true">Tocca la notifica per aprire la tastiera</string>
+    <string name="summary_keyboard_notification_false">Nessuna notifica</string>
+    <string name="title_application_category">Impostazioni per singola app</string>
+    <string name="summary_connectbot_tab_hack_true">Modalità compatibilità</string>
+    <string name="summary_connectbot_tab_hack_false">Invia una normale pressione di Tab</string>
+    <string name="title_debugging">Debug</string>
+    <string name="title_input_connection_details">Dettagli della connessione di input</string>
+    <string name="title_touch_pos">Punto di contatto</string>
+    <string name="summary_touch_pos_true">Mostra i tocchi sullo schermo</string>
+    <string name="title_vibrate_len">Durata della vibrazione</string>
+    <string name="title_click_volume">Volume dei tasti</string>
+    <string name="title_click_method">Regolazione del volume</string>
+    <string name="summary_touch_pos_false">Disattivato</string>
+    <string-array name="click_method_entries">
+        <item>Predefinito di sistema</item>
+        <item>Volume fisso</item>
+        <item>Segui il volume multimediale</item>
+        <item>Inverso del volume multimediale</item>
+    </string-array>
+    <string name="percent">per cento</string>
+    <string name="title_swipe_gestures">Gesti di scorrimento (sperimentali)</string>
+    <string name="title_hardware_key_actions">Tasti fisici</string>
+    <string name="title_swipe_up">Scorri verso l’alto</string>
+    <string name="title_swipe_down">Scorri verso il basso</string>
+    <string name="title_swipe_left">Scorri a sinistra</string>
+    <string name="title_swipe_right">Scorri a destra</string>
+    <string name="title_vol_up">Alza il volume</string>
+    <string name="title_vol_down">Abbassa il volume</string>
+    <string-array name="swipe_action_entries">
+        <item>Nessuna azione</item>
+        <item>Nascondi tastiera</item>
+        <item>Mostra o nascondi la riga aggiuntiva</item>
+        <item>@string/main_setup_settings</item>
+        <item>Mostra o nascondi i suggerimenti</item>
+        <item>@string/voice_input</item>
+        <item>Cambia layout</item>
+        <item>Aumenta altezza</item>
+        <item>Riduci altezza</item>
+        <item>Lingua precedente</item>
+        <item>Lingua successiva</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Caratteri secondari chiari)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Caratteri secondari scuri)</string>
+    <string name="layout_stone_bold">Stone (Grassetto)</string>
+    <string name="layout_stone_normal">Stone (Normale)</string>
+    <string name="layout_trans">Trasparente</string>
+    <string name="layout_trans_neon">Trasparente (Sperimentale)</string>
+    <string name="layout_high_contrast">Basic (Contrasto elevato)</string>
+    <string name="voice_not_enabled_warning">La digitazione vocale non è disponibile in questa versione.</string>
+    <string name="recorrect_warning">Per correggere le parole precedenti serve Android 2.3 o una versione successiva.</string>
+</resources>

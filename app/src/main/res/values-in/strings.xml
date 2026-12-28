@@ -25,7 +25,7 @@
     <string name="english_ime_input_options" msgid="3909945612939668554">"Opsi masukan"</string>
     <string name="vibrate_on_keypress" msgid="5258079494276955460">"Getar jika tombol ditekan"</string>
     <string name="sound_on_keypress" msgid="6093592297198243644">"Berbunyi jika tombol ditekan"</string>
-    <string name="popup_on_keypress" msgid="123894815723512944">"Muncul saat tombol ditekan"</string>
+    <string name="popup_on_keypress">Pratinjau tombol saat ditekan</string>
     <string name="hit_correction" msgid="4855351009261318389">"Perbaiki kesalahan ketik"</string>
     <string name="hit_correction_summary" msgid="8761701873008070796">"Aktifkan perbaikan galat masukan"</string>
     <string name="hit_correction_land" msgid="2567691684825205448">"Galat masukan lanskap"</string>
@@ -48,7 +48,7 @@
     <string name="show_suggestions_summary" msgid="1989672863935759654">"Tampilkan kata yang disarankan ketika mengetik"</string>
     <string name="auto_complete" msgid="1103196318775486023">"Pengisian otomatis"</string>
     <string name="auto_complete_summary" msgid="6113149638718274624">"Bilah spasi dan tanda baca secara otomatis memasukkan kata yang disorot"</string>
-    <string name="prefs_settings_key" msgid="4623341240804046498">"Lihat tombol setelan"</string>
+    <string name="prefs_settings_key">Tampilkan tombol setelan</string>
     <string name="settings_key_mode_auto_name" msgid="2993460277873684680">"Otomatis"</string>
     <string name="settings_key_mode_always_show_name" msgid="3047567041784760575">"Selalu tampilkan"</string>
     <string name="settings_key_mode_always_hide_name" msgid="7833948046716923994">"Selalu sembunyikan"</string>
@@ -103,7 +103,7 @@
     <string name="voice_punctuation_hint" msgid="1611389463237317754"><b>"Petunjuk:"</b>" Selanjutnya, coba ucapkan tanda baca seperti \"titik\", \"koma\", atau \"tanda tanya\"."</string>
     <string name="cancel" msgid="6830980399865683324">"Batal"</string>
     <string name="ok" msgid="7898366843681727667">"OK"</string>
-    <string name="voice_input" msgid="2466640768843347841">"Masukan suara"</string>
+    <string name="voice_input">Input suara</string>
   <string-array name="voice_input_modes">
     <item msgid="1349082139076086774">"Di keyboard utama"</item>
     <item msgid="8529385602829095903">"Di keyboard simbol"</item>
@@ -129,7 +129,7 @@
     <string name="language_selection_title" msgid="1651299598555326750">"Bahasa masukan"</string>
     <string name="language_selection_summary" msgid="187110938289512256">"Geser jari pada bilah spasi untuk mengubah bahasa"</string>
     <string name="hint_add_to_dictionary" msgid="9006292060636342317">"← Sentuh sekali lagi untuk menyimpan"</string>
-    <string name="has_dictionary" msgid="6071847973466625007">"Kamus yang tersedia"</string>
+    <string name="has_dictionary">Kamus tersedia</string>
     <string name="prefs_enable_log" msgid="6620424505072963557">"Aktifkan umpan balik pengguna"</string>
     <string name="prefs_description_log" msgid="5827825607258246003">"Bantu tingkatkan metode editor masukan dengan mengirim statistik penggunaan dan laporan kerusakan ke Google secara otomatis."</string>
     <string name="prefs_enable_recorrection" msgid="4588408906649533582">"Sentuh untuk memperbaiki kata"</string>

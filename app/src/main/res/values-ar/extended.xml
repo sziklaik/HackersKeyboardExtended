@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">الإعدادات</string>
+    <string name="main_setup_configure_imes">تفعيل لوحة المفاتيح</string>
+    <string name="main_setup_set_ime">اختيار لوحة المفاتيح</string>
+    <string name="main_setup_get_dicts">القواميس</string>
+    <string name="main_setup_test">تجربة الكتابة</string>
+    <string name="title_version">الإصدار</string>
+    <string name="build_official">نسخة رسمية</string>
+    <string name="build_custom">نسخة مخصّصة</string>
+    <string name="project_page">صفحة المشروع</string>
+    <string name="no_market_warning">تعذّر فتح Google Play</string>
+    <string name="help_enable">فعِّل Hacker’s Keyboard في إعدادات Android، ثم اقرأ التحذير ووافق عليه وعُد إلى هنا.</string>
+    <string name="help_choose">اختر Hacker’s Keyboard من القائمة.</string>
+    <string name="help_layouts">اختر تخطيطات لوحة المفاتيح التي تريدها. مرّر إصبعك على مفتاح المسافة للتبديل بينها.</string>
+    <string name="help_dictionaries">ابحث في Google Play عن قواميس مجانية لاقتراح الكلمات.</string>
+    <string name="english_ime_settings">‎Hacker’s Keyboard‎ – الإعدادات</string>
+    <string name="title_keyboard_view_settings">مظهر لوحة المفاتيح</string>
+    <string name="title_keyboard_height_portrait">الارتفاع في الوضع العمودي</string>
+    <string name="title_keyboard_height_landscape">الارتفاع في الوضع الأفقي</string>
+    <string name="title_keyboard_mode_portrait">التخطيط في الوضع العمودي</string>
+    <string name="title_keyboard_mode_landscape">التخطيط في الوضع الأفقي</string>
+    <string name="rows_four">4 صفوف</string>
+    <string name="rows_five">5 صفوف</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 صفوف)</item>
+        <item>5 صفوف · مدمج (لتخطيط QWERTY الأمريكي فقط)</item>
+        <item>كامل (5 صفوف)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">الاقتراحات في الوضع الأفقي</string>
+    <string name="summary_suggestions_in_landscape_true">مثل الوضع العمودي</string>
+    <string name="summary_suggestions_in_landscape_false">إخفاء الاقتراحات</string>
+    <string name="pref_screen_view_title">المظهر ونصوص المفاتيح</string>
+    <string name="summary_view">المظهر والرموز الإرشادية وحجم النص</string>
+    <string name="title_hint_mode">الأحرف البديلة على المفاتيح</string>
+    <string-array name="hint_modes">
+        <item>إخفاء الكل</item>
+        <item>علامات الترقيم بترميز ASCII فقط</item>
+        <item>عرض الكل</item>
+    </string-array>
+    <string name="title_label_scale">حجم النص على المفاتيح</string>
+    <string name="title_candidate_scale">حجم نص الاقتراحات</string>
+    <string name="title_top_row_scale">ارتفاع الصف العلوي (تخطيط من 5 صفوف)</string>
+    <string name="title_render_mode">طريقة الرسم</string>
+    <string name="render_mode_unavailable">لا يمكن تغييرها على هذا الجهاز</string>
+    <string-array name="render_mode_entries">
+        <item>رسم مباشر (يستهلك ذاكرة أقل)</item>
+        <item>تخزين مؤقت برمجي (الإعداد الافتراضي)</item>
+        <item>تسريع الأجهزة (تجريبي)</item>
+    </string-array>
+    <string name="title_key_layout_options">خيارات تخطيط المفاتيح</string>
+    <string name="title_disable_web_tab">إيقاف مفتاح Tab</string>
+    <string name="summary_disable_web_tab">استخدام التخطيط العادي المكوّن من 4 صفوف في حقول النص على الويب أيضًا.</string>
+    <string name="title_key_behavior_settings">سلوك المفاتيح</string>
+    <string name="title_caps_lock">النقر مرتين على Shift</string>
+    <string name="title_shift_lock_modifiers">تطبيق قفل Shift على مفاتيح التعديل</string>
+    <string name="summary_shift_lock_modifiers_true">بما فيها مفاتيح الأسهم</string>
+    <string name="summary_shift_lock_modifiers_false">المفاتيح العادية فقط</string>
+    <string name="pref_screen_feedback_title">الاستجابة للضغط على المفاتيح</string>
+    <string name="summary_feedback">الصوت والاهتزاز ومعاينة المفاتيح</string>
+    <string name="pref_screen_actions_title">الإيماءات والمفاتيح</string>
+    <string name="summary_actions">تخصيص إجراءات لإيماءات التمرير وأزرار الجهاز</string>
+    <string name="title_ctrl_a_override">تحديد الكل (‎Ctrl+A‎)</string>
+    <string name="toast_ctrl_a_override_info">اختصار Ctrl+A معطّل. استخدم Ctrl+Alt+A أو غيّر الإعدادات.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>‎Ctrl+Alt+A‎</item>
+        <item>معطّل</item>
+        <item>‎Ctrl+A‎</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">رمز المفتاح (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>تجاهل المفتاح عند الضغط عليه بمفرده</item>
+        <item>Ctrl (الأيسر)</item>
+        <item>Ctrl (الأيمن)</item>
+    </string-array>
+    <string name="title_chording_alt_key">رمز المفتاح (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>تجاهل المفتاح عند الضغط عليه بمفرده</item>
+        <item>Alt (الأيسر)</item>
+        <item>Alt (الأيمن)</item>
+    </string-array>
+    <string name="title_chording_meta_key">رمز المفتاح (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>تجاهل المفتاح عند الضغط عليه بمفرده</item>
+        <item>Meta (الأيسر)</item>
+        <item>Meta (الأيمن)</item>
+    </string-array>
+    <string name="title_vertical_correction">تصحيح موضع اللمس عموديًا</string>
+    <string name="title_touch_down">الكتابة فور لمس المفتاح</string>
+    <string name="title_replacement">طريقة الاستبدال بحرف بديل</string>
+    <string-array name="popup_replace_method_entries">
+        <item>الحذف ثم الكتابة</item>
+        <item>التحديد ثم الاستبدال</item>
+        <item>استبدال النص قيد الإنشاء</item>
+    </string-array>
+    <string name="title_slide_keys">تمرير الإصبع على المفاتيح</string>
+    <string-array name="slide_keys_entries">
+        <item>تجاهل المفاتيح أثناء التمرير</item>
+        <item>المفتاح الأول</item>
+        <item>المفتاح الأخير</item>
+        <item>المفتاحان الأول والأخير</item>
+        <item>كل المفاتيح التي تم لمسها</item>
+        <item>التمرير نحو الوسط لعرض الأحرف البديلة</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">الضغط المطوّل</string>
+    <string name="title_long_press_duration">مهلة الضغط المطوّل</string>
+    <string name="title_suggested_punctuation">علامات الترقيم المقترحة</string>
+    <string name="title_popup_content">أحرف النافذة المنبثقة</string>
+    <string-array name="popup_content_entries">
+        <item>بلا نافذة منبثقة</item>
+        <item>التكرار التلقائي بدلًا من ذلك</item>
+        <item>الأحرف البديلة فقط  ‎3 ⇒ ³, e ⇒ é‎</item>
+        <item>إضافة رموز Shift  ‎3 ⇒ #³, e ⇒ é‎</item>
+        <item>إضافة الأحرف الكبيرة أيضًا  ‎3 ⇒ #³, e ⇒ Eé‎</item>
+        <item>إضافة حرف المفتاح نفسه أيضًا  ‎3 ⇒ 3#³, e ⇒ eEé‎</item>
+    </string-array>
+    <string name="title_input_mode_settings">إعدادات الإدخال</string>
+    <string name="title_fullscreen_override">محرّر بملء الشاشة في الوضع الأفقي</string>
+    <string name="summary_fullscreen_override_true">استخدام العرض العادي</string>
+    <string name="summary_fullscreen_override_false">ملء الشاشة على الشاشات الصغيرة</string>
+    <string name="title_force_keyboard_on">عرض لوحة المفاتيح على الشاشة</string>
+    <string name="summary_force_keyboard_on_true">دائمًا</string>
+    <string name="summary_force_keyboard_on_false">فقط عند عدم توصيل لوحة مفاتيح فعلية</string>
+    <string name="title_keyboard_notification">إشعار دائم</string>
+    <string name="summary_keyboard_notification_true">انقر على الإشعار لفتح لوحة المفاتيح</string>
+    <string name="summary_keyboard_notification_false">بلا إشعار</string>
+    <string name="title_application_category">إعدادات خاصة بكل تطبيق</string>
+    <string name="summary_connectbot_tab_hack_true">وضع التوافق</string>
+    <string name="summary_connectbot_tab_hack_false">إرسال ضغطة Tab عادية</string>
+    <string name="title_debugging">تصحيح الأخطاء</string>
+    <string name="title_input_connection_details">تفاصيل اتصال الإدخال</string>
+    <string name="title_touch_pos">موضع اللمس</string>
+    <string name="summary_touch_pos_true">وضع علامة على نقاط اللمس على الشاشة</string>
+    <string name="title_vibrate_len">مدة الاهتزاز</string>
+    <string name="title_click_volume">مستوى صوت المفاتيح</string>
+    <string name="title_click_method">التحكم في مستوى الصوت</string>
+    <string name="summary_touch_pos_false">معطّل</string>
+    <string-array name="click_method_entries">
+        <item>الإعداد الافتراضي للنظام</item>
+        <item>مستوى صوت ثابت</item>
+        <item>يتغيّر مع مستوى صوت الوسائط</item>
+        <item>يتغيّر عكس مستوى صوت الوسائط</item>
+    </string-array>
+    <string name="percent">بالمئة</string>
+    <string name="title_swipe_gestures">إيماءات التمرير (تجريبية)</string>
+    <string name="title_hardware_key_actions">أزرار الجهاز</string>
+    <string name="title_swipe_up">التمرير لأعلى</string>
+    <string name="title_swipe_down">التمرير لأسفل</string>
+    <string name="title_swipe_left">التمرير لليسار</string>
+    <string name="title_swipe_right">التمرير لليمين</string>
+    <string name="title_vol_up">زر رفع الصوت</string>
+    <string name="title_vol_down">زر خفض الصوت</string>
+    <string-array name="swipe_action_entries">
+        <item>بلا إجراء</item>
+        <item>إخفاء لوحة المفاتيح</item>
+        <item>عرض الصف الإضافي أو إخفاؤه</item>
+        <item>@string/main_setup_settings</item>
+        <item>عرض الاقتراحات أو إخفاؤها</item>
+        <item>@string/voice_input</item>
+        <item>تبديل التخطيط</item>
+        <item>زيادة الارتفاع</item>
+        <item>تقليل الارتفاع</item>
+        <item>اللغة السابقة</item>
+        <item>اللغة التالية</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (رموز إرشادية فاتحة)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (رموز إرشادية داكنة)</string>
+    <string name="layout_stone_bold">Stone (عريض)</string>
+    <string name="layout_stone_normal">Stone (عادي)</string>
+    <string name="layout_trans">شفاف</string>
+    <string name="layout_trans_neon">شفاف (تجريبي)</string>
+    <string name="layout_high_contrast">Basic (تباين عالٍ)</string>
+    <string name="voice_not_enabled_warning">الإدخال الصوتي غير متاح في هذا الإصدار.</string>
+    <string name="recorrect_warning">يتطلب تعديل الكلمات السابقة نظام Android 2.3 أو إصدارًا أحدث.</string>
+</resources>

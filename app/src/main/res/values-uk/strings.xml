@@ -25,7 +25,7 @@
     <string name="english_ime_input_options" msgid="3909945612939668554">"Парам. введення"</string>
     <string name="vibrate_on_keypress" msgid="5258079494276955460">"Вібр при натиску клав."</string>
     <string name="sound_on_keypress" msgid="6093592297198243644">"Звук при натиску клав."</string>
-    <string name="popup_on_keypress" msgid="123894815723512944">"Сплив. при нат.клав."</string>
+    <string name="popup_on_keypress">Збільшувати натиснуту клавішу</string>
     <string name="hit_correction" msgid="4855351009261318389">"Виправ. помилки вводу"</string>
     <string name="hit_correction_summary" msgid="8761701873008070796">"Увімкн. виправл. помилок вводу"</string>
     <string name="hit_correction_land" msgid="2567691684825205448">"Помилки альбомного вводу"</string>
@@ -48,7 +48,7 @@
     <string name="show_suggestions_summary" msgid="1989672863935759654">"Відображати при вводі пропоновані слова"</string>
     <string name="auto_complete" msgid="1103196318775486023">"Автозаповнення"</string>
     <string name="auto_complete_summary" msgid="6113149638718274624">"Пробіл і пунктуація автоматично вставляє виділене слово"</string>
-    <string name="prefs_settings_key" msgid="4623341240804046498">"Показ. клав. налашт."</string>
+    <string name="prefs_settings_key">Показувати клавішу налаштувань</string>
     <string name="settings_key_mode_auto_name" msgid="2993460277873684680">"Автоматично"</string>
     <string name="settings_key_mode_always_show_name" msgid="3047567041784760575">"Завжди показ."</string>
     <string name="settings_key_mode_always_hide_name" msgid="7833948046716923994">"Завжди ховати"</string>
@@ -103,7 +103,7 @@
     <string name="voice_punctuation_hint" msgid="1611389463237317754"><b>"Підказка:"</b>" наступного разу продикт. знаки пункт. такі як \"крапка\", \"кома\" чи \"знак пит\"."</string>
     <string name="cancel" msgid="6830980399865683324">"Скасувати"</string>
     <string name="ok" msgid="7898366843681727667">"OK"</string>
-    <string name="voice_input" msgid="2466640768843347841">"Голос. ввід"</string>
+    <string name="voice_input">Голосове введення</string>
   <string-array name="voice_input_modes">
     <item msgid="1349082139076086774">"На осн. клавіатурі"</item>
     <item msgid="8529385602829095903">"Символьна клавіатура"</item>
@@ -127,7 +127,7 @@
     <string name="popular_domain_4" msgid="35359437471311470">".edu"</string>
     <string name="selectInputMethod" msgid="315076553378705821">"Вибрати метод введення"</string>
     <string name="language_selection_title" msgid="1651299598555326750">"Мови вводу"</string>
-    <string name="language_selection_summary" msgid="187110938289512256">"Переміст. палець на пробіл, щоб змін. мову"</string>
+    <string name="language_selection_summary">Щоб змінити мову, проведіть пальцем по клавіші пробілу</string>
     <string name="hint_add_to_dictionary" msgid="9006292060636342317">"← Торкн. ще, щоб збер."</string>
     <string name="has_dictionary" msgid="6071847973466625007">"Словник доступний"</string>
     <string name="prefs_enable_log" msgid="6620424505072963557">"Увімк. відгуки корист."</string>

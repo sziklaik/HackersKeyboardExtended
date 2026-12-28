@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Setelan</string>
+    <string name="main_setup_configure_imes">Aktifkan keyboard</string>
+    <string name="main_setup_set_ime">Pilih keyboard</string>
+    <string name="main_setup_get_dicts">Kamus</string>
+    <string name="main_setup_test">Coba ketik</string>
+    <string name="title_version">Versi</string>
+    <string name="build_official">Resmi</string>
+    <string name="build_custom">Kustom</string>
+    <string name="project_page">Halaman proyek</string>
+    <string name="no_market_warning">Tidak dapat membuka Google Play</string>
+    <string name="help_enable">Aktifkan Hacker’s Keyboard di setelan Android, baca dan setujui peringatannya, lalu kembali ke sini.</string>
+    <string name="help_choose">Pilih Hacker’s Keyboard dari daftar.</string>
+    <string name="help_layouts">Pilih tata letak yang ingin digunakan. Geser jari di sepanjang tombol spasi untuk beralih tata letak.</string>
+    <string name="help_dictionaries">Cari kamus gratis di Google Play untuk mendapatkan saran kata.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Setelan</string>
+    <string name="title_keyboard_view_settings">Tampilan keyboard</string>
+    <string name="title_keyboard_height_portrait">Tinggi (potret)</string>
+    <string name="title_keyboard_height_landscape">Tinggi (lanskap)</string>
+    <string name="title_keyboard_mode_portrait">Tata letak (potret)</string>
+    <string name="title_keyboard_mode_landscape">Tata letak (lanskap)</string>
+    <string name="rows_four">4 baris</string>
+    <string name="rows_five">5 baris</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 baris)</item>
+        <item>5 baris · Ringkas (khusus QWERTY AS)</item>
+        <item>Lengkap (5 baris)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Saran dalam mode lanskap</string>
+    <string name="summary_suggestions_in_landscape_true">Sama seperti mode potret</string>
+    <string name="summary_suggestions_in_landscape_false">Sembunyikan saran</string>
+    <string name="pref_screen_view_title">Tema dan label tombol</string>
+    <string name="summary_view">Tema, petunjuk karakter, dan ukuran teks</string>
+    <string name="title_hint_mode">Karakter alternatif pada tombol</string>
+    <string-array name="hint_modes">
+        <item>Sembunyikan semua</item>
+        <item>Hanya tanda baca ASCII</item>
+        <item>Tampilkan semua</item>
+    </string-array>
+    <string name="title_label_scale">Ukuran label tombol</string>
+    <string name="title_candidate_scale">Ukuran teks saran</string>
+    <string name="title_top_row_scale">Tinggi baris teratas (5 baris)</string>
+    <string name="title_render_mode">Metode rendering</string>
+    <string name="render_mode_unavailable">Tidak dapat diubah di perangkat ini</string>
+    <string-array name="render_mode_entries">
+        <item>Langsung (hemat memori)</item>
+        <item>Buffer perangkat lunak (default)</item>
+        <item>Akselerasi perangkat keras (eksperimental)</item>
+    </string-array>
+    <string name="title_key_layout_options">Opsi tata letak tombol</string>
+    <string name="title_disable_web_tab">Nonaktifkan tombol Tab</string>
+    <string name="summary_disable_web_tab">Gunakan tata letak 4 baris biasa juga di kolom teks pada halaman web.</string>
+    <string name="title_key_behavior_settings">Perilaku tombol</string>
+    <string name="title_caps_lock">Ketuk Shift dua kali</string>
+    <string name="title_shift_lock_modifiers">Terapkan Shift Lock pada tombol pengubah</string>
+    <string name="summary_shift_lock_modifiers_true">Termasuk tombol panah</string>
+    <string name="summary_shift_lock_modifiers_false">Hanya tombol biasa</string>
+    <string name="pref_screen_feedback_title">Respons tombol</string>
+    <string name="summary_feedback">Suara, getaran, dan pratinjau tombol</string>
+    <string name="pref_screen_actions_title">Gestur dan tombol</string>
+    <string name="summary_actions">Tetapkan tindakan untuk gestur geser dan tombol fisik</string>
+    <string name="title_ctrl_a_override">Pilih semua (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A dinonaktifkan. Gunakan Ctrl+Alt+A atau ubah setelan.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Nonaktif</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Kode tombol (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Abaikan jika ditekan sendiri</item>
+        <item>Ctrl (Kiri)</item>
+        <item>Ctrl (Kanan)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Kode tombol (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Abaikan jika ditekan sendiri</item>
+        <item>Alt (Kiri)</item>
+        <item>Alt (Kanan)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Kode tombol (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Abaikan jika ditekan sendiri</item>
+        <item>Meta (Kiri)</item>
+        <item>Meta (Kanan)</item>
+    </string-array>
+    <string name="title_vertical_correction">Koreksi posisi sentuhan vertikal</string>
+    <string name="title_touch_down">Langsung ketik saat tombol disentuh</string>
+    <string name="title_replacement">Cara mengganti dengan karakter alternatif</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Hapus lalu ketik</item>
+        <item>Pilih lalu ganti</item>
+        <item>Ganti teks yang sedang disusun</item>
+    </string-array>
+    <string name="title_slide_keys">Menggeser jari melintasi tombol</string>
+    <string-array name="slide_keys_entries">
+        <item>Abaikan tombol saat menggeser</item>
+        <item>Tombol pertama</item>
+        <item>Tombol terakhir</item>
+        <item>Tombol pertama dan terakhir</item>
+        <item>Semua tombol yang disentuh</item>
+        <item>Geser ke tengah untuk melihat karakter alternatif</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Tekan lama</string>
+    <string name="title_long_press_duration">Durasi tekan lama</string>
+    <string name="title_suggested_punctuation">Saran tanda baca</string>
+    <string name="title_popup_content">Karakter di pop-up</string>
+    <string-array name="popup_content_entries">
+        <item>Tanpa pop-up</item>
+        <item>Ulangi otomatis sebagai ganti pop-up</item>
+        <item>Hanya karakter alternatif  3 ⇒ ³, e ⇒ é</item>
+        <item>Sertakan simbol Shift  3 ⇒ #³, e ⇒ é</item>
+        <item>Sertakan juga huruf kapital  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Sertakan juga karakter asli tombol  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Setelan input</string>
+    <string name="title_fullscreen_override">Editor layar penuh dalam mode lanskap</string>
+    <string name="summary_fullscreen_override_true">Gunakan tampilan normal</string>
+    <string name="summary_fullscreen_override_false">Layar penuh di layar kecil</string>
+    <string name="title_force_keyboard_on">Tampilkan keyboard di layar</string>
+    <string name="summary_force_keyboard_on_true">Selalu</string>
+    <string name="summary_force_keyboard_on_false">Hanya jika tidak ada keyboard fisik</string>
+    <string name="title_keyboard_notification">Notifikasi permanen</string>
+    <string name="summary_keyboard_notification_true">Ketuk notifikasi untuk membuka keyboard</string>
+    <string name="summary_keyboard_notification_false">Tanpa notifikasi</string>
+    <string name="title_application_category">Setelan per aplikasi</string>
+    <string name="summary_connectbot_tab_hack_true">Mode kompatibilitas</string>
+    <string name="summary_connectbot_tab_hack_false">Kirim sinyal Tab biasa</string>
+    <string name="title_debugging">Proses debug</string>
+    <string name="title_input_connection_details">Detail koneksi input</string>
+    <string name="title_touch_pos">Posisi sentuhan</string>
+    <string name="summary_touch_pos_true">Tandai titik sentuh di layar</string>
+    <string name="title_vibrate_len">Durasi getaran</string>
+    <string name="title_click_volume">Volume suara tombol</string>
+    <string name="title_click_method">Kontrol volume</string>
+    <string name="summary_touch_pos_false">Nonaktif</string>
+    <string-array name="click_method_entries">
+        <item>Default sistem</item>
+        <item>Volume tetap</item>
+        <item>Ikuti volume media</item>
+        <item>Berbanding terbalik dengan volume media</item>
+    </string-array>
+    <string name="percent">persen</string>
+    <string name="title_swipe_gestures">Gestur geser (eksperimental)</string>
+    <string name="title_hardware_key_actions">Tombol fisik</string>
+    <string name="title_swipe_up">Geser ke atas</string>
+    <string name="title_swipe_down">Geser ke bawah</string>
+    <string name="title_swipe_left">Geser ke kiri</string>
+    <string name="title_swipe_right">Geser ke kanan</string>
+    <string name="title_vol_up">Tombol volume naik</string>
+    <string name="title_vol_down">Tombol volume turun</string>
+    <string-array name="swipe_action_entries">
+        <item>Tanpa tindakan</item>
+        <item>Sembunyikan keyboard</item>
+        <item>Tampilkan atau sembunyikan baris tambahan</item>
+        <item>@string/main_setup_settings</item>
+        <item>Tampilkan atau sembunyikan saran</item>
+        <item>@string/voice_input</item>
+        <item>Ganti tata letak</item>
+        <item>Tambah tinggi keyboard</item>
+        <item>Kurangi tinggi keyboard</item>
+        <item>Bahasa sebelumnya</item>
+        <item>Bahasa berikutnya</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Petunjuk berwarna terang)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Petunjuk berwarna gelap)</string>
+    <string name="layout_stone_bold">Stone (Tebal)</string>
+    <string name="layout_stone_normal">Stone (Normal)</string>
+    <string name="layout_trans">Transparan</string>
+    <string name="layout_trans_neon">Transparan (Eksperimental)</string>
+    <string name="layout_high_contrast">Basic (Kontras tinggi)</string>
+    <string name="voice_not_enabled_warning">Input suara tidak tersedia dalam versi ini.</string>
+    <string name="recorrect_warning">Untuk mengedit kata sebelumnya, diperlukan Android 2.3 atau yang lebih baru.</string>
+</resources>

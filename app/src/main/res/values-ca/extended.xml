@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_setup_settings">Configuració</string>
+    <string name="main_setup_configure_imes">Activa el teclat</string>
+    <string name="main_setup_set_ime">Tria el teclat</string>
+    <string name="main_setup_get_dicts">Diccionaris</string>
+    <string name="main_setup_test">Prova</string>
+    <string name="title_version">Versió</string>
+    <string name="build_official">Oficial</string>
+    <string name="build_custom">Personalitzada</string>
+    <string name="project_page">Pàgina del projecte</string>
+    <string name="no_market_warning">No es pot obrir Google Play.</string>
+    <string name="help_enable">Activa Hacker’s Keyboard a la configuració d’Android, accepta l’avís i torna a aquesta pantalla.</string>
+    <string name="help_choose">Selecciona Hacker’s Keyboard a la llista.</string>
+    <string name="help_layouts">Tria les distribucions de teclat. Fes lliscar el dit per la barra espaiadora per canviar d’una a l’altra.</string>
+    <string name="help_dictionaries">A Google Play trobaràs diccionaris gratuïts per als suggeriments de paraules.</string>
+    <string name="english_ime_settings">Hacker’s Keyboard – Configuració</string>
+    <string name="title_keyboard_view_settings">Aspecte del teclat</string>
+    <string name="title_keyboard_height_portrait">Alçada en vertical</string>
+    <string name="title_keyboard_height_landscape">Alçada en horitzontal</string>
+    <string name="title_keyboard_mode_portrait">Distribució en vertical</string>
+    <string name="title_keyboard_mode_landscape">Distribució en horitzontal</string>
+    <string name="rows_four">4 files</string>
+    <string name="rows_five">5 files</string>
+    <string-array name="keyboard_mode_entries">
+        <item>Gingerbread (4 files)</item>
+        <item>5 files · Compacta (només QWERTY dels EUA)</item>
+        <item>Completa (5 files)</item>
+    </string-array>
+    <string name="title_suggestions_in_landscape">Suggeriments en horitzontal</string>
+    <string name="summary_suggestions_in_landscape_true">Igual que en vertical</string>
+    <string name="summary_suggestions_in_landscape_false">Amaga els suggeriments</string>
+    <string name="pref_screen_view_title">Tema i etiquetes</string>
+    <string name="summary_view">Tema, caràcters secundaris i mida del text</string>
+    <string name="title_hint_mode">Caràcters secundaris a les tecles</string>
+    <string-array name="hint_modes">
+        <item>Amaga’ls tots</item>
+        <item>Només signes de puntuació ASCII</item>
+        <item>Mostra’ls tots</item>
+    </string-array>
+    <string name="title_label_scale">Mida del text de les tecles</string>
+    <string name="title_candidate_scale">Mida del text dels suggeriments</string>
+    <string name="title_top_row_scale">Alçada de la fila superior (5 files)</string>
+    <string name="title_render_mode">Mètode de renderització</string>
+    <string name="render_mode_unavailable">No es pot canviar en aquest dispositiu</string>
+    <string-array name="render_mode_entries">
+        <item>Directe (estalvia memòria)</item>
+        <item>Memòria intermèdia per programari (per defecte)</item>
+        <item>Acceleració per maquinari (experimental)</item>
+    </string-array>
+    <string name="title_key_layout_options">Disposició de les tecles</string>
+    <string name="title_disable_web_tab">Desactiva la tecla de tabulació</string>
+    <string name="summary_disable_web_tab">Utilitza la distribució habitual de 4 files també als camps de text dels llocs web.</string>
+    <string name="title_key_behavior_settings">Comportament de les tecles</string>
+    <string name="title_caps_lock">Doble toc a Maj</string>
+    <string name="title_shift_lock_modifiers">Bloqueig de Maj a les tecles modificadores</string>
+    <string name="summary_shift_lock_modifiers_true">Inclou les fletxes</string>
+    <string name="summary_shift_lock_modifiers_false">Només tecles normals</string>
+    <string name="pref_screen_feedback_title">Resposta en prémer les tecles</string>
+    <string name="summary_feedback">So, vibració i previsualització de les tecles</string>
+    <string name="pref_screen_actions_title">Gestos i botons</string>
+    <string name="summary_actions">Assigna accions als gestos de lliscament i als botons físics</string>
+    <string name="title_ctrl_a_override">Selecciona-ho tot (Ctrl+A)</string>
+    <string name="toast_ctrl_a_override_info">Ctrl+A està desactivat. Utilitza Ctrl+Alt+A o canvia la configuració.</string>
+    <string-array name="ctrl_a_override_entries">
+        <item>Ctrl+Alt+A</item>
+        <item>Desactivat</item>
+        <item>Ctrl+A</item>
+    </string-array>
+    <string name="title_chording_ctrl_key">Codi de tecla (Ctrl)</string>
+    <string-array name="chording_ctrl_key_entries">
+        <item>Ignora la tecla quan es prem sola</item>
+        <item>Ctrl (Esquerra)</item>
+        <item>Ctrl (Dreta)</item>
+    </string-array>
+    <string name="title_chording_alt_key">Codi de tecla (Alt)</string>
+    <string-array name="chording_alt_key_entries">
+        <item>Ignora la tecla quan es prem sola</item>
+        <item>Alt (Esquerra)</item>
+        <item>Alt (Dreta)</item>
+    </string-array>
+    <string name="title_chording_meta_key">Codi de tecla (Meta)</string>
+    <string-array name="chording_meta_key_entries">
+        <item>Ignora la tecla quan es prem sola</item>
+        <item>Meta (Esquerra)</item>
+        <item>Meta (Dreta)</item>
+    </string-array>
+    <string name="title_vertical_correction">Correcció vertical del punt de contacte</string>
+    <string name="title_touch_down">Escriu en tocar la tecla</string>
+    <string name="title_replacement">Substitució per un caràcter secundari</string>
+    <string-array name="popup_replace_method_entries">
+        <item>Esborra i escriu</item>
+        <item>Selecciona i substitueix</item>
+        <item>Substitueix el text en composició</item>
+    </string-array>
+    <string name="title_slide_keys">Lliscament per les tecles</string>
+    <string-array name="slide_keys_entries">
+        <item>Ignora les tecles en lliscar el dit</item>
+        <item>Primera tecla</item>
+        <item>Última tecla</item>
+        <item>Primera i última tecla</item>
+        <item>Totes les tecles tocades</item>
+        <item>Llisca cap al centre per veure més caràcters</item>
+    </string-array>
+    <string name="title_long_press_alternate_keys">Pulsació llarga</string>
+    <string name="title_long_press_duration">Durada de la pulsació llarga</string>
+    <string name="title_suggested_punctuation">Signes de puntuació suggerits</string>
+    <string name="title_popup_content">Caràcters del menú emergent</string>
+    <string-array name="popup_content_entries">
+        <item>Sense menú emergent</item>
+        <item>Repeteix automàticament en lloc d’obrir el menú</item>
+        <item>Només variants  3 ⇒ ³, e ⇒ é</item>
+        <item>Inclou els símbols de Maj  3 ⇒ #³, e ⇒ é</item>
+        <item>Inclou també les majúscules  3 ⇒ #³, e ⇒ Eé</item>
+        <item>Inclou també el caràcter de la tecla  3 ⇒ 3#³, e ⇒ eEé</item>
+    </string-array>
+    <string name="title_input_mode_settings">Configuració de l’entrada</string>
+    <string name="title_fullscreen_override">Editor a pantalla completa en horitzontal</string>
+    <string name="summary_fullscreen_override_true">Utilitza la vista normal</string>
+    <string name="summary_fullscreen_override_false">Pantalla completa en pantalles petites</string>
+    <string name="title_force_keyboard_on">Mostra el teclat en pantalla</string>
+    <string name="summary_force_keyboard_on_true">Sempre</string>
+    <string name="summary_force_keyboard_on_false">Només si no hi ha teclat físic</string>
+    <string name="title_keyboard_notification">Notificació permanent</string>
+    <string name="summary_keyboard_notification_true">Toca la notificació per obrir el teclat</string>
+    <string name="summary_keyboard_notification_false">Sense notificació</string>
+    <string name="title_application_category">Configuració per aplicació</string>
+    <string name="summary_connectbot_tab_hack_true">Mode de compatibilitat</string>
+    <string name="summary_connectbot_tab_hack_false">Envia una pulsació normal de Tab</string>
+    <string name="title_debugging">Depuració</string>
+    <string name="title_input_connection_details">Detalls de la connexió d’entrada</string>
+    <string name="title_touch_pos">Punt de contacte</string>
+    <string name="summary_touch_pos_true">Marca els tocs a la pantalla</string>
+    <string name="title_vibrate_len">Durada de la vibració</string>
+    <string name="title_click_volume">Volum de les tecles</string>
+    <string name="title_click_method">Control del volum</string>
+    <string name="summary_touch_pos_false">Desactivat</string>
+    <string-array name="click_method_entries">
+        <item>Valor predeterminat del sistema</item>
+        <item>Volum fix</item>
+        <item>Segueix el volum multimèdia</item>
+        <item>Varia a la inversa del volum multimèdia</item>
+    </string-array>
+    <string name="percent">per cent</string>
+    <string name="title_swipe_gestures">Gestos de lliscament (experimental)</string>
+    <string name="title_hardware_key_actions">Botons físics</string>
+    <string name="title_swipe_up">Llisca cap amunt</string>
+    <string name="title_swipe_down">Llisca cap avall</string>
+    <string name="title_swipe_left">Llisca cap a l’esquerra</string>
+    <string name="title_swipe_right">Llisca cap a la dreta</string>
+    <string name="title_vol_up">Apuja el volum</string>
+    <string name="title_vol_down">Abaixa el volum</string>
+    <string-array name="swipe_action_entries">
+        <item>Cap acció</item>
+        <item>Amaga el teclat</item>
+        <item>Mostra o amaga la fila addicional</item>
+        <item>@string/main_setup_settings</item>
+        <item>Mostra o amaga els suggeriments</item>
+        <item>@string/voice_input</item>
+        <item>Canvia la distribució</item>
+        <item>Augmenta l’alçada</item>
+        <item>Redueix l’alçada</item>
+        <item>Idioma anterior</item>
+        <item>Idioma següent</item>
+    </string-array>
+    <string name="layout_ics">Ice Cream Sandwich (Caràcters secundaris clars)</string>
+    <string name="layout_ics_darker">Ice Cream Sandwich (Caràcters secundaris foscos)</string>
+    <string name="layout_stone_bold">Stone (Negreta)</string>
+    <string name="layout_stone_normal">Stone (Normal)</string>
+    <string name="layout_trans">Transparent</string>
+    <string name="layout_trans_neon">Transparent (Experimental)</string>
+    <string name="layout_high_contrast">Basic (Contrast alt)</string>
+    <string name="voice_not_enabled_warning">L’entrada de veu no està disponible en aquesta versió.</string>
+    <string name="recorrect_warning">Per corregir paraules anteriors cal Android 2.3 o posterior.</string>
+</resources>
