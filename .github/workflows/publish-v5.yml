@@ -1,0 +1,102 @@
+name: Publish Extended v5
+on:
+  push:
+    branches: [publish-v5]
+    paths:
+      - '.github/workflows/publish-v5.yml'
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_SHA: 'f07105b77c0833b9bf875cf51c1a2c20f3f09ad9'
+      RUN_ID: '52611799284'
+      ARTIFACT_ID: '18181938445'
+      ARTIFACT_DIGEST: 'sha256:b808b5316b011fc996c468db2b30d658df6c68b713d8d21d055cf0d73b7466f4'
+      APK_SHA256: '57c2e14a4a9cc5f98476f935e97acab91fe122b8ded87aefb8d02e6e29d20b6c'
+      TAG: v5
+      APK: HackersKeyboardExtended-v5.apk
+    steps:
+      - name: Check the source commit and download the tested APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" |
+            jq -e --arg sha "$SOURCE_SHA" '.conclusion == "success" and .head_sha == $sha and .head_branch == "develop" and .event == "push"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/artifacts" |
+            jq -e --argjson id "$ARTIFACT_ID" --arg digest "$ARTIFACT_DIGEST" '
+              .artifacts | any(.id == $id and .name == "HackersKeyboardExtended-v5"
+              and .digest == $digest and .expired == false)'
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name HackersKeyboardExtended-v5 --dir "$RUNNER_TEMP/verified"
+          mv "$RUNNER_TEMP/verified/app-release.apk" "$APK"
+          printf '%s  %s\n' "$APK_SHA256" "$APK" | sha256sum --check
+      - name: Publish the verified APK as the latest stable release
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v4"'
+          cat > notes.md <<'NOTES'
+          Stable release of **Hacker’s Keyboard Extended v5**, based on Hacker’s Keyboard 1.41.1. You can install it over v4 or any v5 beta. It has the same keyboard behavior as beta 5.
+
+          ### Changes since v4
+
+          #### Slide to type alternate letters
+
+          - **Open popup by sliding toward center (letter variants only)** is the new default under **Key behavior settings → Sliding key events**. An inward slide opens a popup only on a letter key that offers a different letter. A change of case, a digit or a symbol alone does not qualify. Letters such as **ß**, **ø** and **ł** qualify when offered on **s**, **o** and **l**.
+          - A blocked slide keeps the original letter in both touch-down and release typing. On the Hungarian four-row layout, sliding from **q** keeps **q**. Hold **q** for **1**. Sliding from **e** still shows **3é** in the same positions as a long press. The new mode leaves the full popup intact.
+          - **Upgrading from v4?** Your saved slide setting stays selected. Choose the last entry in **Sliding key events** to enable the new mode. The original unrestricted option still opens number and punctuation popups, including slides in either direction on the period key.
+          - The keyboard and settings screen now share the same default before you first open settings. The keyboard checks for letter variants once per key when loading the layout.
+
+          #### Touch-down typing
+
+          - Single-character replacements now use Android’s composing region directly. The replacement covers the character just typed and any selected completion, such as a browser’s suggested URL suffix, in either selection direction.
+          - Removed **Secondary character replacement**, its translated labels and the two methods that deleted or selected text before replacing it. The keyboard ignores any saved choice for this setting.
+          - If an editor provides no usable cursor position or rejects the composing region, the keyboard skips the replacement. It does not retry by deleting or selecting text. In an incompatible editor, turn off **Touch-down mode** to type on release.
+          - The keyboard now keeps the touch-down setting in memory and updates it when you change it. This removes repeated preference reads during typing. The old reflection and fallback code has also been removed.
+
+          #### Web fields and symbol keys
+
+          - **Key layout options → Disable Tab key** is new and off by default. Turn it on to use the normal four-row layout in web text fields, restoring the wider spacebar. Web autocorrection rules and the dedicated Tab keys on **?123 → ALT** and five-row layouts are unchanged.
+          - Fixed duplicate characters in symbol popups. On **?123 → ALT**, **Add shifted** and **Add upper** now exclude the character the key already types. Holding **√** no longer opens a popup containing only **√**. Holding **=** offers **≠≈∞**. **Add self** still includes the current character once.
+
+          #### Language, setup and notifications
+
+          - Completed interface translations across **46 language and regional variants**. Setup, help, settings, option lists, theme names, messages and notification controls follow Android’s language preferences independently of the typing layout.
+          - The setup page scrolls and long button labels wrap. The shorter instructions use the same labels as the buttons, including **Choose keyboard** and **Dictionaries**, and show the installed version.
+          - Corrected the **Theme and label settings** screen title. Localized the four-row and five-row labels, percentage summaries and build labels. The Russian and Bulgarian layout names now use native descriptions.
+          - The optional keyboard notification refreshes when the system language changes without repeating the alert or registering another receiver.
+
+          #### Build and verification
+
+          - Added automated tests for popup contents and character replacement, plus checks for translated option lists, packaged labels and preference defaults in the signed APK.
+          - Updated the project guide with setup instructions, a typing example, default settings and links to releases and the XDA discussion.
+
+          ### APK
+
+          - **Version** `v1.41.1-extended.5` (1041011)
+          - **Package** `org.pocketworkstation.pckeyboard`
+          - **Size** 2,545,213 bytes, an increase of 294,727 bytes over v4.
+          - **Android** 4.0 and later (minimum API 14, target API 26)
+          - **Native libraries** armeabi-v7a, arm64-v8a, x86 and x86_64
+          - **Build** Same code shrinking settings as v4, with instruction optimization and obfuscation disabled.
+          - **Signature** Same public AOSP testkey and v1 signing as previous Extended releases. The inherited signature check in Settings labels builds signed with this key **Custom**.
+
+          The signed APK passed the build, keyboard, layout, translation and signature checks. Its compiled method instructions, native libraries and packaged resources match the tested v5 beta 5 build.
+
+          [Full source comparison with v4](https://github.com/sziklaik/HackersKeyboardExtended/compare/v4...v5)
+          NOTES
+          printf '\nSHA-256 `%s`\n' "$APK_SHA256" >> notes.md
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$SOURCE_SHA"
+          gh release create "$TAG" "$APK" --repo "$GITHUB_REPOSITORY" --verify-tag --latest \
+            --title "Hacker's Keyboard Extended v5" --notes-file notes.md
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" |
+            jq -e --arg digest "sha256:$APK_SHA256" --arg name "$APK" '
+              (.prerelease | not) and (.draft | not) and (.assets | any(.name == $name and .state == "uploaded" and .digest == $digest))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" | jq -e --arg sha "$SOURCE_SHA" '.object.sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v5"'
