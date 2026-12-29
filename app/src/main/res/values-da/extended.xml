@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Lodret justering af berøringspunktet</string>
     <string name="title_touch_down">Skriv ved første berøring</string>
-    <string name="title_replacement">Erstatning med et alternativt tegn</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Slet og skriv nyt tegn</item>
-        <item>Markér og erstat</item>
-        <item>Erstat tekst under indtastning</item>
-    </string-array>
     <string name="title_slide_keys">Glid hen over taster</string>
     <string-array name="slide_keys_entries">
         <item>Ignorer taster, mens fingeren glider</item>

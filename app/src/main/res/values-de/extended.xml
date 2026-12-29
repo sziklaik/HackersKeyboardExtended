@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Vertikale Korrektur des Berührungspunkts</string>
     <string name="title_touch_down">Eingabe schon beim Berühren</string>
-    <string name="title_replacement">Ersetzen durch ein alternatives Zeichen</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Löschen und neu eingeben</item>
-        <item>Markieren und ersetzen</item>
-        <item>Noch nicht bestätigten Text ersetzen</item>
-    </string-array>
     <string name="title_slide_keys">Über Tasten gleiten</string>
     <string-array name="slide_keys_entries">
         <item>Tasten beim Gleiten ignorieren</item>

@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Поправка точки касания по вертикали</string>
     <string name="title_touch_down">Ввод при касании</string>
-    <string name="title_replacement">Замена на дополнительный символ</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Удалить и ввести заново</item>
-        <item>Выделить и заменить</item>
-        <item>Заменить неподтверждённый текст</item>
-    </string-array>
     <string name="title_slide_keys">Скольжение по клавишам</string>
     <string-array name="slide_keys_entries">
         <item>Игнорировать клавиши при скольжении</item>

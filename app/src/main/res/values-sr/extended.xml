@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Усправна корекција места додира</string>
     <string name="title_touch_down">Унос одмах при додиру</string>
-    <string name="title_replacement">Замена додатним знаком</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Избриши па унеси нови знак</item>
-        <item>Означи па замени</item>
-        <item>Замени још непотврђени текст</item>
-    </string-array>
     <string name="title_slide_keys">Клизање прстом преко тастера</string>
     <string-array name="slide_keys_entries">
         <item>Занемари тастере током клизања</item>

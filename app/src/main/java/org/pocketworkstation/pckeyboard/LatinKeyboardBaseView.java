@@ -42,8 +42,6 @@ import android.os.Handler;
 import android.os.Message;
 import android.os.SystemClock;
 import android.preference.PreferenceManager;
-import android.view.inputmethod.ExtractedText;
-import android.view.inputmethod.ExtractedTextRequest;
 import android.view.inputmethod.InputConnection;
 import android.util.AttributeSet;
 import android.util.Log;
@@ -1375,77 +1373,23 @@ public class LatinKeyboardBaseView extends View implements PointerTracker.UIProx
         mMiniKeyboardContainer = container;
     }
 
-    // v3 uses the same listener for popup characters and direct long-press actions.
+    // Shared by popup keys and direct long presses such as 0 → + on the phone pad.
     protected OnKeyboardActionListener createPopupKeyboardActionListener() {
         return new OnKeyboardActionListener() {
             public void onKey(int primaryCode, int[] keyCodes, int x, int y) {
-                popupDispatch: {
-                    if (primaryCode == mOldPreviewKeyIndex) break popupDispatch;
+                if (primaryCode != mOldPreviewKeyIndex) {
                     LatinIME ime = (LatinIME) mKeyboardActionListener;
-                    boolean touchDown = PreferenceManager.getDefaultSharedPreferences(ime)
-                            .getBoolean("compactModeEnabled", true);
-
-                    // Negative codes represent actions rather than characters.
-                    // The historical v3 removes the already typed primary
-                    // character before dispatching KEYCODE_OPTIONS.
-                    if (primaryCode < 0) {
-                        if (primaryCode == LatinKeyboardView.KEYCODE_OPTIONS && touchDown) {
+                    boolean touchDown = LatinIME.sKeyboardSettings.touchDownMode;
+                    if (touchDown && primaryCode >= 0) {
+                        EditingUtil.replaceTypedCharacter(ime.getCurrentInputConnection(), primaryCode);
+                    } else {
+                        // Opening settings cancels the character typed on touch-down.
+                        if (touchDown && primaryCode == LatinKeyboardView.KEYCODE_OPTIONS) {
                             InputConnection ic = ime.getCurrentInputConnection();
                             if (ic != null) ic.deleteSurroundingText(1, 0);
                         }
                         ime.onKey(primaryCode, keyCodes, x, y);
-                        break popupDispatch;
                     }
-                    if (!touchDown) {
-                        ime.onKey(primaryCode, keyCodes, x, y);
-                        break popupDispatch;
-                    }
-
-                    // Unlike v2, v3 uses the selected method in all editor types.
-                    int method = Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(ime)
-                            .getString("replaceText", "12"));
-                    InputConnection ic = ime.getCurrentInputConnection();
-                    if (method == 1) {
-                        if (ic != null) {
-                            ExtractedText et = ic.getExtractedText(new ExtractedTextRequest(), 0);
-                            if (et != null) {
-                                int a = et.startOffset + et.selectionStart;
-                                int b = et.startOffset + et.selectionEnd;
-                                int start = Math.min(a, b), end = Math.max(a, b);
-                                if (start > 0 && ic.setSelection(start - 1, end)) {
-                                    ime.onKey(primaryCode, keyCodes, x, y);
-                                    break popupDispatch;
-                                }
-                            }
-                        }
-                    } else if (method >= 2) {
-                        if (ic != null) {
-                            ExtractedText et = ic.getExtractedText(new ExtractedTextRequest(), 0);
-                            if (et != null) {
-                                int a = et.startOffset + et.selectionStart;
-                                int b = et.startOffset + et.selectionEnd;
-                                int start = Math.min(a, b), end = Math.max(a, b);
-                                if (start > 0) {
-                                    EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
-                                    word.start = start - 1;
-                                    word.end = end;
-                                    EditingUtil.underlineWord(ic, word);
-                                    ic.commitText(Character.toString((char) primaryCode), 1);
-                                }
-                            }
-                        }
-                        break popupDispatch;
-                    } else if (ic != null) {
-                        ic.beginBatchEdit();
-                        ic.deleteSurroundingText(1, 0);
-                        ime.onKey(primaryCode, keyCodes, x, y);
-                        ic.endBatchEdit();
-                        break popupDispatch;
-                    }
-                    // Preserve the historical fallback if selection or deletion
-                    // cannot be performed through the current input connection.
-                    ime.onText(null);
-                    ime.onKey(primaryCode, keyCodes, x, y);
                 }
                 dismissPopupKeyboard();
             }

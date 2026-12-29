@@ -114,7 +114,7 @@ def preferences(data):
     return result
 
 
-def main(apk, replacement_default='0'):
+def main(apk):
     with zipfile.ZipFile(apk) as z:
         names, values = default_resources(z.read("resources.arsc"))
         prefs = preferences(z.read("res/xml/prefs.xml"))
@@ -129,21 +129,12 @@ def main(apk, replacement_default='0'):
             raise ValueError(f"Expected string, found value type {kind}")
         return val
 
-    for key, expected in (("keyboard_vertical_correction", "8"), ("replaceText", replacement_default)):
-        actual = resolve(prefs[key]["defaultValue"])
-        if actual != expected:
-            raise ValueError(f"{key}: expected {expected!r}, got {actual!r}")
-        print(f"{key}: {actual!r} (string)")
-
-    selection = prefs["replaceText"]
-    if selection["entryValues"][0] != 1 or names[selection["entryValues"][1]] != "array/popup_replace_method_values":
-        raise ValueError("replaceText: incorrect entryValues resource")
-    if resolve(selection["entryValues"]) != ("0", "1", "2"):
-        raise ValueError("replaceText: incorrect method values")
-    if len(resolve(selection["entries"])) != 3:
-        raise ValueError("replaceText: incorrect number of labels")
-    if selection.get("dependency") != (3, "compactModeEnabled"):
-        raise ValueError("replaceText: touch-down dependency missing")
+    if resolve(prefs["keyboard_vertical_correction"]["defaultValue"]) != "8":
+        raise ValueError("Vertical touch correction must default to the string 8")
+    removed = {"string/title_replacement", "string/extended_replace_text_default",
+               "array/popup_replace_method_entries", "array/popup_replace_method_values"}
+    if "replaceText" in prefs or removed.intersection(names.values()):
+        raise ValueError("Obsolete replacement selector or resources found in APK")
     if prefs["compactModeEnabled"].get("defaultValue") != (18, 0xffffffff):
         raise ValueError("Touch-down mode must default to true")
     web_tab = prefs["pref_disable_web_tab"]
@@ -155,4 +146,4 @@ def main(apk, replacement_default='0'):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "0")
+    main(sys.argv[1])

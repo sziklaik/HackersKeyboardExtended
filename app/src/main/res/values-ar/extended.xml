@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">تصحيح موضع اللمس عموديًا</string>
     <string name="title_touch_down">الكتابة فور لمس المفتاح</string>
-    <string name="title_replacement">طريقة الاستبدال بحرف بديل</string>
-    <string-array name="popup_replace_method_entries">
-        <item>الحذف ثم الكتابة</item>
-        <item>التحديد ثم الاستبدال</item>
-        <item>استبدال النص قيد الإنشاء</item>
-    </string-array>
     <string name="title_slide_keys">تمرير الإصبع على المفاتيح</string>
     <string-array name="slide_keys_entries">
         <item>تجاهل المفاتيح أثناء التمرير</item>

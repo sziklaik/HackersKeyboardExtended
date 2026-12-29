@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Svislá korekce místa dotyku</string>
     <string name="title_touch_down">Psát už při dotyku</string>
-    <string name="title_replacement">Nahrazení znaku alternativou</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Smazat a zadat nový znak</item>
-        <item>Označit a nahradit</item>
-        <item>Nahradit rozepsaný text</item>
-    </string-array>
     <string name="title_slide_keys">Tažení po klávesách</string>
     <string-array name="slide_keys_entries">
         <item>Při tažení klávesy ignorovat</item>

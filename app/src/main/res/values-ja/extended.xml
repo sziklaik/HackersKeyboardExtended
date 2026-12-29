@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">タッチ位置の上下補正</string>
     <string name="title_touch_down">キーに触れた瞬間に入力</string>
-    <string name="title_replacement">別の文字への置き換え方法</string>
-    <string-array name="popup_replace_method_entries">
-        <item>削除してから入力</item>
-        <item>選択してから置き換え</item>
-        <item>未確定の文字列を置き換え</item>
-    </string-array>
     <string name="title_slide_keys">キーの上で指を滑らせたとき</string>
     <string-array name="slide_keys_entries">
         <item>通過したキーを無視</item>

@@ -519,17 +519,6 @@
         <item>8</item>
     </string-array>
 
-    <string-array name="popup_replace_method_entries">
-        <item>Delete previous, then type secondary</item>
-        <item>Select previous, then replace</item>
-        <item>Composing-region replacement</item>
-    </string-array>
-    <string-array name="popup_replace_method_values" translatable="false">
-        <item>0</item>
-        <item>1</item>
-        <item>2</item>
-    </string-array>
- 
     <string name="percent">percent</string>
 
     <string name="title_top_row_scale">5th row height adjustment</string>
@@ -673,5 +662,4 @@
     <string name="summary_actions">Assign actions to swipes and hardware keys</string>
     <string name="title_vertical_correction">Vertical touch correction</string>
     <string name="title_touch_down">Touch-down mode</string>
-    <string name="title_replacement">Secondary character replacement</string>
 </resources>

@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Pieskāriena vietas vertikālā korekcija</string>
     <string name="title_touch_down">Ievadīt uzreiz pēc pieskāriena sākuma</string>
-    <string name="title_replacement">Aizstāšana ar papildu rakstzīmi</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Dzēst un ievadīt jaunu rakstzīmi</item>
-        <item>Atlasīt un aizstāt</item>
-        <item>Aizstāt vēl neapstiprināto tekstu</item>
-    </string-array>
     <string name="title_slide_keys">Slidināšana pār taustiņiem</string>
     <string-array name="slide_keys_entries">
         <item>Slidinot ignorēt taustiņus</item>

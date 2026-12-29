@@ -222,16 +222,6 @@
             android:defaultValue="true"
             android:persistent="true"
             />
-
-    <org.pocketworkstation.pckeyboard.AutoSummaryListPreference
-            android:key="replaceText"
-            android:title="@string/title_replacement"
-            android:entries="@array/popup_replace_method_entries"
-            android:entryValues="@array/popup_replace_method_values"
-            android:defaultValue="@string/extended_replace_text_default"
-            android:dependency="compactModeEnabled"
-            android:persistent="true"
-            />
     </PreferenceCategory>
 
     <PreferenceCategory

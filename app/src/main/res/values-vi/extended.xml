@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Hiệu chỉnh điểm chạm theo chiều dọc</string>
     <string name="title_touch_down">Nhập ngay khi chạm phím</string>
-    <string name="title_replacement">Cách thay ký tự gốc bằng ký tự khác</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Xóa rồi nhập</item>
-        <item>Chọn rồi thay thế</item>
-        <item>Thay thế văn bản đang soạn</item>
-    </string-array>
     <string name="title_slide_keys">Khi trượt ngón tay qua các phím</string>
     <string-array name="slide_keys_entries">
         <item>Bỏ qua các phím khi trượt</item>

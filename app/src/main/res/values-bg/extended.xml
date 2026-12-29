@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Вертикална корекция на точката на докосване</string>
     <string name="title_touch_down">Въвеждане още при докосване</string>
-    <string name="title_replacement">Замяна с допълнителен знак</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Изтриване и въвеждане на нов знак</item>
-        <item>Избиране и замяна</item>
-        <item>Замяна на непотвърдения текст</item>
-    </string-array>
     <string name="title_slide_keys">Плъзгане по клавишите</string>
     <string-array name="slide_keys_entries">
         <item>Пренебрегване на клавишите при плъзгане</item>

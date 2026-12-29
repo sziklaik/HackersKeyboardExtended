@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Dikey dokunma düzeltmesi</string>
     <string name="title_touch_down">Dokunur dokunmaz yaz</string>
-    <string name="title_replacement">Alternatif karakteri yerleştirme yöntemi</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Sil ve yaz</item>
-        <item>Seç ve değiştir</item>
-        <item>Oluşturulmakta olan metni değiştir</item>
-    </string-array>
     <string name="title_slide_keys">Tuşlar üzerinde kaydırma</string>
     <string-array name="slide_keys_entries">
         <item>Kaydırırken tuşları yok say</item>

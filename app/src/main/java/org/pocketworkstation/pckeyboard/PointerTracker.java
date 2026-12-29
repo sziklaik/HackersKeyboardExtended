@@ -23,7 +23,6 @@ import org.pocketworkstation.pckeyboard.LatinKeyboardBaseView.OnKeyboardActionLi
 import org.pocketworkstation.pckeyboard.LatinKeyboardBaseView.UIHandler;
 
 import android.content.res.Resources;
-import android.preference.PreferenceManager;
 import org.pocketworkstation.pckeyboard.Keyboard.Key;
 import android.util.Log;
 import android.view.MotionEvent;
@@ -315,8 +314,7 @@ public class PointerTracker {
                 mIsRepeatableKey = true;
             } else if (!isModifierInternal(keyIndex)
                     && !(mKeyDetector instanceof MiniKeyboardKeyDetector)
-                    && PreferenceManager.getDefaultSharedPreferences(LatinIME.sInstance)
-                            .getBoolean("compactModeEnabled", true)) {
+                    && LatinIME.sKeyboardSettings.touchDownMode) {
                 getPreviewText(mKeys[keyIndex]);
                 return;
             }

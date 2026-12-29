@@ -61,7 +61,8 @@ public final class GlobalKeyboardSettings {
     // Read by CandidateView
     public float candidateScalePref = 1.0f;
     //
-    // Read by PointerTracker
+    // Read by PointerTracker and LatinKeyboardBaseView
+    public boolean touchDownMode = true;
     public int sendSlideKeys = 0;
     
     /* Updated by LatinIME */
@@ -137,6 +138,13 @@ public final class GlobalKeyboardSettings {
         addStringPref("pref_slide_keys_int", new StringPref() {
             public void set(String val) { sendSlideKeys = Integer.valueOf(val); }
             public String getDefault() { return "0"; }
+            public int getFlags() { return FLAG_PREF_NONE; }
+        });
+
+        // Keep the historical preference key, separate from the compact 5-row layout.
+        addBooleanPref("compactModeEnabled", new BooleanPref() {
+            public void set(boolean val) { touchDownMode = val; }
+            public boolean getDefault() { return true; }
             public int getFlags() { return FLAG_PREF_NONE; }
         });
 

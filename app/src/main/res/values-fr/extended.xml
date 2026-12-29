@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Correction verticale du point de contact</string>
     <string name="title_touch_down">Saisir dès le contact</string>
-    <string name="title_replacement">Remplacement par un caractère secondaire</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Effacer puis saisir</item>
-        <item>Sélectionner puis remplacer</item>
-        <item>Remplacer le texte en cours de composition</item>
-    </string-array>
     <string name="title_slide_keys">Glissement sur les touches</string>
     <string-array name="slide_keys_entries">
         <item>Ignorer les touches pendant le glissement</item>

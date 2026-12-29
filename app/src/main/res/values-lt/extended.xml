@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Vertikalioji lietimo taško pataisa</string>
     <string name="title_touch_down">Įvesti vos palietus</string>
-    <string name="title_replacement">Keitimas papildomu ženklu</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Ištrinti ir įvesti naują ženklą</item>
-        <item>Pažymėti ir pakeisti</item>
-        <item>Pakeisti dar nepatvirtintą tekstą</item>
-    </string-array>
     <string name="title_slide_keys">Slydimas pirštu per klavišus</string>
     <string-array name="slide_keys_entries">
         <item>Slystant nepaisyti klavišų</item>

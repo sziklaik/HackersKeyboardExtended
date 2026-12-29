@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Verticale correctie van het aanraakpunt</string>
     <string name="title_touch_down">Invoeren zodra je de toets aanraakt</string>
-    <string name="title_replacement">Vervanging door een alternatief teken</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Wissen en dan typen</item>
-        <item>Selecteren en dan vervangen</item>
-        <item>Nog niet bevestigde tekst vervangen</item>
-    </string-array>
     <string name="title_slide_keys">Over toetsen glijden</string>
     <string-array name="slide_keys_entries">
         <item>Toetsen negeren tijdens het glijden</item>

@@ -78,3 +78,9 @@ Version `v1.41.1-extended.5-beta.2` (1041007) retains the beta 1 popup fixes, pa
 The setup screen, keyboard preferences, option lists, help, notifications and feedback messages use Android resources across the existing 46 locale variants. The setup page scrolls to accommodate longer translations. Switching layouts does not change the interface language. The theme preferences now use their own screen title.
 
 Version `v1.41.1-extended.5-beta.3` (1041008) keeps the existing preference keys, values, defaults, keyboard layouts, application ID and signing configuration. CI checks the language resources and looks for representative translations in the APK. These checks do not assess writing quality or on-device layout.
+
+## Extended v5 beta 4
+
+Touch-down typing uses a direct `InputConnection.setComposingRegion` call for all single-character replacements. It includes a selected completion in either direction. If no valid range is available or the editor rejects the region, the keyboard skips the commit. There is no selection or deletion fallback. The replacement selector, its translations and the legacy fallback path have been removed. The existing touch-down switch is cached with the other live preferences.
+
+Version `v1.41.1-extended.5-beta.4` (1041009) retains the package ID, API 14 minimum, signing configuration and keyboard layouts. A previously saved replacement choice has no effect.

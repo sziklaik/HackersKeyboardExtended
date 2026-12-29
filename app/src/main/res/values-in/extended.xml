@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Koreksi posisi sentuhan vertikal</string>
     <string name="title_touch_down">Langsung ketik saat tombol disentuh</string>
-    <string name="title_replacement">Cara mengganti dengan karakter alternatif</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Hapus lalu ketik</item>
-        <item>Pilih lalu ganti</item>
-        <item>Ganti teks yang sedang disusun</item>
-    </string-array>
     <string name="title_slide_keys">Menggeser jari melintasi tombol</string>
     <string-array name="slide_keys_entries">
         <item>Abaikan tombol saat menggeser</item>

@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Justera tryckpunkten i höjdled</string>
     <string name="title_touch_down">Skriv direkt vid beröring</string>
-    <string name="title_replacement">Ersätt med alternativt tecken</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Radera och skriv nytt tecken</item>
-        <item>Markera och ersätt</item>
-        <item>Ersätt text som ännu inte bekräftats</item>
-    </string-array>
     <string name="title_slide_keys">Dra över tangenterna</string>
     <string-array name="slide_keys_entries">
         <item>Ignorera tangenter medan fingret glider</item>

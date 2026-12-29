@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Korekta punktu dotyku w pionie</string>
     <string name="title_touch_down">Wpisuj już w chwili dotknięcia</string>
-    <string name="title_replacement">Zamiana na znak dodatkowy</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Usuń i wpisz nowy znak</item>
-        <item>Zaznacz i zastąp</item>
-        <item>Zastąp niezatwierdzony tekst</item>
-    </string-array>
     <string name="title_slide_keys">Przesuwanie palcem po klawiszach</string>
     <string-array name="slide_keys_entries">
         <item>Ignoruj klawisze podczas przesuwania</item>

@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Navpični popravek mesta dotika</string>
     <string name="title_touch_down">Vnos takoj ob dotiku</string>
-    <string name="title_replacement">Zamenjava z dodatnim znakom</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Izbriši in vnesi nov znak</item>
-        <item>Označi in zamenjaj</item>
-        <item>Zamenjaj še nepotrjeno besedilo</item>
-    </string-array>
     <string name="title_slide_keys">Drsenje po tipkah</string>
     <string-array name="slide_keys_entries">
         <item>Med drsenjem prezri tipke</item>

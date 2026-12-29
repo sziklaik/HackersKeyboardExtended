@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- These are persisted as strings, not integers or quoted string literals. -->
+    <!-- Persist the touch offset as a string. -->
     <string name="extended_vertical_correction_default" translatable="false">8</string>
-    <string name="extended_replace_text_default" translatable="false">2</string>
 </resources>

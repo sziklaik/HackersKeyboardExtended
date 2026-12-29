@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Correção vertical do ponto de toque</string>
     <string name="title_touch_down">Digitar assim que tocar na tecla</string>
-    <string name="title_replacement">Substituição por um caractere secundário</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Apagar e digitar</item>
-        <item>Selecionar e substituir</item>
-        <item>Substituir o texto em composição</item>
-    </string-array>
     <string name="title_slide_keys">Deslizar pelas teclas</string>
     <string-array name="slide_keys_entries">
         <item>Ignorar as teclas ao deslizar</item>

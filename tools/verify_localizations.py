@@ -72,7 +72,7 @@ def main(apk=None):
         check(locale, default, labels)
         if pool is not None:
             for name in ('main_setup_settings', 'title_touch_down', 'title_disable_web_tab',
-                         'title_vertical_correction', 'title_replacement', 'help_layouts'):
+                         'title_vertical_correction', 'title_slide_keys', 'help_layouts'):
                 value = text(labels[name]).replace("\\'", "'")
                 if value not in pool:
                     raise ValueError(f'{locale}: {name} missing from packaged string pool')

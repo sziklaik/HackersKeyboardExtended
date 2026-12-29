@@ -85,12 +85,6 @@
     </string-array>
     <string name="title_vertical_correction">Érintési pont függőleges korrekciója</string>
     <string name="title_touch_down">Bevitel már érintéskor</string>
-    <string name="title_replacement">Csere másodlagos karakterre</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Törlés, majd beírás</item>
-        <item>Kijelölés, majd csere</item>
-        <item>A szerkesztés alatt álló szöveg cseréje</item>
-    </string-array>
     <string name="title_slide_keys">Ujjhúzás a billentyűkön</string>
     <string-array name="slide_keys_entries">
         <item>Áthúzáskor ne írjon be karaktert</item>

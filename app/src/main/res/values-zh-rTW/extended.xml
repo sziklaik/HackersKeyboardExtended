@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">垂直觸控位置校正</string>
     <string name="title_touch_down">觸碰按鍵時立即輸入</string>
-    <string name="title_replacement">替代字元的取代方式</string>
-    <string-array name="popup_replace_method_entries">
-        <item>先刪除再輸入</item>
-        <item>先選取再取代</item>
-        <item>取代尚未確認的文字</item>
-    </string-array>
     <string name="title_slide_keys">手指滑過按鍵時</string>
     <string-array name="slide_keys_entries">
         <item>略過滑經的按鍵</item>

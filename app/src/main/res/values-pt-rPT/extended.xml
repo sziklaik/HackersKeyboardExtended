@@ -49,12 +49,6 @@
         <item>Meta (Direita)</item>
     </string-array>
     <string name="title_touch_down">Escrever logo ao tocar na tecla</string>
-    <string name="title_replacement">Substituição por um caráter secundário</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Apagar e escrever</item>
-        <item>Selecionar e substituir</item>
-        <item>Substituir o texto em composição</item>
-    </string-array>
     <string name="title_slide_keys">Deslizar sobre as teclas</string>
     <string-array name="slide_keys_entries">
         <item>Ignorar as teclas ao deslizar</item>

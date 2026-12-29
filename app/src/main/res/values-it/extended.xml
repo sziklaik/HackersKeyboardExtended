@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Correzione verticale del punto di contatto</string>
     <string name="title_touch_down">Digita al primo contatto</string>
-    <string name="title_replacement">Sostituzione con un carattere secondario</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Elimina e digita</item>
-        <item>Seleziona e sostituisci</item>
-        <item>Sostituisci il testo in composizione</item>
-    </string-array>
     <string name="title_slide_keys">Scorrimento sui tasti</string>
     <string-array name="slide_keys_entries">
         <item>Ignora i tasti durante lo scorrimento</item>

@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Correcció vertical del punt de contacte</string>
     <string name="title_touch_down">Escriu en tocar la tecla</string>
-    <string name="title_replacement">Substitució per un caràcter secundari</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Esborra i escriu</item>
-        <item>Selecciona i substitueix</item>
-        <item>Substitueix el text en composició</item>
-    </string-array>
     <string name="title_slide_keys">Lliscament per les tecles</string>
     <string-array name="slide_keys_entries">
         <item>Ignora les tecles en lliscar el dit</item>

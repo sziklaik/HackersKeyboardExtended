@@ -906,13 +906,7 @@ public class LatinIME extends InputMethodService implements
 
     private void checkReCorrectionOnStart() {
         if (mReCorrectionEnabled && isPredictionOn()) {
-            // First get the cursor position. This is required by
-            // setOldSuggestions(), so that
-            // it can pass the correct range to setComposingRegion(). At this
-            // point, we don't
-            // have valid values for mLastSelectionStart/Stop because
-            // onUpdateSelection() has
-            // not been called yet.
+            // onUpdateSelection has not yet supplied the initial selection.
             InputConnection ic = getCurrentInputConnection();
             if (ic == null)
                 return;
@@ -2063,10 +2057,7 @@ public class LatinIME extends InputMethodService implements
     }
 
     public void onText(CharSequence text) {
-        if (text == null) {
-            measureCps();
-            return;
-        }
+        if (text == null) return;
         //mDeadAccentBuffer.clear();  // FIXME
         InputConnection ic = getCurrentInputConnection();
         if (ic == null)
@@ -2487,18 +2478,6 @@ public class LatinIME extends InputMethodService implements
         return stringList;
     }
 
-    private void showCorrections(WordAlternatives alternatives) {
-        // Historical v1: set the composing region to the preceding character.
-        InputConnection ic = getCurrentInputConnection();
-        if (ic == null) return;
-        int cursor = EditingUtil.getCursorPosition(ic);
-        if (cursor <= 0) return;
-        EditingUtil.SelectedWord word = new EditingUtil.SelectedWord();
-        word.start = cursor - 1;
-        word.end = cursor;
-        EditingUtil.underlineWord(ic, word);
-    }
-
     private void showSuggestions(WordComposer word) {
         // long startTime = System.currentTimeMillis(); // TIME MEASUREMENT!
         // TODO Maybe need better way of retrieving previous word
@@ -2679,37 +2658,6 @@ public class LatinIME extends InputMethodService implements
         updateShiftKeyState(getCurrentInputEditorInfo());
     }
 
-    /**
-     * Tries to apply any typed alternatives for the word if we have any cached
-     * alternatives, otherwise tries to find new corrections and completions for
-     * the word.
-     *
-     * @param touching
-     *            The word that the cursor is touching, with position
-     *            information
-     * @return true if an alternative was found, false otherwise.
-     */
-    private boolean applyTypedAlternatives(EditingUtil.SelectedWord touching) {
-        // Historical v3 treats all values >= 2 as composing-region replacement.
-        // Its fallback string is "12", which takes the same branch as 2.
-        int method = Integer.parseInt(PreferenceManager.getDefaultSharedPreferences(this)
-                .getString("replaceText", "12"));
-        if (method >= 2) {
-            showCorrections(null);
-        } else {
-            InputConnection ic = getCurrentInputConnection();
-            if (ic != null) {
-                if (method == 0) {
-                    ic.deleteSurroundingText(1, 0);
-                } else {
-                    int cursor = EditingUtil.getCursorPosition(ic);
-                    if (cursor > 0) ic.setSelection(cursor - 1, cursor);
-                }
-            }
-        }
-        return method != 0;
-    }
-
     private void setOldSuggestions() {
         if (mCandidateView != null
                 && mCandidateView.isShowingAddToDictionaryHint()) {
@@ -2719,11 +2667,6 @@ public class LatinIME extends InputMethodService implements
         if (ic == null)
             return;
         if (!mPredicting) {
-            // Extract the selected or touching text
-            EditingUtil.SelectedWord touching = EditingUtil
-                    .getWordAtCursorOrSelection(ic, mLastSelectionStart,
-                            mLastSelectionEnd, mWordSeparators);
-
             abortCorrection(true);
             setNextSuggestions(); // Show the punctuation suggestions list
         } else {
@@ -3437,34 +3380,11 @@ public class LatinIME extends InputMethodService implements
         // Disabled in the historical v1 APK.
     }
 
-    // Characters per second measurement
-
-    private long mLastCpsTime;
-    private static final int CPS_BUFFER_SIZE = 16;
-    private long[] mCpsIntervals = new long[CPS_BUFFER_SIZE];
-    private int mCpsIndex;
-    private static Pattern NUMBER_RE = Pattern.compile("(\\d+).*");
-
-    private void measureCps() {
-        // Historical v1 repurposes CPS measurement for popup replacement.
-        InputConnection ic = getCurrentInputConnection();
-        if (ic == null) return;
-        ic.beginBatchEdit();
-        if (mPredicting && mComposing.length() > 0) {
-            int length = mComposing.length();
-            mComposing.delete(length - 1, length);
-            mWord.deleteLast();
-            ic.setComposingText(mComposing, 1);
-            if (length == 1) mPredicting = false;
-        } else {
-            applyTypedAlternatives(null);
-        }
-        ic.endBatchEdit();
-    }
-
     public void onAutoCompletionStateChanged(boolean isAutoCompletion) {
         mKeyboardSwitcher.onAutoCompletionStateChanged(isAutoCompletion);
     }
+
+    private static final Pattern NUMBER_RE = Pattern.compile("(\\d+).*");
 
     static int getIntFromString(String val, int defVal) {
         Matcher num = NUMBER_RE.matcher(val);

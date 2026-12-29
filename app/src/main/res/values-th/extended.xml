@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">ปรับตำแหน่งสัมผัสในแนวตั้ง</string>
     <string name="title_touch_down">พิมพ์ทันทีที่แตะแป้น</string>
-    <string name="title_replacement">วิธีแทนที่ด้วยอักขระทางเลือก</string>
-    <string-array name="popup_replace_method_entries">
-        <item>ลบแล้วพิมพ์</item>
-        <item>เลือกแล้วแทนที่</item>
-        <item>แทนที่ข้อความที่กำลังพิมพ์</item>
-    </string-array>
     <string name="title_slide_keys">เมื่อลากนิ้วผ่านแป้น</string>
     <string-array name="slide_keys_entries">
         <item>ไม่พิมพ์แป้นที่ลากผ่าน</item>

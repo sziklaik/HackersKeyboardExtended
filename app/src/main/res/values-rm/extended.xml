@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Correcziun verticala dal punct da contact</string>
     <string name="title_touch_down">Scriver gist cura ch’ins tutga la tasta</string>
-    <string name="title_replacement">Remplazzar cun in segn alternativ</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Stizzar e scriver</item>
-        <item>Marcar e remplazzar</item>
-        <item>Remplazzar il text anc betg confermà</item>
-    </string-array>
     <string name="title_slide_keys">Glischnar sur las tastas</string>
     <string-array name="slide_keys_entries">
         <item>Ignorar las tastas durant il moviment</item>

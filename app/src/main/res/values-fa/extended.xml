@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">اصلاح عمودی محل لمس</string>
     <string name="title_touch_down">تایپ به‌محض لمس کلید</string>
-    <string name="title_replacement">روش جایگزینی با نویسهٔ دیگر</string>
-    <string-array name="popup_replace_method_entries">
-        <item>حذف و سپس تایپ</item>
-        <item>انتخاب و سپس جایگزینی</item>
-        <item>جایگزینی متن در حال تایپ</item>
-    </string-array>
     <string name="title_slide_keys">کشیدن انگشت روی کلیدها</string>
     <string-array name="slide_keys_entries">
         <item>نادیده گرفتن کلیدها هنگام کشیدن انگشت</item>

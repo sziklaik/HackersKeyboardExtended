@@ -18,11 +18,10 @@ For other keys with alternate characters, slide horizontally toward the center o
 | --- | --- | --- |
 | Touch-down mode | Enters characters when you touch a key. Turn it off to type on release. | On |
 | Sliding key events | Controls what happens when you slide from one key to another. | Open popup by sliding toward center |
-| Secondary character replacement | Chooses how a popup character replaces the one already typed in touch-down mode. | Composing-region replacement |
 | Vertical touch correction | Adjusts the vertical touch offset from 0 to 16 dp. | 8 dp |
 | Disable Tab key (v5 beta 2) | Uses the normal 4-row layout in web text fields. Available under **Key layout options**. | Off |
 
-If an app leaves the original character in place, try **Select previous, then replace** or **Delete previous, then type secondary** under **Secondary character replacement**.
+In v5 beta 4, touch-down typing always uses Android’s composing region to replace the first character and any selected completion, such as a browser’s suggested URL suffix. Earlier replacement preferences are ignored. If an editor cannot provide the cursor position or rejects the region, turn off **Touch-down mode** to type on release.
 
 ## Interface language (v5 beta 3)
 

@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Pagwawasto ng posisyon ng pagpindot (pataas o pababa)</string>
     <string name="title_touch_down">Mag-type sa mismong pagdampi sa key</string>
-    <string name="title_replacement">Paano ipapalit ang alternatibong character</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Burahin at i-type</item>
-        <item>Piliin at palitan</item>
-        <item>Palitan ang tekstong binubuo</item>
-    </string-array>
     <string name="title_slide_keys">Pag-slide sa mga key</string>
     <string-array name="slide_keys_entries">
         <item>Balewalain ang mga key habang nag-i-slide</item>

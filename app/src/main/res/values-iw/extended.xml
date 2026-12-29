@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">תיקון אנכי של מיקום המגע</string>
     <string name="title_touch_down">הקלדה מיד עם הנגיעה במקש</string>
-    <string name="title_replacement">שיטת החלפה בתו חלופי</string>
-    <string-array name="popup_replace_method_entries">
-        <item>מחיקה ואז הקלדה</item>
-        <item>בחירה ואז החלפה</item>
-        <item>החלפת הטקסט שעדיין בעריכה</item>
-    </string-array>
     <string name="title_slide_keys">החלקה על פני מקשים</string>
     <string-array name="slide_keys_entries">
         <item>התעלמות ממקשים בזמן ההחלקה</item>

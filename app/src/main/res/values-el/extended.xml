@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Κατακόρυφη διόρθωση σημείου αφής</string>
     <string name="title_touch_down">Εισαγωγή με το άγγιγμα</string>
-    <string name="title_replacement">Αντικατάσταση με εναλλακτικό χαρακτήρα</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Διαγραφή και εισαγωγή νέου χαρακτήρα</item>
-        <item>Επιλογή και αντικατάσταση</item>
-        <item>Αντικατάσταση του κειμένου που συντάσσεται</item>
-    </string-array>
     <string name="title_slide_keys">Ολίσθηση πάνω στα πλήκτρα</string>
     <string-array name="slide_keys_entries">
         <item>Αγνόηση πλήκτρων κατά την ολίσθηση</item>

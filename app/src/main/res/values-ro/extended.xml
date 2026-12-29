@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Corecția verticală a punctului de atingere</string>
     <string name="title_touch_down">Scriere imediat la atingere</string>
-    <string name="title_replacement">Înlocuirea cu un caracter secundar</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Șterge și introdu noul caracter</item>
-        <item>Selectează și înlocuiește</item>
-        <item>Înlocuiește textul încă neconfirmat</item>
-    </string-array>
     <string name="title_slide_keys">Glisarea peste taste</string>
     <string-array name="slide_keys_entries">
         <item>Ignoră tastele în timpul glisării</item>

@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">터치 위치 상하 보정</string>
     <string name="title_touch_down">키에 닿는 즉시 입력</string>
-    <string name="title_replacement">보조 문자로 바꾸는 방식</string>
-    <string-array name="popup_replace_method_entries">
-        <item>삭제 후 입력</item>
-        <item>선택 후 바꾸기</item>
-        <item>조합 중인 텍스트 바꾸기</item>
-    </string-array>
     <string name="title_slide_keys">키 위로 손가락을 밀 때</string>
     <string-array name="slide_keys_entries">
         <item>지나가는 키 무시</item>

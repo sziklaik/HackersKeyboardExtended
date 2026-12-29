@@ -87,12 +87,6 @@
     </string-array>
     <string name="title_vertical_correction">Kosketuskohdan pystysuuntainen korjaus</string>
     <string name="title_touch_down">Syötä merkki heti kosketettaessa</string>
-    <string name="title_replacement">Korvaaminen vaihtoehtoisella merkillä</string>
-    <string-array name="popup_replace_method_entries">
-        <item>Poista ja kirjoita uusi</item>
-        <item>Valitse ja korvaa</item>
-        <item>Korvaa vielä vahvistamaton teksti</item>
-    </string-array>
     <string name="title_slide_keys">Sormen liu’utus näppäimillä</string>
     <string-array name="slide_keys_entries">
         <item>Ohita näppäimet liu’utuksen aikana</item>
