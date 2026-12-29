@@ -129,6 +129,16 @@ def main(apk):
             raise ValueError(f"Expected string, found value type {kind}")
         return val
 
+    slide = prefs["pref_slide_keys_int"]
+    if resolve(slide["defaultValue"]) != "16":
+        raise ValueError("Slide popups must default to keys with letter variants")
+    if resolve(slide["entryValues"]) != ("0", "1", "2", "3", "4", "8", "16"):
+        raise ValueError("Unexpected slide modes or changed preference order")
+    labels = resolve(slide["entries"])
+    if len(labels) != 7 or labels[-2:] != (
+            "Open popup by sliding toward center",
+            "Open popup by sliding toward center (letter variants only)"):
+        raise ValueError("Missing or misplaced slide popup choices")
     if resolve(prefs["keyboard_vertical_correction"]["defaultValue"]) != "8":
         raise ValueError("Vertical touch correction must default to the string 8")
     removed = {"string/title_replacement", "string/extended_replace_text_default",

@@ -95,6 +95,7 @@
         <item>Primeira e última teclas</item>
         <item>Todas as teclas tocadas</item>
         <item>Deslizar para o centro para ver mais caracteres</item>
+        <item>Deslizar para o centro para ver mais caracteres apenas se a letra tiver variantes</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Toque longo</string>
     <string name="title_long_press_duration">Duração do toque longo</string>

@@ -63,7 +63,10 @@ public final class GlobalKeyboardSettings {
     //
     // Read by PointerTracker and LatinKeyboardBaseView
     public boolean touchDownMode = true;
-    public int sendSlideKeys = 0;
+    // Keep popup modes separate from the bits for sending crossed keys (1, 2, 4).
+    static final int SLIDE_POPUP = 8;
+    static final int SLIDE_POPUP_LETTERS = 16;
+    public int sendSlideKeys = SLIDE_POPUP_LETTERS;
     
     /* Updated by LatinIME */
     //
@@ -137,7 +140,7 @@ public final class GlobalKeyboardSettings {
 
         addStringPref("pref_slide_keys_int", new StringPref() {
             public void set(String val) { sendSlideKeys = Integer.valueOf(val); }
-            public String getDefault() { return "0"; }
+            public String getDefault() { return res.getString(R.string.default_slide_keys); }
             public int getFlags() { return FLAG_PREF_NONE; }
         });
 

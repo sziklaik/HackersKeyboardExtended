@@ -95,6 +95,7 @@
         <item>المفتاحان الأول والأخير</item>
         <item>كل المفاتيح التي تم لمسها</item>
         <item>التمرير نحو الوسط لعرض الأحرف البديلة</item>
+        <item>التمرير نحو الوسط لعرض البدائل فقط إذا كان للحرف أشكال أخرى</item>
     </string-array>
     <string name="title_long_press_alternate_keys">الضغط المطوّل</string>
     <string name="title_long_press_duration">مهلة الضغط المطوّل</string>

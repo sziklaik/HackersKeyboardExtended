@@ -95,6 +95,7 @@
         <item>Prva in zadnja tipka</item>
         <item>Vse dotaknjene tipke</item>
         <item>Za izbiro drugega znaka podrsajte proti sredini</item>
+        <item>Za prikaz drugih znakov podrsajte proti sredini (samo pri črkah z različicami)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Dolg pritisk</string>
     <string name="title_long_press_duration">Trajanje dolgega pritiska</string>

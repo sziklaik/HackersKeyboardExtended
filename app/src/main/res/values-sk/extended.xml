@@ -95,6 +95,7 @@
         <item>Prvý a posledný kláves</item>
         <item>Všetky dotknuté klávesy</item>
         <item>Potiahnutím k stredu zobraziť ďalšie znaky</item>
+        <item>Potiahnutím k stredu zobraziť ďalšie znaky, len ak má písmeno viac variantov</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Dlhé stlačenie</string>
     <string name="title_long_press_duration">Čas podržania</string>

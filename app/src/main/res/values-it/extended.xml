@@ -95,6 +95,7 @@
         <item>Primo e ultimo tasto</item>
         <item>Tutti i tasti toccati</item>
         <item>Scorri verso il centro per vedere altri caratteri</item>
+        <item>Scorri verso il centro per vedere altri caratteri solo se la lettera ha varianti</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Pressione prolungata</string>
     <string name="title_long_press_duration">Durata della pressione prolungata</string>

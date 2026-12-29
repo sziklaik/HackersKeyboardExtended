@@ -95,6 +95,7 @@
         <item>اولین و آخرین کلید</item>
         <item>همهٔ کلیدهای لمس‌شده</item>
         <item>کشیدن به‌طرف مرکز برای نمایش نویسه‌های جایگزین</item>
+        <item>کشیدن به سمت مرکز برای نمایش نویسه‌های دیگر، فقط برای حروفی که شکل‌های دیگری دارند</item>
     </string-array>
     <string name="title_long_press_alternate_keys">لمس طولانی</string>
     <string name="title_long_press_duration">مدت لازم برای لمس طولانی</string>

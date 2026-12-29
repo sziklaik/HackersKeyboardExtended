@@ -202,7 +202,7 @@
             android:persistent="true" 
             android:entries="@array/slide_keys_entries"
             android:entryValues="@array/slide_keys_values"
-            android:defaultValue="8"
+            android:defaultValue="@string/default_slide_keys"
             />
 
     <org.pocketworkstation.pckeyboard.SeekBarPreferenceString

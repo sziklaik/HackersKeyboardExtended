@@ -95,6 +95,7 @@
         <item>Pirmas ir paskutinis klavišai</item>
         <item>Visi paliesti klavišai</item>
         <item>Braukite centro link, kad pasirinktumėte kitą ženklą</item>
+        <item>Braukite centro link, kad pamatytumėte kitus ženklus (tik jei raidė turi variantų)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Ilgas paspaudimas</string>
     <string name="title_long_press_duration">Laikymo trukmė</string>

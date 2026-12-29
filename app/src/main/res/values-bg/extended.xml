@@ -95,6 +95,7 @@
         <item>Първи и последен клавиш</item>
         <item>Всички докоснати клавиши</item>
         <item>Плъзнете към центъра за избор на друг знак</item>
+        <item>Плъзнете към центъра за избор на знак само ако буквата има варианти</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Продължително натискане</string>
     <string name="title_long_press_duration">Време за задържане</string>

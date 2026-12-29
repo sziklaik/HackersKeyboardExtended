@@ -95,6 +95,7 @@
         <item>Första och sista tangenten</item>
         <item>Alla berörda tangenter</item>
         <item>Dra mot mitten för att visa fler tecken</item>
+        <item>Dra mot mitten för att visa fler tecken (bara för bokstäver med varianter)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Långt tryck</string>
     <string name="title_long_press_duration">Tid för långt tryck</string>

@@ -95,6 +95,7 @@
         <item>Први и последњи тастер</item>
         <item>Сви додирнути тастери</item>
         <item>Превуците ка средини да бисте изабрали други знак</item>
+        <item>Превуците ка средини за приказ других знакова (само за слова са варијантама)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Дуги притисак</string>
     <string name="title_long_press_duration">Трајање дугог притиска</string>

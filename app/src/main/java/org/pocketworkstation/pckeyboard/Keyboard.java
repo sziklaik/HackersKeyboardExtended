@@ -297,6 +297,7 @@ public class Keyboard {
         /** Popup characters */
         public CharSequence popupCharacters;
         public boolean popupReversed;
+        boolean hasLetterVariants;
         public boolean isCursor;
         public String hint; // Set by LatinKeyboardBaseView
         public String altHint; // Set by LatinKeyboardBaseView
@@ -550,6 +551,30 @@ public class Keyboard {
             } else {
                 return label != null ? label.toString() : null;
             }
+        }
+
+        // Cache slide eligibility while applying the layout's existing digit rules.
+        // Leave the popup order and the long-press path unchanged.
+        void preparePopupCharacters(Set<Character> mainKeys) {
+            int primary = getPrimaryCode(false, false);
+            boolean letterKey = Character.isLetter(primary);
+            hasLetterVariants = false;
+            int length = popupCharacters.length();
+            StringBuilder popup = new StringBuilder(length);
+            for (int i = 0; i < length; ++i) {
+                char c = popupCharacters.charAt(i);
+                if (Character.isDigit(c) && ((edgeFlags & EDGE_TOP) == 0 || mainKeys.contains(c))) {
+                    continue;
+                }
+                popup.append(c);
+                // The popup builder omits duplicates of the main, Shift and Caps labels.
+                if (letterKey && !hasLetterVariants && Character.isLetter(c)
+                        && Character.toLowerCase(c) != Character.toLowerCase(primary)
+                        && c != getPrimaryCode(false, true) && c != getPrimaryCode(true, true)) {
+                    hasLetterVariants = true;
+                }
+            }
+            popupCharacters = popup.toString();
         }
 
         String getPopupKeyboardContent(boolean isShiftCaps, boolean isShifted, boolean addExtra) {
@@ -955,10 +980,7 @@ public class Keyboard {
 
         for (Key key : mKeys) {
             if (key.popupCharacters == null) continue;
-            int popupLen = key.popupCharacters.length();
-            if (popupLen == 0) {
-                continue;
-            }
+            if (key.popupCharacters.length() == 0) continue;
             if (key.x >= mTotalWidth / 2) {
                 key.popupReversed = true;
             }
@@ -967,23 +989,9 @@ public class Keyboard {
             boolean needUpcase = key.label != null && key.label.length() == 1 && Character.isUpperCase(key.label.charAt(0));
             if (needUpcase) {
                 key.popupCharacters = key.popupCharacters.toString().toUpperCase();
-                popupLen = key.popupCharacters.length();
             }
 
-            StringBuilder newPopup = new StringBuilder(popupLen);
-            for (int i = 0; i < popupLen; ++i) {
-                char c = key.popupCharacters.charAt(i);
-
-                if (Character.isDigit(c) && mainKeys.contains(c)) continue;  // already present elsewhere
-
-                // Skip extra digit alt keys on 5-row keyboards
-                if ((key.edgeFlags & EDGE_TOP) == 0 && Character.isDigit(c)) continue;
-
-                newPopup.append(c);
-            }
-            //Log.i("PCKeyboard", "popup for " + key.label + " '" + key.popupCharacters + "' => '"+ newPopup + "' length " + newPopup.length());
-
-            key.popupCharacters = newPopup.toString();
+            key.preparePopupCharacters(mainKeys);
         }
     }
 

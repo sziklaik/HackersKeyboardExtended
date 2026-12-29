@@ -95,6 +95,7 @@
         <item>Ensimmäinen ja viimeinen näppäin</item>
         <item>Kaikki kosketetut näppäimet</item>
         <item>Näytä lisämerkit liu’uttamalla keskelle päin</item>
+        <item>Näytä lisämerkit liu’uttamalla keskelle päin vain, jos kirjaimesta on eri muotoja</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Pitkä painallus</string>
     <string name="title_long_press_duration">Pitkän painalluksen kesto</string>

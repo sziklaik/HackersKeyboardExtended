@@ -2,4 +2,5 @@
 <resources>
     <!-- Persist the touch offset as a string. -->
     <string name="extended_vertical_correction_default" translatable="false">8</string>
+    <string name="default_slide_keys" translatable="false">16</string>
 </resources>

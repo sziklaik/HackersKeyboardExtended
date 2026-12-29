@@ -95,6 +95,7 @@
         <item>İlk ve son tuş</item>
         <item>Dokunulan tüm tuşlar</item>
         <item>Alternatif karakterler için ortaya doğru kaydır</item>
+        <item>Diğer karakterleri görmek için ortaya doğru kaydır (yalnızca farklı biçimleri olan harflerde)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Uzun basma</string>
     <string name="title_long_press_duration">Uzun basma süresi</string>

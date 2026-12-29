@@ -95,6 +95,7 @@
         <item>แป้นแรกและแป้นสุดท้าย</item>
         <item>ทุกแป้นที่แตะ</item>
         <item>ลากเข้าหากึ่งกลางเพื่อดูอักขระทางเลือก</item>
+        <item>ลากเข้าหากึ่งกลางเพื่อดูอักขระอื่น เฉพาะแป้นที่มีตัวอักษรหลายรูปแบบ</item>
     </string-array>
     <string name="title_long_press_alternate_keys">กดค้าง</string>
     <string name="title_long_press_duration">ระยะเวลากดค้าง</string>

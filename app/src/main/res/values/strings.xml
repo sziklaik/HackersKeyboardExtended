@@ -503,12 +503,13 @@
     <string name="title_slide_keys">Sliding key events</string>
     <!-- Values are a bitmap, see use in PointerTracker -->
     <string-array name="slide_keys_entries">
-        <item>Ignore keys during sliding movement (Recommended)</item>
+        <item>Ignore keys during sliding movement</item>
         <item>Send first key touched</item>
         <item>Send last key touched</item>
         <item>Send first and last key</item>
         <item>Send all keys touched during sliding movement</item>
         <item>Open popup by sliding toward center</item>
+        <item>Open popup by sliding toward center (letter variants only)</item>
     </string-array>
     <string-array name="slide_keys_values" translatable="false">
         <item>0</item>
@@ -517,6 +518,7 @@
         <item>3</item>
         <item>4</item>
         <item>8</item>
+        <item>16</item>
     </string-array>
 
     <string name="percent">percent</string>

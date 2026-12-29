@@ -95,6 +95,7 @@
         <item>Første og sidste tast</item>
         <item>Alle berørte taster</item>
         <item>Glid ind mod midten for at se flere tegn</item>
+        <item>Glid ind mod midten for at se flere tegn, kun på taster med bogstavvarianter</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Langt tryk</string>
     <string name="title_long_press_duration">Varighed af langt tryk</string>

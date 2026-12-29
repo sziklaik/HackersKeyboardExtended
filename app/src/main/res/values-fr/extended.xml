@@ -95,6 +95,7 @@
         <item>Première et dernière touches</item>
         <item>Toutes les touches effleurées</item>
         <item>Glisser vers le centre pour voir les autres caractères</item>
+        <item>Glisser vers le centre pour voir les autres caractères uniquement si la lettre a des variantes</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Appui prolongé</string>
     <string name="title_long_press_duration">Durée de l’appui prolongé</string>

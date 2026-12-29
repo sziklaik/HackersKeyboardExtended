@@ -93,6 +93,7 @@
         <item>Első és utolsó billentyű</item>
         <item>Minden érintett billentyű</item>
         <item>Középre húzva megnyílik a karakterválasztó</item>
+        <item>Középre húzva megnyílik a karakterválasztó (csak ha van betűváltozat)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Hosszú lenyomás</string>
     <string name="title_long_press_duration">Hosszú lenyomás időtartama</string>

@@ -95,6 +95,7 @@
         <item>Tombol pertama dan terakhir</item>
         <item>Semua tombol yang disentuh</item>
         <item>Geser ke tengah untuk melihat karakter alternatif</item>
+        <item>Geser ke tengah untuk melihat karakter lain hanya jika huruf memiliki varian</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Tekan lama</string>
     <string name="title_long_press_duration">Durasi tekan lama</string>

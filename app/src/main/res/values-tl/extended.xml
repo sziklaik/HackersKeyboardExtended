@@ -95,6 +95,7 @@
         <item>Una at huling key</item>
         <item>Lahat ng nadaanang key</item>
         <item>I-slide patungo sa gitna para makita ang mga alternatibo</item>
+        <item>I-slide patungo sa gitna para makita ang ibang karakter kung may ibang anyo ang titik</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Matagal na pagpindot</string>
     <string name="title_long_press_duration">Tagal bago makilala ang long press</string>

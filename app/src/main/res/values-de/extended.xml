@@ -95,6 +95,7 @@
         <item>Erste und letzte Taste</item>
         <item>Alle berührten Tasten</item>
         <item>Zur Mitte ziehen, um weitere Zeichen anzuzeigen</item>
+        <item>Zur Mitte ziehen, um weitere Zeichen anzuzeigen (nur bei Buchstaben mit Varianten)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Gedrückt halten</string>
     <string name="title_long_press_duration">Dauer für langes Drücken</string>

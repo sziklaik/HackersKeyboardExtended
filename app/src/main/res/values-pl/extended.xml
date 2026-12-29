@@ -95,6 +95,7 @@
         <item>Pierwszy i ostatni klawisz</item>
         <item>Wszystkie dotknięte klawisze</item>
         <item>Przesuń do środka, aby wyświetlić inne znaki</item>
+        <item>Przesuń do środka, aby wyświetlić inne znaki (tylko dla liter z wariantami)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Przytrzymanie klawisza</string>
     <string name="title_long_press_duration">Czas przytrzymania</string>

@@ -95,6 +95,7 @@
         <item>Phím đầu và phím cuối</item>
         <item>Tất cả các phím đã chạm</item>
         <item>Trượt về giữa để xem các ký tự thay thế</item>
+        <item>Trượt về giữa để xem các ký tự khác (chỉ với chữ cái có biến thể)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Nhấn giữ</string>
     <string name="title_long_press_duration">Thời gian nhấn giữ</string>

@@ -10,14 +10,16 @@ With the default settings, a character appears as soon as you touch its key. You
 
 On the English QWERTY layout, touch **e**. The keyboard types **e** immediately. To type **é**, keep your finger on the screen and slide right toward **r**. When the popup opens, move to **é** and lift your finger. The keyboard replaces the **e** with **é** in the same gesture.
 
-For other keys with alternate characters, slide horizontally toward the center of the keyboard along the same row. The **period** key accepts a slide in either direction. You can also open a popup by holding the key.
+Slide horizontally toward the center of the keyboard along the same row. In v5 beta 5, the default **Letter variants only** mode opens a popup when a letter key offers another letter, ignoring case. On the Hungarian four-row layout, sliding from **q** keeps **q**, while sliding from **e** opens the same **3é** popup as a long press. Hold **q** to type **1**.
+
+Upgrading preserves your saved **Sliding key events** choice. To enable the new mode, select **Open popup by sliding toward center (letter variants only)** under **Key behavior settings → Sliding key events**. The original unrestricted option still works on digit and punctuation popups, including slides in either direction on the **period** key.
 
 ## Settings
 
 | Setting | What it does | Default |
 | --- | --- | --- |
 | Touch-down mode | Enters characters when you touch a key. Turn it off to type on release. | On |
-| Sliding key events | Controls what happens when you slide from one key to another. | Open popup by sliding toward center |
+| Sliding key events | Controls what happens when you slide from one key to another. | Open popup by sliding toward center (letter variants only) |
 | Vertical touch correction | Adjusts the vertical touch offset from 0 to 16 dp. | 8 dp |
 | Disable Tab key (v5 beta 2) | Uses the normal 4-row layout in web text fields. Available under **Key layout options**. | Off |
 

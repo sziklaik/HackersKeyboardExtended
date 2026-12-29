@@ -95,6 +95,7 @@
         <item>Eerste en laatste toets</item>
         <item>Alle aangeraakte toetsen</item>
         <item>Schuif naar het midden voor extra tekens</item>
+        <item>Schuif naar het midden voor extra tekens (alleen bij letters met varianten)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Lang indrukken</string>
     <string name="title_long_press_duration">Wachttijd bij lang indrukken</string>

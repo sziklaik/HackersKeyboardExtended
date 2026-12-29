@@ -57,6 +57,7 @@
         <item>Primeira e última teclas</item>
         <item>Todas as teclas tocadas</item>
         <item>Deslizar para o centro para ver mais carateres</item>
+        <item>Deslizar para o centro para ver mais carateres apenas se a letra tiver variantes</item>
     </string-array>
     <string name="title_popup_content">Carateres do menu de contexto</string>
     <string-array name="popup_content_entries">

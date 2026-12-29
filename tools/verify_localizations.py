@@ -70,7 +70,12 @@ def main(apk=None):
         if language != locale:
             labels.update(read(locale))
         check(locale, default, labels)
+        slide = [text(item).replace("\\'", "'") for item in labels['slide_keys_entries']]
+        if len(slide) != 7 or len(set(slide)) != 7:
+            raise ValueError(f'{locale}: missing or duplicate sliding key choices')
         if pool is not None:
+            if not set(slide[-2:]).issubset(pool):
+                raise ValueError(f'{locale}: missing a packaged slide popup option')
             for name in ('main_setup_settings', 'title_touch_down', 'title_disable_web_tab',
                          'title_vertical_correction', 'title_slide_keys', 'help_layouts'):
                 value = text(labels[name]).replace("\\'", "'")

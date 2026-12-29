@@ -84,3 +84,11 @@ Version `v1.41.1-extended.5-beta.3` (1041008) keeps the existing preference keys
 Touch-down typing uses a direct `InputConnection.setComposingRegion` call for all single-character replacements. It includes a selected completion in either direction. If no valid range is available or the editor rejects the region, the keyboard skips the commit. There is no selection or deletion fallback. The replacement selector, its translations and the legacy fallback path have been removed. The existing touch-down switch is cached with the other live preferences.
 
 Version `v1.41.1-extended.5-beta.4` (1041009) retains the package ID, API 14 minimum, signing configuration and keyboard layouts. A previously saved replacement choice has no effect.
+
+## Extended v5 beta 5
+
+The new **Sliding key events** choice opens a popup on an inward slide only for letter keys with another letter in their popup. The layout loader records this once per key while preparing popup characters. Case alone does not count. A blocked slide keeps the original key in both typing modes. Long presses and popup contents are unchanged.
+
+The new default is `16`. The original unrestricted mode keeps its value `8`, including the period shortcut in both directions. Existing saved values are preserved. The settings screen and input service share the same default. The new choice is translated across all 46 locale variants.
+
+Version `v1.41.1-extended.5-beta.5` (1041010) keeps the package ID, API 14 minimum and signing configuration.

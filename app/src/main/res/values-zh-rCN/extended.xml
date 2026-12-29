@@ -95,6 +95,7 @@
         <item>输入首尾两个键</item>
         <item>输入所有触及的键</item>
         <item>向键盘中间滑动以显示备选字符</item>
+        <item>向键盘中间滑动以显示备选字符（仅限有变体的字母键）</item>
     </string-array>
     <string name="title_long_press_alternate_keys">长按</string>
     <string name="title_long_press_duration">长按时长</string>

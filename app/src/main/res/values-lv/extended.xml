@@ -95,6 +95,7 @@
         <item>Pirmais un pēdējais taustiņš</item>
         <item>Visi skartie taustiņi</item>
         <item>Velciet uz centru, lai izvēlētos citu rakstzīmi</item>
+        <item>Velciet uz centru, lai redzētu citas rakstzīmes (tikai tad, ja burtam ir varianti)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Ilga nospiešana</string>
     <string name="title_long_press_duration">Turēšanas ilgums</string>

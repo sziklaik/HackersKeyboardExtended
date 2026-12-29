@@ -95,6 +95,7 @@
         <item>המקש הראשון והאחרון</item>
         <item>כל המקשים שנגעת בהם</item>
         <item>החלקה לכיוון המרכז להצגת תווים חלופיים</item>
+        <item>החלקה לכיוון המרכז להצגת תווים חלופיים רק אם לאות יש גרסאות נוספות</item>
     </string-array>
     <string name="title_long_press_alternate_keys">לחיצה ארוכה</string>
     <string name="title_long_press_duration">משך הלחיצה הנדרש</string>

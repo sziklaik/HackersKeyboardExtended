@@ -95,6 +95,7 @@
         <item>Перша й остання клавіші</item>
         <item>Усі клавіші, яких торкнулися</item>
         <item>Провести до центру, щоб вибрати символ</item>
+        <item>Провести до центру для вибору символу (лише для літер із варіантами)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Тривале натискання</string>
     <string name="title_long_press_duration">Тривалість утримання</string>

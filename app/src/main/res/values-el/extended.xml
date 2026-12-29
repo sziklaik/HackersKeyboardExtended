@@ -95,6 +95,7 @@
         <item>Πρώτο και τελευταίο πλήκτρο</item>
         <item>Όλα τα πλήκτρα που αγγίξατε</item>
         <item>Σύρετε προς το κέντρο για άλλους χαρακτήρες</item>
+        <item>Σύρετε προς το κέντρο για άλλους χαρακτήρες (μόνο για γράμματα με παραλλαγές)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Παρατεταμένο πάτημα</string>
     <string name="title_long_press_duration">Διάρκεια παρατεταμένου πατήματος</string>

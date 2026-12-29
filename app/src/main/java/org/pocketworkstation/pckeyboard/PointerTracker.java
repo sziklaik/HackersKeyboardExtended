@@ -500,10 +500,15 @@ public class PointerTracker {
         if (mKeys == null || mKeyHysteresisDistanceSquared < 0) return false;
         int curKey = mKeyState.getKeyIndex();
         if (newKey == curKey) return true;
+        int slideMode = LatinIME.sKeyboardSettings.sendSlideKeys;
         if (mProxy instanceof LatinKeyboardView
-                && LatinIME.sKeyboardSettings.sendSlideKeys == 8
+                && (slideMode == GlobalKeyboardSettings.SLIDE_POPUP
+                    || slideMode == GlobalKeyboardSettings.SLIDE_POPUP_LETTERS)
                 && isValidKeyIndex(curKey) && isValidKeyIndex(newKey)) {
-            tryOpenPopupBySliding(curKey, newKey);
+            if (slideMode == GlobalKeyboardSettings.SLIDE_POPUP || mKeys[curKey].hasLetterVariants) {
+                tryOpenPopupBySliding(curKey, newKey);
+            }
+            // Keep the original key even when the slide cannot open a popup.
             return true;
         }
         // The reference v1 DEX branches to true when distance is strictly below hysteresis.

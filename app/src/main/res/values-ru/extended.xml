@@ -95,6 +95,7 @@
         <item>Первая и последняя клавиши</item>
         <item>Все затронутые клавиши</item>
         <item>Провести к центру для выбора символа</item>
+        <item>Провести к центру для выбора символа (только для букв с вариантами)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Долгое нажатие</string>
     <string name="title_long_press_duration">Длительность долгого нажатия</string>

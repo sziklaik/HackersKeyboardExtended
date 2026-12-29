@@ -95,6 +95,7 @@
         <item>Primera i última tecla</item>
         <item>Totes les tecles tocades</item>
         <item>Llisca cap al centre per veure més caràcters</item>
+        <item>Llisca cap al centre per veure més caràcters només si la lletra té variants</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Pulsació llarga</string>
     <string name="title_long_press_duration">Durada de la pulsació llarga</string>

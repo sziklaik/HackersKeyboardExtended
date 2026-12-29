@@ -95,6 +95,7 @@
         <item>輸入首尾兩個按鍵</item>
         <item>輸入所有碰到的按鍵</item>
         <item>往鍵盤中央滑動以顯示替代字元</item>
+        <item>往鍵盤中央滑動以顯示替代字元（僅限有變體的字母鍵）</item>
     </string-array>
     <string name="title_long_press_alternate_keys">長按</string>
     <string name="title_long_press_duration">長按所需時間</string>

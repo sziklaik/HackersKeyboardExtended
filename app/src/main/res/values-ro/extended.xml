@@ -95,6 +95,7 @@
         <item>Prima și ultima tastă</item>
         <item>Toate tastele atinse</item>
         <item>Glisează spre centru pentru alte caractere</item>
+        <item>Glisează spre centru pentru alte caractere doar dacă litera are variante</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Apăsare lungă</string>
     <string name="title_long_press_duration">Durata apăsării lungi</string>

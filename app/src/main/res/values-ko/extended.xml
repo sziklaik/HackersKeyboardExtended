@@ -95,6 +95,7 @@
         <item>첫 번째와 마지막 키 입력</item>
         <item>터치한 키 모두 입력</item>
         <item>가운데로 밀어 보조 문자 보기</item>
+        <item>가운데로 밀어 보조 문자 보기(변형 문자가 있는 글자 키만)</item>
     </string-array>
     <string name="title_long_press_alternate_keys">길게 누르기</string>
     <string name="title_long_press_duration">길게 누르기 대기 시간</string>

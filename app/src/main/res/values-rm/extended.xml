@@ -95,6 +95,7 @@
         <item>Emprima ed ultima tasta</item>
         <item>Tut las tastas tutgadas</item>
         <item>Glischnar vers il center per vesair auters segns</item>
+        <item>Glischnar vers il center per vesair auters segns mo sche la letra ha variantas</item>
     </string-array>
     <string name="title_long_press_alternate_keys">Smatgar ditg</string>
     <string name="title_long_press_duration">Durada per smatgar ditg</string>
