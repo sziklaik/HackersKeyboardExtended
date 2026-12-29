@@ -92,3 +92,40 @@ The new **Sliding key events** choice opens a popup on an inward slide only for 
 The new default is `16`. The original unrestricted mode keeps its value `8`, including the period shortcut in both directions. Existing saved values are preserved. The settings screen and input service share the same default. The new choice is translated across all 46 locale variants.
 
 Version `v1.41.1-extended.5-beta.5` (1041010) keeps the package ID, API 14 minimum and signing configuration.
+
+## Extended v5
+
+The stable release uses the same keyboard code, layouts and translations as v5 beta 5. Version `v1.41.1-extended.5` (1041011) updates v4 and all v5 betas in place. The package ID, API 14 minimum, target API 26, four native ABIs, code shrinking and v1 signing with the public AOSP testkey are unchanged.
+
+### Changes since v4
+
+#### Slide to type alternate letters
+
+- **Open popup by sliding toward center (letter variants only)** is the new default under **Key behavior settings → Sliding key events**. An inward slide opens a popup only on a letter key that offers a different letter. A change of case, a digit or a symbol alone does not qualify. Letters such as **ß**, **ø** and **ł** qualify when offered on **s**, **o** and **l**.
+- A blocked slide keeps the original letter in both touch-down and release typing. On the Hungarian four-row layout, sliding from **q** keeps **q**. Hold **q** for **1**. Sliding from **e** still shows **3é** in the same positions as a long press. The new mode leaves the full popup intact.
+- **Upgrading from v4?** Your saved slide setting stays selected. Choose the last entry in **Sliding key events** to enable the new mode. The original unrestricted option still opens number and punctuation popups, including slides in either direction on the period key.
+- The keyboard and settings screen now share the same default before you first open settings. The keyboard checks for letter variants once per key when loading the layout.
+
+#### Touch-down typing
+
+- Single-character replacements now use Android’s composing region directly. The replacement covers the character just typed and any selected completion, such as a browser’s suggested URL suffix, in either selection direction.
+- Removed **Secondary character replacement**, its translated labels and the two methods that deleted or selected text before replacing it. The keyboard ignores any saved choice for this setting.
+- If an editor provides no usable cursor position or rejects the composing region, the keyboard skips the replacement. It does not retry by deleting or selecting text. In an incompatible editor, turn off **Touch-down mode** to type on release.
+- The keyboard now keeps the touch-down setting in memory and updates it when you change it. This removes repeated preference reads during typing. The old reflection and fallback code has also been removed.
+
+#### Web fields and symbol keys
+
+- **Key layout options → Disable Tab key** is new and off by default. Turn it on to use the normal four-row layout in web text fields, restoring the wider spacebar. Web autocorrection rules and the dedicated Tab keys on **?123 → ALT** and five-row layouts are unchanged.
+- Fixed duplicate characters in symbol popups. On **?123 → ALT**, **Add shifted** and **Add upper** now exclude the character the key already types. Holding **√** no longer opens a popup containing only **√**. Holding **=** offers **≠≈∞**. **Add self** still includes the current character once.
+
+#### Language, setup and notifications
+
+- Completed interface translations across **46 language and regional variants**. Setup, help, settings, option lists, theme names, messages and notification controls follow Android’s language preferences independently of the typing layout.
+- The setup page scrolls and long button labels wrap. The shorter instructions use the same labels as the buttons, including **Choose keyboard** and **Dictionaries**, and show the installed version.
+- Corrected the **Theme and label settings** screen title. Localized the four-row and five-row labels, percentage summaries and build labels. The Russian and Bulgarian layout names now use native descriptions.
+- The optional keyboard notification refreshes when the system language changes without repeating the alert or registering another receiver.
+
+#### Build and verification
+
+- Added automated tests for popup contents and character replacement, plus checks for translated option lists, packaged labels and preference defaults in the signed APK.
+- Updated the project guide with setup instructions, a typing example, default settings and links to releases and the XDA discussion.
