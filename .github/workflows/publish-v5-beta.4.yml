@@ -1,0 +1,70 @@
+name: Publish Extended v5 beta 4
+on:
+  push:
+    branches: [publish-v5-beta.4]
+    paths:
+      - '.github/workflows/publish-v5-beta.4.yml'
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'sziklaik/HackersKeyboardExtended'
+    runs-on: ubuntu-22.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_SHA: '22ba75679da77e98f9fe844e18fb891a23a1eb55'
+      RUN_ID: '52583826143'
+      ARTIFACT_ID: '18172565078'
+      ARTIFACT_DIGEST: 'sha256:3444a916bab817c30814b09638d1bca6d75a456662d0a27bd5cb6d63080bd03b'
+      APK_SHA256: 'b96ba1bc5be595d58516ae10c2e125e3692baa39078202ecaf906e4504824b5d'
+      TAG: v5-beta.4
+      APK: HackersKeyboardExtended-v5-beta.4.apk
+    steps:
+      - name: Check the source commit and download the tested APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" |
+            jq -e --arg sha "$SOURCE_SHA" '.conclusion == "success" and .head_sha == $sha and .head_branch == "beta/v5" and .event == "push"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/artifacts" |
+            jq -e --argjson id "$ARTIFACT_ID" --arg digest "$ARTIFACT_DIGEST" '
+              .artifacts | any(.id == $id and .name == "HackersKeyboardExtended-v5-beta.4"
+              and .digest == $digest and .expired == false)'
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name HackersKeyboardExtended-v5-beta.4 --dir "$RUNNER_TEMP/verified"
+          mv "$RUNNER_TEMP/verified/app-release.apk" "$APK"
+          printf '%s  %s\n' "$APK_SHA256" "$APK" | sha256sum --check
+      - name: Publish the beta without changing the stable release
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v4"'
+          cat > notes.md <<'NOTES'
+          **Touch-down mode** now uses Android’s composing region directly for all single-character replacements. For example, choosing **é** replaces the **e** already typed on touch-down. In a browser address bar, the replacement also covers the selected autocomplete suffix.
+
+          The replacement method setting and its translations have been removed. The keyboard ignores any earlier choice and keeps your Touch-down mode setting in memory as you type.
+
+          If the editor provides no valid cursor position or rejects the composing region, the keyboard skips the replacement. It never retries by selecting or deleting text. In an incompatible editor, turn off **Touch-down mode** under **Key behavior settings** to type on release.
+
+          ### Testing
+          Automated checks covered popup replacements, selected completions in both directions, rejected requests, preferences, localized resources and the APK signature. This beta has not been tested on a physical device.
+
+          ### APK
+          - Version `v1.41.1-extended.5-beta.4` (1041009)
+          - Package `org.pocketworkstation.pckeyboard`
+          - Same public AOSP testkey and v1 signing as v4
+          - Same code shrinking settings as v4, with instruction optimization and obfuscation disabled
+
+          Installing this beta updates v4 or earlier v5 betas in place. Returning to an earlier version may require uninstalling the beta and losing stored settings.
+          NOTES
+          printf '\nSHA-256 `%s`\n' "$APK_SHA256" >> notes.md
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$SOURCE_SHA"
+          gh release create "$TAG" "$APK" --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --latest=false \
+            --title "Hacker's Keyboard Extended v5 beta 4" --notes-file notes.md
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" |
+            jq -e --arg digest "sha256:$APK_SHA256" --arg name "$APK" '
+              .prerelease and (.draft | not) and (.assets | any(.name == $name and .state == "uploaded" and .digest == $digest))'
+          gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" | jq -e --arg sha "$SOURCE_SHA" '.object.sha == $sha'
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name == "v4"'
